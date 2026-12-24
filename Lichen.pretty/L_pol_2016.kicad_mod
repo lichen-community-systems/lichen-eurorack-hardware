@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "9.0")
 	(layer "F.Cu")
-	(descr "Inductor with Polarity Marking 2016")
+	(descr "Inductor, 0806 (2016 metric), 2.0x1.6mm, with a polarity mark at pad 1")
 	(property "Reference" "L1"
 		(at 0.2 -1.8 0)
 		(layer "F.SilkS")
@@ -51,16 +51,15 @@
 		)
 	)
 	(attr smd)
-	(fp_circle
-		(center -1.11 -1.29)
-		(end -0.968579 -1.29)
+	(fp_line
+		(start -1.05 -1.13)
+		(end -0.35 -1.13)
 		(stroke
-			(width 0.1)
+			(width 0.12)
 			(type solid)
 		)
-		(fill yes)
 		(layer "F.SilkS")
-		(uuid "a379f94b-92aa-43b4-bd6d-1954124a716b")
+		(uuid "4b650596-b0a2-46e8-9598-9a79618e2d05")
 	)
 	(fp_line
 		(start -1.25 -1.05)
@@ -103,55 +102,54 @@
 		(uuid "40be5f15-e04c-4f45-8fd9-4cd510f78221")
 	)
 	(fp_line
-		(start -1 -0.8)
-		(end -1 0.8)
+		(start -1 -0.3)
+		(end -0.5 -0.8)
 		(stroke
 			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "bd656520-14db-45b1-931b-b9a3125549ea")
+		(uuid "a2be124b-4216-4c11-a3a1-1df7af5766ef")
 	)
 	(fp_line
 		(start -1 0.8)
-		(end 1 0.8)
+		(end -1 -0.3)
 		(stroke
 			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "600875d3-b0dc-4076-80d1-75b8cfc31654")
+		(uuid "fbdfb7cc-5230-4bb1-addc-b7f4a97db27b")
 	)
 	(fp_line
-		(start 1 -0.8)
-		(end -1 -0.8)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.Fab")
-		(uuid "fe279ff8-11e1-43d4-ba66-e77c1a1554bb")
-	)
-	(fp_line
-		(start 1 0.8)
+		(start -0.5 -0.8)
 		(end 1 -0.8)
 		(stroke
 			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "06174f75-7a67-47c9-a579-7a4574bee59f")
+		(uuid "e7dca383-a11f-4f6a-8f8c-25fc94d7a7a1")
 	)
-	(fp_circle
-		(center -0.7 0)
-		(end -0.476393 0)
+	(fp_line
+		(start 1 -0.8)
+		(end 1 0.8)
 		(stroke
 			(width 0.1)
 			(type solid)
 		)
-		(fill yes)
 		(layer "F.Fab")
-		(uuid "3bb17d98-2e36-4280-a453-025e6ea2bc71")
+		(uuid "86d6e8cb-6814-4748-95e1-090eed72c32c")
+	)
+	(fp_line
+		(start 1 0.8)
+		(end -1 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8efdd38c-438f-473d-8cf8-5a95a4914f3c")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 -1.4 0)

@@ -209,7 +209,7 @@
 					(justify right)
 				)
 			)
-			(property "Footprint" "Lichen:Eurorack_Power_Shrouded_TH_ES"
+			(property "Footprint" "Lichen:Eurorack_Power_Shrouded_TH_Staggered_Small"
 				(at 0 13.97 0)
 				(effects
 					(font

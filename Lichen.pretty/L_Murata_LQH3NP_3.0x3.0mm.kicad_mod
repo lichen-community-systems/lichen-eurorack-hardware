@@ -1,0 +1,158 @@
+(footprint "L_Murata_LQH3NP_3.0x3.0mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Inductor, Murata, LQH3NP series, 1212 (3030), 3.0x3.0mm. Lands from Murata Standard Land Pattern Dimensions, https://media.digikey.com/pdf/Data%20Sheets/Murata%20PDFs/LQx_Land-Patterns.pdf. The 3D model is a generic one, 1.2mm tall, the maximum height of the LQH3NPN_JR parts")
+	(tags "inductor murata lqh3np lqh3npn 1212 3030")
+	(property "Reference" "REF**"
+		(at 0 -2.6 0)
+		(layer "F.SilkS")
+		(uuid "700dd8e5-d597-4bb9-b62b-7a49045c4685")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_Murata_LQH3NP_3.0x3.0mm"
+		(at 0 2.6 0)
+		(layer "F.Fab")
+		(uuid "5ec08d91-adaf-4718-ba5a-7c660324282b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b32a4149-98d5-4919-8c93-2deed7a77f71")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dfd2edf8-e556-4d1e-b03d-19e1865b9617")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.2 -1.91)
+		(end 1.2 -1.91)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a49c5259-3a58-4e4f-ba2a-cd8e76c6d1e0")
+	)
+	(fp_line
+		(start -1.2 1.91)
+		(end 1.2 1.91)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "74e0419b-4467-48c2-a97a-6280c80b5f92")
+	)
+	(fp_rect
+		(start -1.9 -1.9)
+		(end 1.9 1.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "14ba76b0-0d91-4c8a-9b1e-62a27342cd1e")
+	)
+	(fp_rect
+		(start -1.5 -1.5)
+		(end 1.5 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "eb690ea9-e06f-4d4e-a2a6-45694721f88f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "e6502169-3bf5-4e9d-a2c6-c9bc19272af7")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.11)
+			)
+		)
+	)
+	(pad "1" smd custom
+		(at -0.85 0)
+		(size 0.7 3.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.35 -1.65) (xy -0.35 -1.65) (xy -0.8 -0.9) (xy -0.8 0.9) (xy -0.35 1.65) (xy 0.35 1.65)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "a1bf9c11-58d2-485c-b344-ee864d0dad7f")
+	)
+	(pad "2" smd custom
+		(at 0.85 0)
+		(size 0.7 3.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.35 -1.65) (xy 0.35 -1.65) (xy 0.8 -0.9) (xy 0.8 0.9) (xy 0.35 1.65) (xy -0.35 1.65)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "f3af52e3-1a20-494f-ad42-c85166131660")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FTC303012D.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

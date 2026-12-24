@@ -1,0 +1,174 @@
+(footprint "Miniature_Switch_SPDT_2.54MM"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Miniature SPDT toggle switch, from the Winterbloom KiCad library, CC-BY-SA 4.0 with the KiCad libraries exception")
+	(property "Reference" "REF**"
+		(at 0 -4.85 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "3934cdea-42c8-4ab1-b1be-2c4978ab08ae")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Miniature_Switch_SPDT_2.54MM"
+		(at 0 4.9 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d0dfd7c1-401d-4f64-8463-f4c0813ac28f")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e582f657-539a-48e9-a28e-51c58cabaff7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8dea9269-05f1-4067-a89a-678f5e8fbbae")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -2.54 -4.07)
+		(end -2.54 -1.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "182b2d54-931d-49d6-9f39-60a752623e36")
+	)
+	(fp_line
+		(start -2.54 -4.07)
+		(end 2.54 -4.07)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7cee474b-af8f-4832-b07a-c43c1ab0b464")
+	)
+	(fp_line
+		(start -2.54 4.06)
+		(end -2.54 1.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "67763d19-f622-4e1e-81e5-5b24da7c3f99")
+	)
+	(fp_line
+		(start -2.54 4.06)
+		(end 2.54 4.06)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8087f566-a94d-4bbc-985b-e49ee7762296")
+	)
+	(fp_line
+		(start 2.54 -4.07)
+		(end 2.54 -1.59)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "676efd2f-1c48-4786-9e4b-2444f1e8f6ff")
+	)
+	(fp_line
+		(start 2.54 4.06)
+		(end 2.54 1.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c701ee8e-1214-4781-a973-17bef7b6e3eb")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 3 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "2f215f15-3d52-4c91-93e6-3ea03a95622f")
+	)
+	(fp_circle
+		(center 2 -3.5)
+		(end 2.360555 -3.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "ebd06df3-d52b-4cff-99a2-a771df6d3733")
+	)
+	(fp_rect
+		(start -2.54 -4.065)
+		(end 2.54 4.065)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "edc9ab4f-487a-48dc-95f2-4d87f0e9cf9e")
+	)
+	(pad "1" thru_hole circle
+		(at 0 -2.54)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "dd00c2e1-6027-4717-b312-4fab3ee52002")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0867287d-2e6a-4d69-a366-c29f88198f2b")
+	)
+	(pad "3" thru_hole circle
+		(at 0 2.54)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1e1b062d-fad0-427c-a622-c5b8a80b5268")
+	)
+	(embedded_fonts no)
+)

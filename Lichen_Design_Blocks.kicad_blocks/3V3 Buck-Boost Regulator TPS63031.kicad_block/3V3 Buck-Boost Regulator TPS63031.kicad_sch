@@ -402,7 +402,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Murata_LQH3NPN:LQH3NPN100MMEL"
+			(property "Footprint" "Lichen:L_Murata_LQH3NP_3.0x3.0mm"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2545,7 +2545,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Murata_LQH3NPN:LQH3NPN100MMEL"
+		(property "Footprint" "Lichen:L_Murata_LQH3NP_3.0x3.0mm"
 			(at 134.62 110.49 0)
 			(effects
 				(font
