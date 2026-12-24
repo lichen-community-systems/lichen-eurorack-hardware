@@ -1,0 +1,156 @@
+(footprint "C_Rect_L7.2mm_W5.0mm_P5.00mm_Kemet"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7.2*5.0mm^2, Capacitor, R82, https://content.kemet.com/datasheets/KEM_F3101_R82.pdf")
+	(tags "C Rect series Radial pin pitch 5.00mm length 7.2mm width 5.0mm Capacitor R82")
+	(property "Reference" "REF**"
+		(at 2.5 -3.75 0)
+		(layer "F.SilkS")
+		(uuid "15b125ac-4b82-4488-9973-92d8265cd93e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "C_Rect_L7.2mm_W5.0mm_P5.00mm_Kemet"
+		(at 2.5 3.75 0)
+		(layer "F.Fab")
+		(uuid "b03f0023-76d4-4e6f-ad14-0618a96c7966")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3cf488ef-021a-4331-bf88-ef9275c0ed17")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "66936a82-cde0-4ea8-b206-2611fa834f0d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -1.22 -2.62)
+		(end 6.22 -2.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6d3fe5be-e692-45a2-80ce-e42c176655bb")
+	)
+	(fp_line
+		(start -1.22 2.62)
+		(end -1.22 -2.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d1d21028-2533-4752-9058-70af6ef8ca61")
+	)
+	(fp_line
+		(start 6.22 -2.62)
+		(end 6.22 2.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d6f1802f-531b-4a86-b3bd-bff028ee0870")
+	)
+	(fp_line
+		(start 6.22 2.62)
+		(end -1.22 2.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "85de4835-5db8-4cc8-b37d-ea016fabd87c")
+	)
+	(fp_rect
+		(start -1.35 -2.75)
+		(end 6.35 2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2e4683d5-5378-4ccb-a1e1-e84b160e9ac7")
+	)
+	(fp_rect
+		(start -1.1 -2.5)
+		(end 6.1 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "de4c44ca-a3f6-4636-86cf-95c44c46e85f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.5 0 0)
+		(layer "F.Fab")
+		(uuid "9623513e-6607-431f-8bca-31893a867494")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.5 1.5)
+		(drill 0.75)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f1d45496-b02b-4652-9aab-8b5bb5edd55b")
+	)
+	(pad "2" thru_hole circle
+		(at 5 0)
+		(size 1.5 1.5)
+		(drill 0.75)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d5070e64-1498-41f8-9eda-f002b86c1c24")
+	)
+	(embedded_fonts no)
+	(model "/Users/colin/Documents/KiCad/Components and Footprints/R82DC4100AA60J/3D/R82DC4100AA60J.stp"
+		(offset
+			(xyz -1.25 2.5 0.1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

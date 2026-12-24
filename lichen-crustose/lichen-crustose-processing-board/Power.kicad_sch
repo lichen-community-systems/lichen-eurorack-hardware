@@ -1763,11 +1763,16 @@
 		)
 		(uuid "e4b5f2f6-31be-4b06-935b-02e2cd1a57f8")
 	)
-	(junction
-		(at 133.35 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "39e4a6f1-e60f-46b7-a356-3dde6dc59586")
+	(text "TODO: Need an op amp here to buffer the -2.5V.\nI measure just 0.929V without one.\nAlso, since -12V is going through a Schottky diode,\nit's actually closer to -11.65V"
+		(exclude_from_sim no)
+		(at 166.878 113.538 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f2deead0-aa2d-4a43-99cd-584593ff9933")
 	)
 	(junction
 		(at 177.8 87.63)
@@ -1804,12 +1809,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7c7332e7-8eaa-47fb-b299-e31acdd214f5")
-	)
-	(junction
-		(at 132.08 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "89b1e254-6c0b-47af-8048-b64bad8bf431")
 	)
 	(junction
 		(at 118.11 67.31)
@@ -1917,7 +1916,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 93.98) (xy 132.08 93.98)
+			(xy 125.73 93.98) (xy 133.35 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1967,7 +1966,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 91.44) (xy 133.35 92.71)
+			(xy 133.35 91.44) (xy 133.35 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1984,16 +1983,6 @@
 			(type default)
 		)
 		(uuid "6d58863d-1ce0-48fb-9031-3353076eae72")
-	)
-	(wire
-		(pts
-			(xy 125.73 93.98) (xy 132.08 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b68891d-4d97-4d27-ab14-968b106eeb60")
 	)
 	(wire
 		(pts
@@ -2087,16 +2076,6 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 92.71) (xy 132.08 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4ad320a-1ce7-439d-bdec-ee570925b1b9")
-	)
-	(wire
-		(pts
 			(xy 111.76 67.31) (xy 118.11 67.31)
 		)
 		(stroke
@@ -2184,26 +2163,6 @@
 			(type default)
 		)
 		(uuid "e0eac178-f846-4f4c-abd0-86a4338c4dd4")
-	)
-	(wire
-		(pts
-			(xy 132.08 92.71) (xy 132.08 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e243bb4e-643e-435f-8e4a-867a50dac26d")
-	)
-	(wire
-		(pts
-			(xy 133.35 92.71) (xy 133.35 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e480d8f6-5754-48fd-8609-e297fed3b854")
 	)
 	(wire
 		(pts

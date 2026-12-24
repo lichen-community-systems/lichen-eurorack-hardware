@@ -1370,7 +1370,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Based on the Electric Druid/Winterbloom Crossfader Schematic\nhttps://blog.thea.codes/designing-castor-and-pollux/\nhttps://electricdruid.net/single-vca-crossfader/\n\nWill there be a small amount of bleed from FILTER_OUT_L\nbecause the gains don't match perfectlu? \n(1.0 for non-inverted input to O3B/D vs - 0.91x inverted through RV8)\nmaybe R25 and R27 need to be 90.1K resistors instead?"
+	(text "Based on the Electric Druid/Winterbloom Crossfader Schematic\nhttps://blog.thea.codes/designing-castor-and-pollux/\nhttps://electricdruid.net/single-vca-crossfader/\n\nWill there be a small amount of bleed from FILTER_OUT_L\nbecause the gains don't match perfectly? \n(1.0 for non-inverted input to O3B/D vs - 0.91x inverted through RV8)\nmaybe R25 and R27 need to be 90.1K resistors instead?"
 		(exclude_from_sim no)
 		(at 133.858 33.782 0)
 		(effects
@@ -4120,7 +4120,7 @@
 		(dnp no)
 		(uuid "7bf5c802-02a7-43ae-9143-219010c5aa0f")
 		(property "Reference" "R21"
-			(at 74.93 72.39 90)
+			(at 73.66 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4185,7 +4185,7 @@
 			)
 		)
 		(property "Display" "100k"
-			(at 72.39 72.39 90)
+			(at 73.66 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4595,7 +4595,7 @@
 		(dnp no)
 		(uuid "aba821eb-84d6-4281-a6b5-f01fafcc5f16")
 		(property "Reference" "R22"
-			(at 74.93 172.72 90)
+			(at 73.66 171.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4660,7 +4660,7 @@
 			)
 		)
 		(property "Display" "100k"
-			(at 72.39 172.72 90)
+			(at 73.66 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)

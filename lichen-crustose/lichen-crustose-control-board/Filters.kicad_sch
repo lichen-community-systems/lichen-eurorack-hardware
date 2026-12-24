@@ -2332,7 +2332,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono"
+		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono_Left_Overhang"
 			(at 164.846 122.682 0)
 			(effects
 				(font

@@ -1855,6 +1855,169 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Lichen:200k_0603"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 6.35 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "200K"
+				(at -2.54 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Lichen:R_0603"
+				(at -2.54 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706361896361984-C25811.pdf?response-content-disposition=attachment%3B%20filename%3DC25811.pdf%3B%20filename%2A%3DUTF-8%27%27C25811.pdf&x-oss-date=20260426T222339Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5vPCe3agLB37vuydn%2FilXRjZdVHopfbpDz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbM99gJ14J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkqsTOVdrnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIa13rCaKWD5sagAE2N85Cn9DD2inU6xr65A5%2BhaFkcFuY8G%2FhLj7TBJtdOdJXNS8Hv167%2B18g66QkXDL7I2YCVnBp6mPYymZIMk6PNORNbkfBl3KTtkkwUi52Y6ItDNAuKCDn8IZKwAVojcwn1qS72nLlBPD%2B3Rw7NolrS7Ff3TSjh0ayUoNBM4doDCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NXzBWnmoVY9YtYSqt6iZkMRpF%2F20260426%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=8ec99a9afb7e0422f784deb48588791d1172adbb9779b4191eeab9b19939c9f9"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "100mW 200kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL"
+				(at -2.54 -9.398 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Part Number" "0603WAF2003T5E"
+				(at -2.54 -10.922 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Display" "200K"
+				(at 3.81 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C25811"
+				(at 1.27 -15.24 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "200k_0603"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_* R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "200k_0603_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "200k_0603_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Lichen:27K_0603"
 			(pin_numbers
 				(hide yes)
@@ -2305,6 +2468,169 @@
 				)
 			)
 			(symbol "33k_0603_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Lichen:39K_0603"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 6.35 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "39K"
+				(at -2.54 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Lichen:R_0603"
+				(at -2.54 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF3902T5E_C23153.pdf"
+				(at 1.016 -16.764 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "100mW 39kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603"
+				(at -0.508 12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL"
+				(at -2.54 -9.398 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Part Number" "0603WAF3902T5E"
+				(at -2.54 -10.922 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Display" "39K"
+				(at 3.81 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C23153"
+				(at 0.508 -14.732 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "1.2k_0603"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_* R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "39K_0603_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "39K_0603_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -4885,7 +5211,7 @@
 		)
 		(uuid 4a749bf3-78bc-4186-b9c0-0d18e5fab098)
 	)
-	(text "-8 to +8V x 0.19 = +-1.52V"
+	(text "-8 to +8V x 0.22 = +-1.76V"
 		(exclude_from_sim no)
 		(at 284.988 224.028 0)
 		(effects
@@ -4895,9 +5221,19 @@
 		)
 		(uuid "01370d9d-e0cb-42dc-9e9c-70d94111b65e")
 	)
-	(text "-2.68V to +3.46V"
+	(text "Original schematic\ncalled for 100K"
 		(exclude_from_sim no)
-		(at 330.454 233.934 0)
+		(at 291.846 202.946 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "160a2430-c485-4694-b09c-448626102920")
+	)
+	(text "+2.65V to -3.1V"
+		(exclude_from_sim no)
+		(at 336.042 235.204 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4938,19 +5274,9 @@
 		)
 		(uuid "426ec13d-a8a3-4660-9609-8169a945e1f4")
 	)
-	(text "-8 to +8V x 0.19 = +-1.52V"
+	(text "0.075x gain for pot,\n0.22x gain for CV input\n(for ~+-8V input).\nOriginal schematic\ncalls for 14K.\n\n"
 		(exclude_from_sim no)
-		(at 284.988 384.048 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "4599d1a2-de7a-43d7-af44-a42ecbbe78b6")
-	)
-	(text "0.13x gain for pot\n(because it is +-12V)\n0.19x gain for CV input\n(for ~+-8V input).\nOriginal schematic\ncalls for 14K.\n\n"
-		(exclude_from_sim no)
-		(at 306.07 208.28 0)
+		(at 306.578 208.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5011,16 +5337,6 @@
 		)
 		(uuid "6e2c8b95-9209-46f9-b4da-871272ff69f5")
 	)
-	(text "-2 to +2V x 0.19 = +-0.38V"
-		(exclude_from_sim no)
-		(at 283.21 403.86 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "7a4fb619-3854-4bbf-b63b-4c9cf90a0791")
-	)
 	(text "1.09x Gain"
 		(exclude_from_sim no)
 		(at 431.8 139.7 0)
@@ -5042,16 +5358,6 @@
 		)
 		(uuid "8bbad1b4-e534-4080-93e7-ba8522a4a050")
 	)
-	(text "-6 to 12V x 0.13 = -0.78 to +1.56V"
-		(exclude_from_sim no)
-		(at 284.988 367.284 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "9815442f-30f4-44f7-8154-2f2fbd7a3ea7")
-	)
 	(text "CV Input Mixer"
 		(exclude_from_sim no)
 		(at 289.306 423.926 0)
@@ -5064,9 +5370,9 @@
 		)
 		(uuid "9f68481c-d1dc-4626-a8eb-1f37f4db9252")
 	)
-	(text "33x Gain"
+	(text "39x Gain\nOriginal schematic\ncalled for 33K."
 		(exclude_from_sim no)
-		(at 581.66 180.34 0)
+		(at 578.104 176.022 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5074,16 +5380,6 @@
 			(justify left)
 		)
 		(uuid "a4653387-88d6-43c8-be7b-38937c7f3f56")
-	)
-	(text "-2.68V to +3.46V"
-		(exclude_from_sim no)
-		(at 330.454 394.716 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "b06573c3-994f-449d-a095-e2667c4c09dc")
 	)
 	(text "Unconnected Units"
 		(exclude_from_sim no)
@@ -5109,7 +5405,7 @@
 		)
 		(uuid "c9d86227-a1a4-4a1d-9b33-4a2a6fdf7452")
 	)
-	(text "-2 to +2V x 0.19 = +-0.38V"
+	(text "-2 to +2V x 0.22 = +-0.44V"
 		(exclude_from_sim no)
 		(at 283.21 243.84 0)
 		(effects
@@ -5119,7 +5415,7 @@
 		)
 		(uuid "ccc1bfae-ed8a-4f0d-8b5a-e3da38a2e7bd")
 	)
-	(text "-6 to 12V x 0.13 = -0.78 to +1.56V"
+	(text "-6 to 12V x 0.075 = -0.45 to +0.9V"
 		(exclude_from_sim no)
 		(at 284.988 207.264 0)
 		(effects
@@ -5171,17 +5467,6 @@
 			)
 		)
 		(uuid "eda4ca97-83d3-4b6b-8787-3a289e45dbd6")
-	)
-	(text "0.13x gain for pot\n(because it is +-12V)\n0.19x gain for CV input\n(for ~+-8V input).\nOriginal schematic\ncalls for 14K.\n\n"
-		(exclude_from_sim no)
-		(at 306.07 368.3 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ef22efae-8073-4f3a-9c51-ed91bd896a92")
 	)
 	(text "Power circuit adapted from Paul Schreiber."
 		(exclude_from_sim no)
@@ -11418,7 +11703,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Lichen:33k_0603")
+		(lib_id "Lichen:39K_0603")
 		(at 600.71 342.9 90)
 		(mirror x)
 		(unit 1)
@@ -11435,7 +11720,7 @@
 				)
 			)
 		)
-		(property "Value" "33K"
+		(property "Value" "39K"
 			(at 600.71 340.36 90)
 			(effects
 				(font
@@ -11453,7 +11738,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706078424190976"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF3902T5E_C23153.pdf"
 			(at 617.474 343.916 0)
 			(effects
 				(font
@@ -11462,7 +11747,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "100mW 33kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603"
+		(property "Description" "100mW 39kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603"
 			(at 588.01 342.392 0)
 			(effects
 				(font
@@ -11481,7 +11766,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF3302T5E"
+		(property "Part Number" "0603WAF3902T5E"
 			(at 611.632 340.36 0)
 			(effects
 				(font
@@ -11491,7 +11776,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "33K"
+		(property "Display" "39K"
 			(at 600.71 346.71 90)
 			(effects
 				(font
@@ -11500,7 +11785,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C4216"
+		(property "LCSC" "C23153"
 			(at 615.442 343.408 0)
 			(effects
 				(font
@@ -12215,7 +12500,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Lichen:100k_0603")
+		(lib_id "Lichen:200k_0603")
 		(at 293.37 370.84 90)
 		(mirror x)
 		(unit 1)
@@ -12232,7 +12517,7 @@
 				)
 			)
 		)
-		(property "Value" "100K"
+		(property "Value" "200K"
 			(at 293.37 374.65 90)
 			(effects
 				(font
@@ -12250,8 +12535,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706350726930432"
-			(at 313.69 373.126 0)
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706361896361984-C25811.pdf?response-content-disposition=attachment%3B%20filename%3DC25811.pdf%3B%20filename%2A%3DUTF-8%27%27C25811.pdf&x-oss-date=20260426T222339Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5vPCe3agLB37vuydn%2FilXRjZdVHopfbpDz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbM99gJ14J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkqsTOVdrnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIa13rCaKWD5sagAE2N85Cn9DD2inU6xr65A5%2BhaFkcFuY8G%2FhLj7TBJtdOdJXNS8Hv167%2B18g66QkXDL7I2YCVnBp6mPYymZIMk6PNORNbkfBl3KTtkkwUi52Y6ItDNAuKCDn8IZKwAVojcwn1qS72nLlBPD%2B3Rw7NolrS7Ff3TSjh0ayUoNBM4doDCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NXzBWnmoVY9YtYSqt6iZkMRpF%2F20260426%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=8ec99a9afb7e0422f784deb48588791d1172adbb9779b4191eeab9b19939c9f9"
+			(at 293.37 370.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12259,8 +12544,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603"
-			(at 311.15 372.872 0)
+		(property "Description" "100mW 200kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603"
+			(at 293.37 370.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12278,7 +12563,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF1003T5E"
+		(property "Part Number" "0603WAF2003T5E"
 			(at 304.292 368.3 0)
 			(effects
 				(font
@@ -12288,17 +12573,16 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "100k"
-			(at 290.83 374.65 90)
+		(property "Display" "200K"
+			(at 293.37 374.65 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C25803"
+		(property "LCSC" "C25811"
 			(at 308.61 372.11 0)
 			(effects
 				(font
@@ -21559,7 +21843,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Lichen:100k_0603")
+		(lib_id "Lichen:200k_0603")
 		(at 292.1 210.82 90)
 		(mirror x)
 		(unit 1)
@@ -21576,7 +21860,7 @@
 				)
 			)
 		)
-		(property "Value" "100K"
+		(property "Value" "200K"
 			(at 292.1 214.63 90)
 			(effects
 				(font
@@ -21594,8 +21878,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706350726930432"
-			(at 312.42 213.106 0)
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706361896361984-C25811.pdf?response-content-disposition=attachment%3B%20filename%3DC25811.pdf%3B%20filename%2A%3DUTF-8%27%27C25811.pdf&x-oss-date=20260426T222339Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5vPCe3agLB37vuydn%2FilXRjZdVHopfbpDz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbM99gJ14J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkqsTOVdrnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIa13rCaKWD5sagAE2N85Cn9DD2inU6xr65A5%2BhaFkcFuY8G%2FhLj7TBJtdOdJXNS8Hv167%2B18g66QkXDL7I2YCVnBp6mPYymZIMk6PNORNbkfBl3KTtkkwUi52Y6ItDNAuKCDn8IZKwAVojcwn1qS72nLlBPD%2B3Rw7NolrS7Ff3TSjh0ayUoNBM4doDCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NXzBWnmoVY9YtYSqt6iZkMRpF%2F20260426%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=8ec99a9afb7e0422f784deb48588791d1172adbb9779b4191eeab9b19939c9f9"
+			(at 292.1 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21603,8 +21887,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603"
-			(at 309.88 212.852 0)
+		(property "Description" "100mW 200kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603"
+			(at 292.1 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21622,7 +21906,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF1003T5E"
+		(property "Part Number" "0603WAF2003T5E"
 			(at 303.022 208.28 0)
 			(effects
 				(font
@@ -21632,17 +21916,16 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "100k"
-			(at 289.56 214.63 90)
+		(property "Display" "200K"
+			(at 292.1 214.63 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C25803"
+		(property "LCSC" "C25811"
 			(at 307.34 212.09 0)
 			(effects
 				(font
@@ -22009,7 +22292,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Lichen:33k_0603")
+		(lib_id "Lichen:39K_0603")
 		(at 598.17 182.88 90)
 		(mirror x)
 		(unit 1)
@@ -22026,7 +22309,7 @@
 				)
 			)
 		)
-		(property "Value" "33K"
+		(property "Value" "39K"
 			(at 598.17 180.34 90)
 			(effects
 				(font
@@ -22044,7 +22327,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706078424190976"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF3902T5E_C23153.pdf"
 			(at 614.934 183.896 0)
 			(effects
 				(font
@@ -22053,7 +22336,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "100mW 33kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603"
+		(property "Description" "100mW 39kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603"
 			(at 585.47 182.372 0)
 			(effects
 				(font
@@ -22072,7 +22355,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF3302T5E"
+		(property "Part Number" "0603WAF3902T5E"
 			(at 609.092 180.34 0)
 			(effects
 				(font
@@ -22082,7 +22365,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "33K"
+		(property "Display" "39K"
 			(at 598.17 186.69 90)
 			(effects
 				(font
@@ -22091,7 +22374,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C4216"
+		(property "LCSC" "C23153"
 			(at 612.902 183.388 0)
 			(effects
 				(font

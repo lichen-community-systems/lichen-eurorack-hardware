@@ -1399,6 +1399,266 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Lichen:TL071"
+			(pin_names
+				(offset 0.127)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TL071"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+				(at 1.27 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
+				(at 3.81 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "1.4mA 100pA 13V/us 18nV/√Hz@1kHz 18uV/℃ 36V 3mV 5.25MHz 65pA 86dB SOIC-8 FET Input Amplifier"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "Texas Instruments"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Part Number" "TL071CDR"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C14449"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "singel opamp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TSSOP*3x3mm*P0.65mm*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TL071_0_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TL071_1_1"
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 7.62 270)
+					(length 3.81)
+					(name "V+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 -7.62 90)
+					(length 3.81)
+					(name "V-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 0 2.54 270)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -7.62 90)
+					(length 5.08)
+					(name "NULL"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 2.54 -7.62 90)
+					(length 6.35)
+					(name "NULL"
+						(effects
+							(font
+								(size 0.508 0.508)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Lichen:TL074"
 			(pin_names
 				(offset 0.127)
@@ -2247,7 +2507,7 @@
 	)
 	(text "12V × 10K/(12K+10K) = 5.45V\n12K || 10K = 5.45K\n5.45V / 5450Ω = 1 mA\n"
 		(exclude_from_sim no)
-		(at 158.496 122.174 0)
+		(at 158.242 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2288,6 +2548,22 @@
 		)
 		(uuid "b318606c-a115-49ae-8004-94194770dd0d")
 	)
+	(text "TODO: 100nF decoupling caps on each power rail for each op amp."
+		(exclude_from_sim no)
+		(at 237.744 81.026 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "feb1590d-6b02-433e-ab4f-bf0e23e92053")
+	)
+	(junction
+		(at 184.15 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "17f6804d-e4e4-40ed-b380-0c7d09930a07")
+	)
 	(junction
 		(at 102.87 107.95)
 		(diameter 0)
@@ -2311,6 +2587,14 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bbf87c25-5ae6-4136-afc5-e98896d5c6c7")
+	)
+	(no_connect
+		(at 177.8 111.76)
+		(uuid "87377b34-eb7f-46d3-95c9-4dafc83befb9")
+	)
+	(no_connect
+		(at 175.26 111.76)
+		(uuid "b11ae0ce-db2d-41cd-a9af-adea1dea6e67")
 	)
 	(wire
 		(pts
@@ -2354,6 +2638,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 119.38) (xy 167.64 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a23cb42-0774-4e05-ae55-7defd1a6c4c3")
+	)
+	(wire
+		(pts
 			(xy 87.63 107.95) (xy 91.44 107.95)
 		)
 		(stroke
@@ -2361,6 +2655,16 @@
 			(type default)
 		)
 		(uuid "5e4865a4-6e15-467c-b876-fc20047f0741")
+	)
+	(wire
+		(pts
+			(xy 184.15 104.14) (xy 185.42 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c5b4c88-e97f-41e8-bbf9-fe59cece00ad")
 	)
 	(wire
 		(pts
@@ -2434,6 +2738,16 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 119.38) (xy 167.64 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1dfb052-d2a4-4bb2-b22b-3a01402b3184")
+	)
+	(wire
+		(pts
 			(xy 102.87 116.84) (xy 102.87 115.57)
 		)
 		(stroke
@@ -2441,6 +2755,16 @@
 			(type default)
 		)
 		(uuid "b835be37-166b-48c6-a0d0-4982685bdd7d")
+	)
+	(wire
+		(pts
+			(xy 182.88 104.14) (xy 184.15 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2435326-952b-4eda-8e05-838aee727ce2")
 	)
 	(wire
 		(pts
@@ -2484,6 +2808,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 104.14) (xy 184.15 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb171db5-00ca-4f20-9d1d-8e61069f169a")
+	)
+	(wire
+		(pts
 			(xy 74.93 111.76) (xy 74.93 119.38)
 		)
 		(stroke
@@ -2524,7 +2858,7 @@
 	)
 	(global_label "CV_NORM_5.5V"
 		(shape output)
-		(at 167.64 101.6 0)
+		(at 185.42 104.14 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2534,7 +2868,7 @@
 		)
 		(uuid "b84075b2-369d-4f40-8eff-c698cd291410")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 184.4138 101.6 0)
+			(at 202.1938 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3080,8 +3414,8 @@
 	)
 	(symbol
 		(lib_id "Lichen:TL074")
-		(at 222.25 101.6 0)
-		(mirror x)
+		(at 215.9 101.6 0)
+		(mirror y)
 		(unit 5)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3090,7 +3424,7 @@
 		(fields_autoplaced yes)
 		(uuid "34b26ea7-75ac-4e2a-b396-a54a70b325dc")
 		(property "Reference" "U7"
-			(at 218.44 100.3299 0)
+			(at 219.71 100.3299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3099,7 +3433,7 @@
 			)
 		)
 		(property "Value" "TL074"
-			(at 218.44 102.8699 0)
+			(at 219.71 102.8699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3108,7 +3442,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 220.98 104.14 0)
+			(at 217.17 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3117,7 +3451,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 223.52 106.68 0)
+			(at 214.63 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3126,7 +3460,7 @@
 			)
 		)
 		(property "Description" "Quad Low-Noise JFET-Input Operational Amplifiers, SOIC-14"
-			(at 222.25 101.6 0)
+			(at 215.9 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3135,7 +3469,7 @@
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
-			(at 222.25 101.6 0)
+			(at 215.9 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3144,7 +3478,7 @@
 			)
 		)
 		(property "Part Number" "TL074IDR"
-			(at 222.25 101.6 0)
+			(at 215.9 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3153,7 +3487,7 @@
 			)
 		)
 		(property "LCSC" "C6964"
-			(at 222.25 101.6 0)
+			(at 215.9 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3603,7 +3937,7 @@
 	)
 	(symbol
 		(lib_id "power:-12V")
-		(at 219.71 109.22 180)
+		(at 218.44 109.22 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3612,7 +3946,7 @@
 		(fields_autoplaced yes)
 		(uuid "4ef12b50-50c2-48ee-b4e5-ca536813636a")
 		(property "Reference" "#PWR026"
-			(at 219.71 105.41 0)
+			(at 218.44 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3621,7 +3955,7 @@
 			)
 		)
 		(property "Value" "-12V"
-			(at 219.71 114.3 0)
+			(at 218.44 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3629,7 +3963,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.71 109.22 0)
+			(at 218.44 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3638,7 +3972,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 109.22 0)
+			(at 218.44 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3647,7 +3981,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"-12V\""
-			(at 219.71 109.22 0)
+			(at 218.44 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4159,6 +4493,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:-12V")
+		(at 172.72 111.76 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "92859891-a375-4e76-b22c-af8606324e1e")
+		(property "Reference" "#PWR032"
+			(at 172.72 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "-12V"
+			(at 172.72 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 172.72 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"-12V\""
+			(at 172.72 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2ef64118-8da3-4ab7-95ee-830c3bf48704")
+		)
+		(instances
+			(project "lichen-stereo-latencies-board"
+				(path "/bee7e378-5971-4ef4-8c50-ca312a04ab0f/55664b27-2482-4e01-954d-d35136adf20d"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Lichen:TL074")
 		(at 233.68 101.6 0)
 		(unit 5)
@@ -4360,7 +4760,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 219.71 93.98 0)
+		(at 218.44 93.98 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4369,7 +4769,7 @@
 		(fields_autoplaced yes)
 		(uuid "a449f2a8-7977-47dd-ad7f-2e3fe419764d")
 		(property "Reference" "#PWR019"
-			(at 219.71 97.79 0)
+			(at 218.44 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4378,7 +4778,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 219.71 88.9 0)
+			(at 218.44 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4386,7 +4786,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.71 93.98 0)
+			(at 218.44 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4395,7 +4795,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 93.98 0)
+			(at 218.44 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4404,7 +4804,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 219.71 93.98 0)
+			(at 218.44 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4732,6 +5132,119 @@
 		)
 	)
 	(symbol
+		(lib_id "Lichen:TL071")
+		(at 175.26 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d4cd65a5-490c-4d2c-b2e2-e5ee3e1c0dfd")
+		(property "Reference" "U9"
+			(at 184.15 97.7198 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TL071"
+			(at 184.15 100.2598 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 176.53 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
+			(at 179.07 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1.4mA 100pA 13V/us 18nV/√Hz@1kHz 18uV/℃ 36V 3mV 5.25MHz 65pA 86dB SOIC-8 FET Input Amplifier"
+			(at 175.26 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 175.26 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part Number" "TL071CDR"
+			(at 175.26 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14449"
+			(at 175.26 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "6"
+			(uuid "f2df669b-f5f5-4df9-8e11-1602ff226dac")
+		)
+		(pin "2"
+			(uuid "d3cbdaaf-de78-44ee-8026-9aa0c43466c7")
+		)
+		(pin "7"
+			(uuid "c2890031-c338-4881-a390-7fb7f887e998")
+		)
+		(pin "4"
+			(uuid "c87e58f6-5874-4af9-b4f4-e8e7d5d57754")
+		)
+		(pin "3"
+			(uuid "d5a9c3a5-97b3-480a-90a5-e607c5846a09")
+		)
+		(pin "5"
+			(uuid "eab11338-c450-4900-a97c-cb923e4934c4")
+		)
+		(pin "8"
+			(uuid "691f89d6-a84a-48f6-92bc-92d4ed794c2f")
+		)
+		(pin "1"
+			(uuid "8f4f57fa-9040-4d62-959f-49a134fea923")
+		)
+		(instances
+			(project "lichen-stereo-latencies-board"
+				(path "/bee7e378-5971-4ef4-8c50-ca312a04ab0f/55664b27-2482-4e01-954d-d35136adf20d"
+					(reference "U9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 102.87 119.38 0)
 		(unit 1)
@@ -4858,6 +5371,72 @@
 			(project "lichen-stereo-latencies-board"
 				(path "/bee7e378-5971-4ef4-8c50-ca312a04ab0f/55664b27-2482-4e01-954d-d35136adf20d"
 					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 172.72 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e734a7ed-9139-4427-a3bb-0c0224bc5d9c")
+		(property "Reference" "#PWR024"
+			(at 172.72 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+12V"
+			(at 172.72 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 172.72 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 172.72 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "69d22531-cc1a-485d-8fdb-99c1837f1a15")
+		)
+		(instances
+			(project "lichen-stereo-latencies-board"
+				(path "/bee7e378-5971-4ef4-8c50-ca312a04ab0f/55664b27-2482-4e01-954d-d35136adf20d"
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)

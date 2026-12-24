@@ -131,7 +131,7 @@
 	(net 6 "/CARRIER_R_SOCKET")
 	(net 7 "/RM_L_SOCKET")
 	(net 8 "/PROGRAM_L_SOCKET")
-	(net 9 "/CARRER_L_SOCKET")
+	(net 9 "/CARRIER_L_SOCKET")
 	(net 10 "/PROGRAM_R_SOCKET")
 	(net 11 "Net-(D1-A)")
 	(net 12 "Net-(LED1-K)")
@@ -1862,7 +1862,7 @@
 		(path "/e2988100-9d20-4ad6-bf89-9358ea4c00cd")
 		(sheetname "/")
 		(sheetfile "lichen-crustose-processing-board.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start -1.33 24.19)
 			(end 1.33 24.19)
@@ -2107,7 +2107,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 9 "/CARRER_L_SOCKET")
+			(net 9 "/CARRIER_L_SOCKET")
 			(pinfunction "Pin_8")
 			(pintype "passive")
 			(uuid "8ba529b3-7a66-412f-99a9-14bdc8b4c0ff")
@@ -3748,7 +3748,7 @@
 		(path "/fdfc379c-2f94-4a53-bb12-6742b3217bb2/b522895d-023b-4107-9009-c3f1b8dff5ab")
 		(sheetname "/RingModulators/")
 		(sheetfile "RingModulators.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start -1.156 -14.554)
 			(end -1.156 7.442)
@@ -4037,7 +4037,7 @@
 		(path "/fdfc379c-2f94-4a53-bb12-6742b3217bb2/78f1c542-9c6b-4fc1-826b-23449c8845f9")
 		(sheetname "/RingModulators/")
 		(sheetfile "RingModulators.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 13.855 7.47)
 			(end 7.855 7.47)
@@ -4340,7 +4340,7 @@
 		(path "/fdfc379c-2f94-4a53-bb12-6742b3217bb2/2fe0cf74-e894-40a8-b35e-4becf7d63e71")
 		(sheetname "/RingModulators/")
 		(sheetfile "RingModulators.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start -1.56 -1.136)
 			(end -1.56 -1.236)
@@ -4600,7 +4600,7 @@
 		(path "/fdfc379c-2f94-4a53-bb12-6742b3217bb2/24fca2b3-27ec-4786-8baf-12706f288575")
 		(sheetname "/RingModulators/")
 		(sheetfile "RingModulators.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start -1.56 -1.136)
 			(end -1.56 -1.236)
@@ -4887,7 +4887,7 @@
 		(path "/43d8a65d-fe38-4c19-bd1b-c04314b2d689/b93b035a-dbf7-401d-86d7-3ef8cd7abc6c")
 		(sheetname "/Power/")
 		(sheetfile "Power.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start -8.636 3.429)
 			(end 8.636 3.429)
@@ -5226,7 +5226,7 @@
 		(path "/fdfc379c-2f94-4a53-bb12-6742b3217bb2/8ea1d900-09b3-4ff1-9988-b9219d5981f7")
 		(sheetname "/RingModulators/")
 		(sheetfile "RingModulators.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start 13.855 7.47)
 			(end 7.855 7.47)
@@ -5515,7 +5515,7 @@
 		(path "/fdfc379c-2f94-4a53-bb12-6742b3217bb2/ebec4403-e0c8-4078-846f-60233ab54ce9")
 		(sheetname "/RingModulators/")
 		(sheetfile "RingModulators.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start -1.156 -14.554)
 			(end -1.156 7.442)
@@ -5715,7 +5715,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 9 "/CARRER_L_SOCKET")
+			(net 9 "/CARRIER_L_SOCKET")
 			(pinfunction "5")
 			(pintype "passive")
 			(uuid "b043091f-7136-4afc-beb5-d5d40089b57d")
@@ -5818,7 +5818,7 @@
 		(path "/fdfc379c-2f94-4a53-bb12-6742b3217bb2/2ed0577b-2deb-423d-b90b-f92a58cfb83a")
 		(sheetname "/RingModulators/")
 		(sheetfile "RingModulators.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start -1.56 -1.136)
 			(end -1.56 -1.236)
@@ -6078,7 +6078,7 @@
 		(path "/fdfc379c-2f94-4a53-bb12-6742b3217bb2/8e06fbb8-b2b8-489e-8cff-edb800fe63b5")
 		(sheetname "/RingModulators/")
 		(sheetfile "RingModulators.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start -1.56 -1.136)
 			(end -1.56 -1.236)
@@ -6338,7 +6338,7 @@
 		(path "/fdfc379c-2f94-4a53-bb12-6742b3217bb2/455e8391-3814-4b40-8ea5-6dbd0bd7afdb")
 		(sheetname "/RingModulators/")
 		(sheetfile "RingModulators.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start -1.56 -1.136)
 			(end -1.56 -1.236)
@@ -6598,7 +6598,7 @@
 		(path "/fdfc379c-2f94-4a53-bb12-6742b3217bb2/ae57825a-27d6-40b7-a21a-cc80f49bc312")
 		(sheetname "/RingModulators/")
 		(sheetfile "RingModulators.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start -1.56 -1.136)
 			(end -1.56 -1.236)
@@ -6858,7 +6858,7 @@
 		(path "/fdfc379c-2f94-4a53-bb12-6742b3217bb2/a2f78fbd-03bd-473c-a8c3-6e4e6146bd56")
 		(sheetname "/RingModulators/")
 		(sheetfile "RingModulators.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start -1.56 -1.136)
 			(end -1.56 -1.236)
@@ -7118,7 +7118,7 @@
 		(path "/fdfc379c-2f94-4a53-bb12-6742b3217bb2/db4b7fb0-722f-4e77-a552-cca9b981c965")
 		(sheetname "/RingModulators/")
 		(sheetfile "RingModulators.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start -1.56 -1.136)
 			(end -1.56 -1.236)

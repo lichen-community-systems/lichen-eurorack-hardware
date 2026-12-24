@@ -2985,7 +2985,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono"
+		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono_Right_Overhang"
 			(at 122.174 120.142 0)
 			(effects
 				(font

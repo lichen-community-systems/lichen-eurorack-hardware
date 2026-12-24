@@ -1392,7 +1392,7 @@
 		)
 		(uuid "8b320bf9-5aa3-4416-a59e-af36b64c7e8c")
 	)
-	(label "CARRER_L_SOCKET"
+	(label "CARRIER_L_SOCKET"
 		(at 145.542 129.032 0)
 		(effects
 			(font

@@ -5998,7 +5998,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2"
+		(property "Footprint" "Lichen:C_Rect_L7.2mm_W5.0mm_P5.00mm_Kemet"
 			(at 214.63 47.2948 0)
 			(effects
 				(font
@@ -7434,7 +7434,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2"
+		(property "Footprint" "Lichen:C_Rect_L7.2mm_W5.0mm_P5.00mm_Kemet"
 			(at 214.63 91.7448 0)
 			(effects
 				(font
@@ -9413,7 +9413,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2"
+		(property "Footprint" "Lichen:C_Rect_L7.2mm_W5.0mm_P5.00mm_Kemet"
 			(at 86.36 79.0448 0)
 			(effects
 				(font
@@ -11513,7 +11513,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2"
+		(property "Footprint" "Lichen:C_Rect_L7.2mm_W5.0mm_P5.00mm_Kemet"
 			(at 86.36 47.2948 0)
 			(effects
 				(font

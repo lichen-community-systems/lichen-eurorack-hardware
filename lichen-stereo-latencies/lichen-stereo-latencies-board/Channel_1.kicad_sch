@@ -1163,6 +1163,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "TODO: Current-limiting resistors between \nCV_*_ATTEN and Pin 2 of the vactrols.\nRoughly 410R for 0-10V input range or 160R for 0-5V.\nR = (Vcv - Vled) / 0.020\ndata sheet: \nmaximum vactrol LED current is rated at 0.020 A, \nforward voltage at up to 2.5V (no typical or min)"
+		(exclude_from_sim no)
+		(at 237.998 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2760781a-b50b-4a8e-95ee-887336616702")
+	)
 	(text "Unity gain buffer,\n100k input impedance."
 		(exclude_from_sim no)
 		(at 140.208 67.31 0)
