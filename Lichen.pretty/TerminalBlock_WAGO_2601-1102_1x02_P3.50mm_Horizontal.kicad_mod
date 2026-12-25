@@ -220,7 +220,7 @@
 		(uuid "9c4a32aa-627b-4bda-92e8-9c1ca3b3fb9c")
 	)
 	(embedded_fonts no)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/WAGO_2601-1102/2601-1102.stp"
+	(model "${LICHEN_KICAD_DIR}/Lichen.3dshapes/2601-1102.stp"
 		(offset
 			(xyz 4.5 0 0.5)
 		)

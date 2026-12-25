@@ -189,7 +189,7 @@
 		(uuid "359c5a1d-cbac-4646-9ee9-155e5df5bc2e")
 	)
 	(embedded_fonts no)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/Coilcraft_XFL4020/Coilcraft-XFL4020.STEP"
+	(model "${LICHEN_KICAD_DIR}/../lichen-kicad-private-libraries/Lichen_Private.3dshapes/Coilcraft-XFL4020.STEP"
 		(offset
 			(xyz 0 0 0)
 		)

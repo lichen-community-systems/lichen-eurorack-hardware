@@ -332,7 +332,7 @@
 		(uuid "710a64e7-00ed-4777-9575-92c1742f06a6")
 	)
 	(embedded_fonts no)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/LIB_434133025816/434133025816/3D/434133025816.stp"
+	(model "${LICHEN_KICAD_DIR}/../lichen-kicad-private-libraries/Lichen_Private.3dshapes/434133025816.stp"
 		(offset
 			(xyz 0 0 0)
 		)

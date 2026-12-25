@@ -403,7 +403,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/AudioJacks/AudioJacks.3dshapes/PJ398SM.step"
+	(model "${LICHEN_KICAD_DIR}/Lichen.3dshapes/PJ398SM.step"
 		(offset
 			(xyz 0 0 0)
 		)

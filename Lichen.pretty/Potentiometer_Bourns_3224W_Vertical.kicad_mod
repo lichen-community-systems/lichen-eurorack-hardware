@@ -208,7 +208,7 @@
 		(uuid "a7f9c449-0456-4d23-a6dc-f8c698fcba16")
 	)
 	(embedded_fonts no)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/Bourns-3224W-1-503E/3224W.stp"
+	(model "${LICHEN_KICAD_DIR}/../lichen-kicad-private-libraries/Lichen_Private.3dshapes/3224W.stp"
 		(offset
 			(xyz 0.24 1.75 3)
 		)

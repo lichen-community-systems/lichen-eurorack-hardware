@@ -317,7 +317,7 @@
 		(uuid "789ee9e5-f471-4dea-9dd6-3bb31f4ea920")
 	)
 	(embedded_fonts no)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/USB-C-Molex-2012670005/2012670005.stp"
+	(model "${LICHEN_KICAD_DIR}/../lichen-kicad-private-libraries/Lichen_Private.3dshapes/2012670005.stp"
 		(offset
 			(xyz -5.5 -0.13 -3.5)
 		)

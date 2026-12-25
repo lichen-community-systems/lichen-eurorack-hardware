@@ -592,7 +592,7 @@
 		(uuid "5cd6b4b3-c370-4c30-bfc3-6007fdb9291a")
 	)
 	(embedded_fonts no)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/TPS25810/RVC0020A.stp"
+	(model "${LICHEN_KICAD_DIR}/../lichen-kicad-private-libraries/Lichen_Private.3dshapes/RVC0020A.stp"
 		(offset
 			(xyz 0 0 0)
 		)

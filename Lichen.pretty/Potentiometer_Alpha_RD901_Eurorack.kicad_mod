@@ -403,7 +403,7 @@
 		(uuid "1d1312a8-9b96-4d04-9864-8039e3d47fdb")
 	)
 	(embedded_fonts no)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/EurorackModelsFromMouser/LIB_RD901F-40-15F-B10K-00DL1/RD901F-40-15F-B10K-00DL1/3D/RD901F-40-15F-B10K-00DL1.stp"
+	(model "${LICHEN_KICAD_DIR}/../lichen-kicad-private-libraries/Lichen_Private.3dshapes/RD901F-40-15F-B10K-00DL1.stp"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -2083,7 +2083,7 @@
 		(layers "F.Cu" "F.Mask")
 		(uuid "aadc3df5-0e2d-4f3d-b72e-6f184da74c89")
 	)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/KiCad-RP-Pico-main/RP-Pico Libraries/Pico.wrl"
+	(model "${LICHEN_KICAD_DIR}/Lichen.3dshapes/Pico.wrl"
 		(offset
 			(xyz 0 0 0)
 		)

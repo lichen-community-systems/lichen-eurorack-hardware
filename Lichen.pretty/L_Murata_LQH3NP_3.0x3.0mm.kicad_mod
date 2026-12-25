@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "9.0")
 	(layer "F.Cu")
-	(descr "Inductor, Murata, LQH3NP series, 1212 (3030), 3.0x3.0mm. Lands from Murata Standard Land Pattern Dimensions, https://media.digikey.com/pdf/Data%20Sheets/Murata%20PDFs/LQx_Land-Patterns.pdf. The 3D model is a generic one, 1.2mm tall, the maximum height of the LQH3NPN_JR parts")
+	(descr "Inductor, Murata, LQH3NPN_JR parts, 3.0x3.0mm, 1.2mm maximum height. Lands from Murata specification JELF243A_0114P-01, section 12.1. The 3D model is a generic one")
 	(tags "inductor murata lqh3np lqh3npn 1212 3030")
 	(property "Reference" "REF**"
 		(at 0 -2.6 0)
@@ -53,8 +53,8 @@
 	)
 	(attr smd)
 	(fp_line
-		(start -1.2 -1.91)
-		(end 1.2 -1.91)
+		(start -1.5 -1.66)
+		(end 1.5 -1.66)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -63,8 +63,8 @@
 		(uuid "a49c5259-3a58-4e4f-ba2a-cd8e76c6d1e0")
 	)
 	(fp_line
-		(start -1.2 1.91)
-		(end 1.2 1.91)
+		(start -1.5 1.66)
+		(end 1.5 1.66)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -73,8 +73,8 @@
 		(uuid "74e0419b-4467-48c2-a97a-6280c80b5f92")
 	)
 	(fp_rect
-		(start -1.9 -1.9)
-		(end 1.9 1.9)
+		(start -1.85 -1.85)
+		(end 1.85 1.85)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -105,42 +105,16 @@
 			)
 		)
 	)
-	(pad "1" smd custom
-		(at -0.85 0)
-		(size 0.7 3.3)
+	(pad "1" smd rect
+		(at -1.1 0)
+		(size 0.8 2.7)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(options
-			(clearance outline)
-			(anchor rect)
-		)
-		(primitives
-			(gr_poly
-				(pts
-					(xy 0.35 -1.65) (xy -0.35 -1.65) (xy -0.8 -0.9) (xy -0.8 0.9) (xy -0.35 1.65) (xy 0.35 1.65)
-				)
-				(width 0)
-				(fill yes)
-			)
-		)
 		(uuid "a1bf9c11-58d2-485c-b344-ee864d0dad7f")
 	)
-	(pad "2" smd custom
-		(at 0.85 0)
-		(size 0.7 3.3)
+	(pad "2" smd rect
+		(at 1.1 0)
+		(size 0.8 2.7)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(options
-			(clearance outline)
-			(anchor rect)
-		)
-		(primitives
-			(gr_poly
-				(pts
-					(xy -0.35 -1.65) (xy 0.35 -1.65) (xy 0.8 -0.9) (xy 0.8 0.9) (xy 0.35 1.65) (xy -0.35 1.65)
-				)
-				(width 0)
-				(fill yes)
-			)
-		)
 		(uuid "f3af52e3-1a20-494f-ad42-c85166131660")
 	)
 	(embedded_fonts no)

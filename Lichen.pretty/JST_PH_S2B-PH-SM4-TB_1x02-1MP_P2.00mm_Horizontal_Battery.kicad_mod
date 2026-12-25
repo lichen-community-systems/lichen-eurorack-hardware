@@ -480,7 +480,7 @@
 		(uuid "9881d81b-91fc-46c2-8821-5d1feefa4b6b")
 	)
 	(embedded_fonts no)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/S2B_PH_SM4_TB/S2B-PH-SM4-TB.step"
+	(model "${LICHEN_KICAD_DIR}/../lichen-kicad-private-libraries/Lichen_Private.3dshapes/S2B-PH-SM4-TB.step"
 		(offset
 			(xyz 0 -4.5 0)
 		)

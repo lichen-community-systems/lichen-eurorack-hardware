@@ -218,7 +218,7 @@
 		(uuid "9271b763-01d5-4410-b85e-448e8daa9be3")
 	)
 	(embedded_fonts no)
-	(model "${KISYS3DMOD}/Capacitor_SMD.3dshapes/C_1210_3225Metric.wrl"
+	(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)

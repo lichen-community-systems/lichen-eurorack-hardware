@@ -410,7 +410,7 @@
 		(uuid "6211e65a-4c7e-4f55-ac1c-acbcc695b724")
 	)
 	(embedded_fonts no)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/TPS61230DRCR/DRC0010G.stp"
+	(model "${LICHEN_KICAD_DIR}/../lichen-kicad-private-libraries/Lichen_Private.3dshapes/DRC0010G.stp"
 		(offset
 			(xyz 0 0 0)
 		)

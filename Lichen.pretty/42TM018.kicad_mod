@@ -281,7 +281,7 @@
 		(uuid "8929d05a-28b2-42a7-8800-f7b513607f16")
 	)
 	(embedded_fonts no)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/42TM018/42TM018-RC.stp"
+	(model "${LICHEN_KICAD_DIR}/../lichen-kicad-private-libraries/Lichen_Private.3dshapes/42TM018-RC.stp"
 		(offset
 			(xyz 6.35 -3.556 0)
 		)

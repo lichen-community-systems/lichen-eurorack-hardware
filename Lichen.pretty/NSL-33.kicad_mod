@@ -374,7 +374,7 @@
 		(uuid "22b0f6f4-1e16-420e-bcbc-a95b6d18559b")
 	)
 	(embedded_fonts no)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/NSL-32SR2S/NSL-32SR2S.STEP"
+	(model "${LICHEN_KICAD_DIR}/../lichen-kicad-private-libraries/Lichen_Private.3dshapes/NSL-32SR2S.STEP"
 		(offset
 			(xyz 4.97 -1.25 0)
 		)

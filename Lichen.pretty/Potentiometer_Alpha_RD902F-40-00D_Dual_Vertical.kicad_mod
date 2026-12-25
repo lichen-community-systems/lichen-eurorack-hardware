@@ -339,7 +339,7 @@
 		(uuid "10055faf-7112-485e-86a9-fb8253b9ca6f")
 	)
 	(embedded_fonts no)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/RD902F-40-00D/RD902F-40-00D.stp"
+	(model "${LICHEN_KICAD_DIR}/../lichen-kicad-private-libraries/Lichen_Private.3dshapes/RD902F-40-00D.stp"
 		(offset
 			(xyz 0 0 0)
 		)

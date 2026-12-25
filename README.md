@@ -21,4 +21,6 @@ copyright holder waives article 3 of the license with respect to these designs
 and any generated files which use data provided as part of the
 'Licensed Material'.
 
-Some parts in these libraries are by Winterbloom, Electrosmith, Raspberry Pi, TPCWare, and 4ms. [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md) lists them and includes their licenses.
+### Third Party Licenses
+
+[Licenses for third-party parts and models](third-party-licenses.md).

@@ -372,7 +372,7 @@
 		(uuid "c567140c-1147-426d-acfa-d38cdc7e8efc")
 	)
 	(embedded_fonts no)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/HRO_TYPE-C-31-M-12/HRO_TYPE-C-31-M-12.step"
+	(model "${LICHEN_KICAD_DIR}/../lichen-kicad-private-libraries/Lichen_Private.3dshapes/HRO_TYPE-C-31-M-12.step"
 		(offset
 			(xyz -4.47 -3.5 0)
 		)

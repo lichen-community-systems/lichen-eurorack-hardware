@@ -142,7 +142,7 @@
 		(uuid "d5070e64-1498-41f8-9eda-f002b86c1c24")
 	)
 	(embedded_fonts no)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/R82DC4100AA60J/3D/R82DC4100AA60J.stp"
+	(model "${LICHEN_KICAD_DIR}/../lichen-kicad-private-libraries/Lichen_Private.3dshapes/R82DC4100AA60J.stp"
 		(offset
 			(xyz -1.25 2.5 0.1)
 		)

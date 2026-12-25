@@ -325,7 +325,7 @@
 		(uuid "61883a94-3505-48fe-b29e-1cd229eef7af")
 	)
 	(embedded_fonts no)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/EurorackModelsFromMouser/BHR-10-VUA/3D/BHR-10-VUA.stp"
+	(model "${LICHEN_KICAD_DIR}/../lichen-kicad-private-libraries/Lichen_Private.3dshapes/BHR-10-VUA.stp"
 		(offset
 			(xyz 0 0 0)
 		)

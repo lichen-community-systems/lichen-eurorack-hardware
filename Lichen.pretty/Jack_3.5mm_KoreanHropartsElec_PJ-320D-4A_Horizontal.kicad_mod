@@ -407,7 +407,7 @@
 		(uuid "472bb11c-784c-42fa-af39-7fe2fe324a0f")
 	)
 	(embedded_fonts no)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/PJ-320D/PJ-320D-A--3DModel-STEP-56544.STEP"
+	(model "${LICHEN_KICAD_DIR}/../lichen-kicad-private-libraries/Lichen_Private.3dshapes/PJ-320D-A--3DModel-STEP-56544.STEP"
 		(offset
 			(xyz -1.25 0.1 0)
 		)

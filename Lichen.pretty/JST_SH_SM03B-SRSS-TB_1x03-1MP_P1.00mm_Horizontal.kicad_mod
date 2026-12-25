@@ -419,7 +419,7 @@
 		(uuid "3d59b20c-4fa1-4346-a6ed-bab2f079b7d0")
 	)
 	(embedded_fonts no)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/LIB_SM03B-SRSS-TB_LF__SN_/SM03B-SRSS-TB_LF__SN_/3D/SM03B-SRSS-TB_LF__SN_.stp"
+	(model "${LICHEN_KICAD_DIR}/../lichen-kicad-private-libraries/Lichen_Private.3dshapes/SM03B-SRSS-TB_LF__SN_.stp"
 		(offset
 			(xyz 0 1.5 3)
 		)

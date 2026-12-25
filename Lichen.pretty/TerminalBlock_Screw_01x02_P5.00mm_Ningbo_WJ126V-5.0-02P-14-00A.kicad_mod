@@ -181,7 +181,7 @@
 		(uuid "7e8b6574-83d9-4816-8039-44ec98628cd1")
 	)
 	(embedded_fonts no)
-	(model "/Users/colin/Documents/KiCad/Components and Footprints/TB003-500-P02BE/3D Model/Same_Sky_TB003-500-P02BE.step"
+	(model "${LICHEN_KICAD_DIR}/../lichen-kicad-private-libraries/Lichen_Private.3dshapes/Same_Sky_TB003-500-P02BE.step"
 		(offset
 			(xyz 7.5 -3.9 0)
 		)
