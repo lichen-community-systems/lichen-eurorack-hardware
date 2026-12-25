@@ -204,17 +204,6 @@
 		(uuid "9b23f55d-6f8c-4831-a825-22d63e7b638c")
 	)
 	(embedded_fonts no)
-	(model "Resistors_SMD.3dshapes/R_0603.wrl"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 	(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 		(offset
 			(xyz 0 0 0)

@@ -16209,7 +16209,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Lichen:Jack_3.5mm_PJ322_Horizontal"
+		(property "Footprint" "Lichen:Jack_3.5mm_PJ332A_Horizontal"
 			(at 0 0 0)
 			(effects
 				(font
@@ -28953,7 +28953,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Lichen:NSL-32"
+		(property "Footprint" "Lichen:NSL-33"
 			(at 0 -11.684 0)
 			(effects
 				(font
@@ -31285,7 +31285,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "Pimoroni_LiPi_SHIM_for_Pico"
+	(symbol "Pimoroni_LiPo_SHIM_for_Pico"
 		(pin_names
 			(offset 1.016)
 		)
@@ -31308,7 +31308,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Lichen:Pimoroni LiPo SHIM for Pico"
 			(at 2.54 3.81 0)
 			(effects
 				(font
@@ -31334,7 +31334,7 @@
 				(hide yes)
 			)
 		)
-		(symbol "Pimoroni_LiPi_SHIM_for_Pico_0_1"
+		(symbol "Pimoroni_LiPo_SHIM_for_Pico_0_1"
 			(rectangle
 				(start -3.81 10.16)
 				(end 3.81 -10.16)
@@ -31347,7 +31347,7 @@
 				)
 			)
 		)
-		(symbol "Pimoroni_LiPi_SHIM_for_Pico_1_1"
+		(symbol "Pimoroni_LiPo_SHIM_for_Pico_1_1"
 			(pin bidirectional line
 				(at -8.89 8.89 0)
 				(length 5.08)
@@ -37759,7 +37759,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DFN_QFN:Texas_VQFN-HR-12_2x2.5mm_P0.5mm"
 			(at 0 0 0)
 			(effects
 				(font
@@ -39815,7 +39815,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Lichen:42TM018"
 			(at 0 0 0)
 			(effects
 				(font
