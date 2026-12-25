@@ -34,7 +34,7 @@
 					(hide yes)
 				)
 			)
-			(property "Footprint" "PCM_4ms_Capacitor:C_0805"
+			(property "Footprint" "Lichen:C_0805"
 				(at -2.286 -9.906 0)
 				(effects
 					(font
@@ -1592,7 +1592,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0805"
+		(property "Footprint" "Lichen:C_0805"
 			(at 167.64 66.04 0)
 			(effects
 				(font
@@ -1840,7 +1840,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0805"
+		(property "Footprint" "Lichen:C_0805"
 			(at 182.88 66.04 0)
 			(effects
 				(font

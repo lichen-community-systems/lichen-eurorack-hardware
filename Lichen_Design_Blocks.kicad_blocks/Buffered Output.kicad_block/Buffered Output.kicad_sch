@@ -33,7 +33,7 @@
 					(hide yes)
 				)
 			)
-			(property "Footprint" "PCM_4ms_Resistor:R_0603"
+			(property "Footprint" "Lichen:R_0603"
 				(at -2.54 -12.7 0)
 				(effects
 					(font
@@ -197,7 +197,7 @@
 					(hide yes)
 				)
 			)
-			(property "Footprint" "PCM_4ms_Resistor:R_0603"
+			(property "Footprint" "Lichen:R_0603"
 				(at -2.54 -16.002 0)
 				(effects
 					(font
@@ -360,7 +360,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_4ms_Capacitor:C_0603"
+			(property "Footprint" "Lichen:C_0603"
 				(at -2.54 -5.08 0)
 				(effects
 					(font
@@ -542,7 +542,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_4ms_Package_SOIC:SOIC-8-1EP_3.9x4.9mm_Pitch1.27mm_HandSolder"
+			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 				(at 0 0 0)
 				(effects
 					(font

@@ -209,7 +209,7 @@
 					(hide yes)
 				)
 			)
-			(property "Footprint" "PCM_4ms_Capacitor:C_0805"
+			(property "Footprint" "Lichen:C_0805"
 				(at -2.54 -16.764 0)
 				(effects
 					(font

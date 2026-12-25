@@ -1344,7 +1344,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at -2.54 -5.08 0)
 			(effects
 				(font
@@ -2059,7 +2059,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
+		(property "Footprint" "Lichen:C_0603"
 			(at -2.54 -5.08 0)
 			(effects
 				(font
@@ -2738,7 +2738,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at -2.54 -5.08 0)
 			(effects
 				(font
@@ -3096,7 +3096,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
+		(property "Footprint" "Lichen:C_0603"
 			(at -2.54 -5.08 0)
 			(effects
 				(font
@@ -3285,7 +3285,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
+		(property "Footprint" "Lichen:C_0603"
 			(at -2.54 -5.08 0)
 			(effects
 				(font
@@ -3653,7 +3653,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "4ms_Capacitor:C_0805"
+		(property "Footprint" "Lichen:C_0805"
 			(at -2.54 -5.08 0)
 			(effects
 				(font
@@ -5186,7 +5186,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at -2.54 -5.08 0)
 			(effects
 				(font
@@ -6889,7 +6889,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
+		(property "Footprint" "Lichen:C_0603"
 			(at -2.54 -5.08 0)
 			(effects
 				(font
@@ -7599,7 +7599,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
+		(property "Footprint" "Lichen:C_0603"
 			(at -2.54 -5.08 0)
 			(effects
 				(font
@@ -7787,7 +7787,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
+		(property "Footprint" "Lichen:C_0603"
 			(at -2.54 -5.08 0)
 			(effects
 				(font
@@ -12045,7 +12045,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at -2.286 -9.906 0)
 			(effects
 				(font
@@ -12565,7 +12565,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
+		(property "Footprint" "Lichen:R_0603"
 			(at -2.54 -12.7 0)
 			(effects
 				(font
@@ -13564,7 +13564,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
+		(property "Footprint" "Lichen:R_0603"
 			(at -2.54 -12.7 0)
 			(effects
 				(font
@@ -14158,7 +14158,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
+		(property "Footprint" "Lichen:R_0603"
 			(at -2.54 -12.7 0)
 			(effects
 				(font
@@ -14659,7 +14659,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
+		(property "Footprint" "Lichen:R_0603"
 			(at -2.54 -12.7 0)
 			(effects
 				(font
@@ -14997,7 +14997,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
+		(property "Footprint" "Lichen:R_0603"
 			(at -2.54 -12.7 0)
 			(effects
 				(font
@@ -17883,7 +17883,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Package_SOIC:SOIC-16_3.9x9.9mm_Pitch1.27mm"
+		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
 			(at 3.81 -19.05 0)
 			(effects
 				(font
@@ -21670,7 +21670,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "4ms_Resistor:R_0603"
+		(property "Footprint" "Lichen:R_0603"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21872,7 +21872,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "4ms_Resistor:R_0603"
+		(property "Footprint" "Lichen:R_0603"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22490,7 +22490,7 @@
 				)
 			)
 		)
-		(property "Footprint" "4ms_Package_SOT:SOT223"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
 			(at 0 6.985 0)
 			(effects
 				(font
@@ -22674,7 +22674,7 @@
 				)
 			)
 		)
-		(property "Footprint" "4ms_Package_SOT:SOT223"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
 			(at 0 6.985 0)
 			(effects
 				(font
@@ -24422,7 +24422,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "4ms_Package_SOT:SOT23-3_PO132"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 0 -5.715 0)
 			(effects
 				(font
@@ -25694,7 +25694,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:L_pol_2016"
+		(property "Footprint" "Lichen:L_pol_2016"
 			(at 0 0 0)
 			(effects
 				(font
@@ -30457,7 +30457,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RPi_Pico:RPi_PicoW_SMD_TH"
+		(property "Footprint" "Lichen:RPi_PicoW_SMD_TH"
 			(at 0 0 90)
 			(effects
 				(font

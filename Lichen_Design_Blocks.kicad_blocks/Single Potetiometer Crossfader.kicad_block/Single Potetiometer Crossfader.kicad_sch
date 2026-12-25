@@ -423,7 +423,7 @@
 					(hide yes)
 				)
 			)
-			(property "Footprint" "PCM_4ms_Resistor:R_0603"
+			(property "Footprint" "Lichen:R_0603"
 				(at -2.54 -12.7 0)
 				(effects
 					(font
@@ -588,7 +588,7 @@
 					(hide yes)
 				)
 			)
-			(property "Footprint" "PCM_4ms_Capacitor:C_0603"
+			(property "Footprint" "Lichen:C_0603"
 				(at -2.54 -5.08 0)
 				(effects
 					(font
@@ -1544,7 +1544,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Package_SOIC:SOIC-14_3.9x8.65mm_Pitch1.27mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 95.25 152.4 0)
 			(effects
 				(font
@@ -1676,7 +1676,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
+		(property "Footprint" "Lichen:R_0603"
 			(at 107.95 132.08 0)
 			(effects
 				(font
@@ -1782,7 +1782,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
+		(property "Footprint" "Lichen:R_0603"
 			(at 92.71 154.94 0)
 			(effects
 				(font
@@ -1889,7 +1889,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
+		(property "Footprint" "Lichen:C_0603"
 			(at 140.97 147.32 0)
 			(effects
 				(font
@@ -2072,7 +2072,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
+		(property "Footprint" "Lichen:R_0603"
 			(at 148.59 153.67 0)
 			(effects
 				(font
@@ -2179,7 +2179,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
+		(property "Footprint" "Lichen:R_0603"
 			(at 92.71 144.78 0)
 			(effects
 				(font
@@ -2377,7 +2377,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
+		(property "Footprint" "Lichen:C_0603"
 			(at 100.33 125.73 0)
 			(effects
 				(font
@@ -2598,7 +2598,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
+		(property "Footprint" "Lichen:R_0603"
 			(at 88.9 147.32 0)
 			(effects
 				(font
@@ -2837,7 +2837,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
+		(property "Footprint" "Lichen:R_0603"
 			(at 130.81 175.26 0)
 			(effects
 				(font
@@ -2944,7 +2944,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
+		(property "Footprint" "Lichen:R_0603"
 			(at 130.81 157.48 0)
 			(effects
 				(font
