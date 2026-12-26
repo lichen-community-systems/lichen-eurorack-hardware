@@ -1,7 +1,7 @@
 (kicad_pcb
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(general
 		(thickness 1.59)
 		(legacy_teardrops no)
@@ -71,7 +71,20 @@
 		)
 		(pad_to_mask_clearance 0)
 		(allow_soldermask_bridges_in_footprints no)
-		(tenting front back)
+		(tenting
+			(front yes)
+			(back yes)
+		)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(filling no)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -80,15 +93,12 @@
 			(usegerberattributes yes)
 			(usegerberadvancedattributes yes)
 			(creategerberjobfile yes)
-			(dashed_line_dash_ratio 12.000000)
-			(dashed_line_gap_ratio 3.000000)
+			(dashed_line_dash_ratio 12)
+			(dashed_line_gap_ratio 3)
 			(svgprecision 4)
 			(plotframeref no)
 			(mode 1)
 			(useauxorigin no)
-			(hpglpennumber 1)
-			(hpglpenspeed 20)
-			(hpglpendiameter 15.000000)
 			(pdf_front_fp_property_popups yes)
 			(pdf_back_fp_property_popups yes)
 			(pdf_metadata yes)
@@ -112,39 +122,14 @@
 			(outputdirectory "")
 		)
 	)
-	(net 0 "")
-	(net 1 "L_OUTPUT")
-	(net 2 "CV_R1_BUFFERED")
-	(net 3 "CV_L1_ATTEN")
-	(net 4 "R1_INPUT")
-	(net 5 "CV_L1_BUFFERED")
-	(net 6 "R_OUTPUT")
-	(net 7 "CV_R1_ATTEN")
-	(net 8 "CV1_INPUT")
-	(net 9 "L1_INPUT")
-	(net 10 "R2_INPUT")
-	(net 11 "GND")
-	(net 12 "CV_R2_BUFFERED")
-	(net 13 "L2_INPUT")
-	(net 14 "CV_L2_ATTEN")
-	(net 15 "CV_R2_ATTEN")
-	(net 16 "CV_NORM_5.5V")
-	(net 17 "CV_L2_BUFFERED")
-	(net 18 "CV2_INPUT")
-	(net 19 "unconnected-(J4-PadTN)")
-	(net 20 "unconnected-(J9-PadTN)")
-	(net 21 "unconnected-(J10-PadTN)")
-	(net 22 "unconnected-(J2-Pin_10-Pad10)")
-	(net 23 "unconnected-(J2-Pin_8-Pad8)")
-	(net 24 "unconnected-(J7-PadTN)")
-	(footprint "Lichen:Audio_Jack_Thonkiconn_Mono_Left_Overhang"
+	(footprint "Lichen:Audio_Jack_Thonkiconn_Mono"
 		(layer "F.Cu")
 		(uuid "02eb5274-a7de-4f80-bb0b-d950f7f27a8f")
 		(at 105 196.75)
 		(descr "TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)")
 		(tags "WQP-PJ398SM WQP-PJ301M-12 TRS 3.5mm mono vertical jack thonkiconn qingpu")
 		(property "Reference" "J7"
-			(at -3.5 -5.25 180)
+			(at 0 7.44 0)
 			(layer "F.SilkS")
 			(uuid "1a14167e-357f-4afd-a636-eb98e3b2e3a9")
 			(effects
@@ -155,7 +140,7 @@
 			)
 		)
 		(property "Value" "Thonkiconn_Mono_Audio_Jack"
-			(at 0 -1.48 180)
+			(at 0 -1.48 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "97afd846-b6a7-4d43-a78d-732096cbe46b")
@@ -235,7 +220,18 @@
 		(path "/093ff7ba-8952-45dd-aca0-ec9ecd2260b7")
 		(sheetname "/")
 		(sheetfile "lichen-stereo-latencies-controls.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -4.5 -4.5)
+			(end -4.5 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f8370d2b-9ce0-45df-9184-b3884bfa35de")
+		)
 		(fp_line
 			(start -1.27 -7.69)
 			(end -1.27 -6.85)
@@ -258,7 +254,7 @@
 		)
 		(fp_line
 			(start -0.8 6)
-			(end -4.3 6)
+			(end -4.5 6)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -268,7 +264,7 @@
 		)
 		(fp_line
 			(start -0.72 -4.5)
-			(end -4.3 -4.5)
+			(end -4.5 -4.5)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -459,7 +455,7 @@
 			(uuid "d64c8bc4-0e64-43a5-92c4-58ad7f6da7cf")
 		)
 		(fp_text user "KEEPOUT"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "Cmts.User")
 			(uuid "cbcb4c20-37b3-47e0-bfc7-a90c8ad319af")
 			(effects
@@ -470,7 +466,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.52 180)
+			(at 0 1.52 0)
 			(layer "F.Fab")
 			(uuid "92419e00-27c8-4b85-a2b9-f96a8737f8d2")
 			(effects
@@ -486,7 +482,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 11 "GND")
+			(net "GND")
 			(pintype "passive")
 			(uuid "6ba338f7-f5d2-4c50-9501-4a577cbf3c65")
 		)
@@ -496,7 +492,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 13 "L2_INPUT")
+			(net "L2_INPUT")
 			(pintype "passive")
 			(uuid "88d74370-ccd0-42bf-b53c-d1f6e9007525")
 		)
@@ -506,13 +502,11 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 24 "unconnected-(J7-PadTN)")
+			(net "unconnected-(J7-PadTN)")
 			(pintype "passive+no_connect")
 			(uuid "80f8e20e-9de3-4965-aff5-85401f03a3a5")
 		)
 		(zone
-			(net 0)
-			(net_name "")
 			(layer "F.Cu")
 			(uuid "9dffaec6-05b6-4459-8136-46a43a87da26")
 			(hatch full 0.508)
@@ -520,7 +514,6 @@
 				(clearance 0)
 			)
 			(min_thickness 0.254)
-			(filled_areas_thickness no)
 			(keepout
 				(tracks not_allowed)
 				(vias not_allowed)
@@ -535,6 +528,7 @@
 			(fill
 				(thermal_gap 0.508)
 				(thermal_bridge_width 0.508)
+				(island_removal_mode 0)
 			)
 			(polygon
 				(pts
@@ -552,7 +546,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "/Users/colin/Documents/KiCad/Components and Footprints/AudioJacks/AudioJacks.3dshapes/PJ398SM.step"
+		(model "${LICHEN_KICAD_DIR}/Lichen.3dshapes/PJ398SM.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -648,7 +642,8 @@
 		(path "/f53b17df-f41f-4cac-a232-f910e21e8498")
 		(sheetname "/")
 		(sheetfile "lichen-stereo-latencies-controls.kicad_sch")
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -4.87 -1.91)
 			(end -4.87 -4.97)
@@ -865,8 +860,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 11 "GND")
-			(pinfunction "1")
+			(net "GND")
+			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "b9c966d6-92c9-4877-bb85-9615f7c15e2d")
 		)
@@ -876,8 +871,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 7 "CV_R1_ATTEN")
-			(pinfunction "2")
+			(net "CV_R1_ATTEN")
+			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "5933f31e-a223-4e42-abc9-95dc4e490fe6")
 		)
@@ -887,8 +882,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 2 "CV_R1_BUFFERED")
-			(pinfunction "3")
+			(net "CV_R1_BUFFERED")
+			(pinfunction "3_3")
 			(pintype "passive")
 			(uuid "86cd8cfb-de9f-4881-b7df-e5e2d77f82c1")
 		)
@@ -898,8 +893,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 11 "GND")
-			(pinfunction "4")
+			(net "GND")
+			(pinfunction "4_4")
 			(pintype "passive")
 			(uuid "e5e3991d-c96e-4e6d-9854-990a27cd4c23")
 		)
@@ -909,8 +904,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 3 "CV_L1_ATTEN")
-			(pinfunction "5")
+			(net "CV_L1_ATTEN")
+			(pinfunction "5_5")
 			(pintype "passive")
 			(uuid "d9b4ded9-deac-49e5-b980-16d2d26c096a")
 		)
@@ -920,13 +915,13 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 5 "CV_L1_BUFFERED")
-			(pinfunction "6")
+			(net "CV_L1_BUFFERED")
+			(pinfunction "6_6")
 			(pintype "passive")
 			(uuid "fedddb37-3488-4298-a48a-231f78ef1222")
 		)
 		(embedded_fonts no)
-		(model "/Users/colin/Documents/KiCad/Components and Footprints/RD902F-40-00D/RD902F-40-00D.stp"
+		(model "${LICHEN_KICAD_DIR}/../lichen-kicad-private-libraries/Lichen_Private.3dshapes/RD902F-40-00D.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -938,14 +933,14 @@
 			)
 		)
 	)
-	(footprint "Lichen:Audio_Jack_Thonkiconn_Mono_Left_Overhang"
+	(footprint "Lichen:Audio_Jack_Thonkiconn_Mono"
 		(layer "F.Cu")
 		(uuid "12741304-6ea0-4331-bc64-d5a50b504a27")
 		(at 105 181.75)
 		(descr "TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)")
 		(tags "WQP-PJ398SM WQP-PJ301M-12 TRS 3.5mm mono vertical jack thonkiconn qingpu")
 		(property "Reference" "J4"
-			(at -3.5 -5.25 180)
+			(at 0 7.44 0)
 			(layer "F.SilkS")
 			(uuid "b5fd1e4d-657c-412b-9971-f37e0ff3f6fb")
 			(effects
@@ -956,7 +951,7 @@
 			)
 		)
 		(property "Value" "Thonkiconn_Mono_Audio_Jack"
-			(at 0 -1.48 180)
+			(at 0 -1.48 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c96098c1-cb69-47cb-98fc-b027a023b06d")
@@ -1036,7 +1031,18 @@
 		(path "/ff024c29-2758-43c8-9420-ef778c23480d")
 		(sheetname "/")
 		(sheetfile "lichen-stereo-latencies-controls.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -4.5 -4.5)
+			(end -4.5 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "61e7d37e-2767-46e9-88b3-d0bf0acccda1")
+		)
 		(fp_line
 			(start -1.27 -7.69)
 			(end -1.27 -6.85)
@@ -1059,7 +1065,7 @@
 		)
 		(fp_line
 			(start -0.8 6)
-			(end -4.3 6)
+			(end -4.5 6)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -1069,7 +1075,7 @@
 		)
 		(fp_line
 			(start -0.72 -4.5)
-			(end -4.3 -4.5)
+			(end -4.5 -4.5)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -1260,7 +1266,7 @@
 			(uuid "2668b478-7a82-4ed6-a346-0a6d13c17d8d")
 		)
 		(fp_text user "KEEPOUT"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "Cmts.User")
 			(uuid "f91dd50e-cb6b-424d-ac32-5e4e927be2ee")
 			(effects
@@ -1271,7 +1277,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.52 180)
+			(at 0 1.52 0)
 			(layer "F.Fab")
 			(uuid "c7bfad4b-b1d9-4e3f-8817-5f2ac3742961")
 			(effects
@@ -1287,7 +1293,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 11 "GND")
+			(net "GND")
 			(pintype "passive")
 			(uuid "ed26ace3-ec3f-41ef-9a52-d7fc5e22c7d1")
 		)
@@ -1297,7 +1303,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 9 "L1_INPUT")
+			(net "L1_INPUT")
 			(pintype "passive")
 			(uuid "e6bac7dd-5110-4134-bce7-30c8c42dd989")
 		)
@@ -1307,13 +1313,11 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 19 "unconnected-(J4-PadTN)")
+			(net "unconnected-(J4-PadTN)")
 			(pintype "passive+no_connect")
 			(uuid "830ee701-8155-44d7-967a-de5a2fd35ab8")
 		)
 		(zone
-			(net 0)
-			(net_name "")
 			(layer "F.Cu")
 			(uuid "ac23ae09-de55-436b-b5ed-cd581f193935")
 			(hatch full 0.508)
@@ -1321,7 +1325,6 @@
 				(clearance 0)
 			)
 			(min_thickness 0.254)
-			(filled_areas_thickness no)
 			(keepout
 				(tracks not_allowed)
 				(vias not_allowed)
@@ -1336,6 +1339,7 @@
 			(fill
 				(thermal_gap 0.508)
 				(thermal_bridge_width 0.508)
+				(island_removal_mode 0)
 			)
 			(polygon
 				(pts
@@ -1353,7 +1357,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "/Users/colin/Documents/KiCad/Components and Footprints/AudioJacks/AudioJacks.3dshapes/PJ398SM.step"
+		(model "${LICHEN_KICAD_DIR}/Lichen.3dshapes/PJ398SM.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1395,7 +1399,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1419,11 +1423,24 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "mounting_hardware/mounting_hole"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d6dea463-35d0-481a-8cb0-b19349fb13a8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "MountingHole*")
 		(path "/83994a2f-b114-4edd-b98a-81a1b2871381")
 		(sheetname "/")
 		(sheetfile "lichen-stereo-latencies-controls.kicad_sch")
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 2.2 0)
@@ -1466,14 +1483,14 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Lichen:Audio_Jack_Thonkiconn_Mono_Right_Overhang"
+	(footprint "Lichen:Audio_Jack_Thonkiconn_Mono"
 		(layer "F.Cu")
 		(uuid "38e00e20-0ad8-4ff2-b188-04a152a3e990")
 		(at 115 196.75)
 		(descr "TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)")
 		(tags "WQP-PJ398SM WQP-PJ301M-12 TRS 3.5mm mono vertical jack thonkiconn qingpu")
 		(property "Reference" "J8"
-			(at 3.45 -5.36 180)
+			(at 0 7.44 0)
 			(layer "F.SilkS")
 			(uuid "734cc29b-0507-4a78-bb45-f3753aa7e95e")
 			(effects
@@ -1484,7 +1501,7 @@
 			)
 		)
 		(property "Value" "Thonkiconn_Mono_Audio_Jack"
-			(at 0 -1.48 180)
+			(at 0 -1.48 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b50c2927-aa0f-47c8-9c1c-42408813f0e2")
@@ -1564,7 +1581,8 @@
 		(path "/54f9887f-90e2-41eb-a015-ffe75e069936")
 		(sheetname "/")
 		(sheetfile "lichen-stereo-latencies-controls.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -4.5 -4.5)
 			(end -4.5 6)
@@ -1616,7 +1634,7 @@
 			(uuid "d45bd802-5c86-49b4-a72b-77d2f3d03684")
 		)
 		(fp_line
-			(start 4.35 -4.5)
+			(start 4.5 -4.5)
 			(end 0.72 -4.5)
 			(stroke
 				(width 0.12)
@@ -1626,7 +1644,17 @@
 			(uuid "d71428eb-8232-4f13-a42d-88b044186e93")
 		)
 		(fp_line
-			(start 4.35 6)
+			(start 4.5 -4.5)
+			(end 4.5 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d761de7d-3098-4011-8921-73130855a1a2")
+		)
+		(fp_line
+			(start 4.5 6)
 			(end 0.8 6)
 			(stroke
 				(width 0.12)
@@ -1788,7 +1816,7 @@
 			(uuid "188a0f7d-362c-4097-a3a8-773045f0f45f")
 		)
 		(fp_text user "KEEPOUT"
-			(at 0 0.05 180)
+			(at 0 0 0)
 			(layer "Cmts.User")
 			(uuid "f15ab894-c0f4-410c-bcac-d6c94f999cf2")
 			(effects
@@ -1799,7 +1827,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.52 180)
+			(at 0 1.52 0)
 			(layer "F.Fab")
 			(uuid "bf864a38-7454-4972-92b1-f73c5229d348")
 			(effects
@@ -1815,7 +1843,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 11 "GND")
+			(net "GND")
 			(pintype "passive")
 			(uuid "66d3246b-c608-4927-9ff4-71d57d5ad2c3")
 		)
@@ -1825,7 +1853,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 10 "R2_INPUT")
+			(net "R2_INPUT")
 			(pintype "passive")
 			(uuid "291ce29e-9644-4fb7-b558-f225e791b26a")
 		)
@@ -1835,13 +1863,11 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 13 "L2_INPUT")
+			(net "L2_INPUT")
 			(pintype "passive")
 			(uuid "7fbfe368-d09c-4024-bf20-36e1e55c85f5")
 		)
 		(zone
-			(net 0)
-			(net_name "")
 			(layer "F.Cu")
 			(uuid "0215f7b9-f89d-4096-a9d4-279a50fce9bd")
 			(hatch full 0.508)
@@ -1849,7 +1875,6 @@
 				(clearance 0)
 			)
 			(min_thickness 0.254)
-			(filled_areas_thickness no)
 			(keepout
 				(tracks not_allowed)
 				(vias not_allowed)
@@ -1864,6 +1889,7 @@
 			(fill
 				(thermal_gap 0.508)
 				(thermal_bridge_width 0.508)
+				(island_removal_mode 0)
 			)
 			(polygon
 				(pts
@@ -1881,7 +1907,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "/Users/colin/Documents/KiCad/Components and Footprints/AudioJacks/AudioJacks.3dshapes/PJ398SM.step"
+		(model "${LICHEN_KICAD_DIR}/Lichen.3dshapes/PJ398SM.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1893,14 +1919,14 @@
 			)
 		)
 	)
-	(footprint "Lichen:Audio_Jack_Thonkiconn_Mono_Right_Overhang"
+	(footprint "Lichen:Audio_Jack_Thonkiconn_Mono"
 		(layer "F.Cu")
 		(uuid "487264ab-a71e-42d4-9961-df0a5c4403d6")
 		(at 115 166.75)
 		(descr "TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)")
 		(tags "WQP-PJ398SM WQP-PJ301M-12 TRS 3.5mm mono vertical jack thonkiconn qingpu")
 		(property "Reference" "J6"
-			(at 3.57 -5.25 180)
+			(at 0 7.44 0)
 			(layer "F.SilkS")
 			(uuid "6e97fc6a-5896-4e76-94a7-be4fbad84683")
 			(effects
@@ -1911,7 +1937,7 @@
 			)
 		)
 		(property "Value" "Thonkiconn_Mono_Audio_Jack"
-			(at 0 -1.48 180)
+			(at 0 -1.48 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c4e18998-070c-41cf-a2bc-77f723253838")
@@ -1991,7 +2017,8 @@
 		(path "/21d0f015-1904-4fd8-b661-2a9b3b9611c0")
 		(sheetname "/")
 		(sheetfile "lichen-stereo-latencies-controls.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -4.5 -4.5)
 			(end -4.5 6)
@@ -2043,7 +2070,7 @@
 			(uuid "0d13ffd5-13b4-4ed1-bd61-1a64449c1397")
 		)
 		(fp_line
-			(start 4.35 -4.5)
+			(start 4.5 -4.5)
 			(end 0.72 -4.5)
 			(stroke
 				(width 0.12)
@@ -2053,7 +2080,17 @@
 			(uuid "51dbf926-903a-4226-902f-ed74c137e2c7")
 		)
 		(fp_line
-			(start 4.35 6)
+			(start 4.5 -4.5)
+			(end 4.5 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c9fce079-a5b6-4abb-93fb-b25e4d7f7405")
+		)
+		(fp_line
+			(start 4.5 6)
 			(end 0.8 6)
 			(stroke
 				(width 0.12)
@@ -2215,7 +2252,7 @@
 			(uuid "6e052cae-fdd3-4a6b-b8a1-c8c032ced7ad")
 		)
 		(fp_text user "KEEPOUT"
-			(at 0 0.05 180)
+			(at 0 0 0)
 			(layer "Cmts.User")
 			(uuid "c98af412-df2e-4f1c-a400-a4618d5b962a")
 			(effects
@@ -2226,7 +2263,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.52 180)
+			(at 0 1.52 0)
 			(layer "F.Fab")
 			(uuid "2c89b1ff-2ae8-4f54-a274-da1116874a26")
 			(effects
@@ -2242,7 +2279,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 11 "GND")
+			(net "GND")
 			(pintype "passive")
 			(uuid "075b53fe-7886-4f7e-9678-613faee9e7ba")
 		)
@@ -2252,7 +2289,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 18 "CV2_INPUT")
+			(net "CV2_INPUT")
 			(pintype "passive")
 			(uuid "ac23a53f-92bb-4030-9a6c-c501ec36dc60")
 		)
@@ -2262,13 +2299,11 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 8 "CV1_INPUT")
+			(net "CV1_INPUT")
 			(pintype "passive")
 			(uuid "d2889882-0079-46f2-af3d-0eef906d0ad9")
 		)
 		(zone
-			(net 0)
-			(net_name "")
 			(layer "F.Cu")
 			(uuid "6fe82e77-31d8-4b82-a320-13b8f2316cdf")
 			(hatch full 0.508)
@@ -2276,7 +2311,6 @@
 				(clearance 0)
 			)
 			(min_thickness 0.254)
-			(filled_areas_thickness no)
 			(keepout
 				(tracks not_allowed)
 				(vias not_allowed)
@@ -2291,6 +2325,7 @@
 			(fill
 				(thermal_gap 0.508)
 				(thermal_bridge_width 0.508)
+				(island_removal_mode 0)
 			)
 			(polygon
 				(pts
@@ -2308,7 +2343,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "/Users/colin/Documents/KiCad/Components and Footprints/AudioJacks/AudioJacks.3dshapes/PJ398SM.step"
+		(model "${LICHEN_KICAD_DIR}/Lichen.3dshapes/PJ398SM.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2350,7 +2385,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2374,11 +2409,24 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "mounting_hardware/mounting_hole"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f233000c-5598-4864-b38f-4f8c7ada71c1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "MountingHole*")
 		(path "/d4ebedde-4192-4e51-b9f9-302c6bf3a5dd")
 		(sheetname "/")
 		(sheetfile "lichen-stereo-latencies-controls.kicad_sch")
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 2.2 0)
@@ -2421,14 +2469,14 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Lichen:Audio_Jack_Thonkiconn_Mono_Left_Overhang"
+	(footprint "Lichen:Audio_Jack_Thonkiconn_Mono"
 		(layer "F.Cu")
 		(uuid "777c6345-5e71-425d-8242-4e5afd4927c4")
 		(at 105 166.75)
 		(descr "TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)")
 		(tags "WQP-PJ398SM WQP-PJ301M-12 TRS 3.5mm mono vertical jack thonkiconn qingpu")
 		(property "Reference" "J3"
-			(at -3.5 -5.25 180)
+			(at 0 7.44 0)
 			(layer "F.SilkS")
 			(uuid "5367afd1-4801-40bc-a72c-7a7c3107ac25")
 			(effects
@@ -2439,7 +2487,7 @@
 			)
 		)
 		(property "Value" "Thonkiconn_Mono_Audio_Jack"
-			(at 0 -1.48 180)
+			(at 0 -1.48 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a2d536d3-0706-420f-828f-a9ab0e6fb952")
@@ -2519,7 +2567,18 @@
 		(path "/7fdfc93e-f3e0-4a01-aa82-07c95a6aaf63")
 		(sheetname "/")
 		(sheetfile "lichen-stereo-latencies-controls.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -4.5 -4.5)
+			(end -4.5 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7125664f-56a9-4c34-b27a-139065936ab3")
+		)
 		(fp_line
 			(start -1.27 -7.69)
 			(end -1.27 -6.85)
@@ -2542,7 +2601,7 @@
 		)
 		(fp_line
 			(start -0.8 6)
-			(end -4.3 6)
+			(end -4.5 6)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -2552,7 +2611,7 @@
 		)
 		(fp_line
 			(start -0.72 -4.5)
-			(end -4.3 -4.5)
+			(end -4.5 -4.5)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -2743,7 +2802,7 @@
 			(uuid "c20627ea-b6bb-4b20-a7db-308103aa95bc")
 		)
 		(fp_text user "KEEPOUT"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "Cmts.User")
 			(uuid "6cd30828-3257-4b99-90dc-b944b3e21df8")
 			(effects
@@ -2754,7 +2813,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.52 180)
+			(at 0 1.52 0)
 			(layer "F.Fab")
 			(uuid "966e304e-3a32-4ba7-94bb-74bf332e823c")
 			(effects
@@ -2770,7 +2829,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 11 "GND")
+			(net "GND")
 			(pintype "passive")
 			(uuid "ab716866-7f55-4047-86fd-1ca5d6e243bb")
 		)
@@ -2780,7 +2839,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 8 "CV1_INPUT")
+			(net "CV1_INPUT")
 			(pintype "passive")
 			(uuid "00df474f-eac7-4f98-861d-f2806051bc3c")
 		)
@@ -2790,13 +2849,11 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 16 "CV_NORM_5.5V")
+			(net "CV_NORM_5.5V")
 			(pintype "passive")
 			(uuid "37332db4-968c-4671-ac81-a49a22f5c899")
 		)
 		(zone
-			(net 0)
-			(net_name "")
 			(layer "F.Cu")
 			(uuid "47a00bcd-7bff-482d-938a-e7a1d1cb44d9")
 			(hatch full 0.508)
@@ -2804,7 +2861,6 @@
 				(clearance 0)
 			)
 			(min_thickness 0.254)
-			(filled_areas_thickness no)
 			(keepout
 				(tracks not_allowed)
 				(vias not_allowed)
@@ -2819,6 +2875,7 @@
 			(fill
 				(thermal_gap 0.508)
 				(thermal_bridge_width 0.508)
+				(island_removal_mode 0)
 			)
 			(polygon
 				(pts
@@ -2836,7 +2893,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "/Users/colin/Documents/KiCad/Components and Footprints/AudioJacks/AudioJacks.3dshapes/PJ398SM.step"
+		(model "${LICHEN_KICAD_DIR}/Lichen.3dshapes/PJ398SM.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2848,14 +2905,14 @@
 			)
 		)
 	)
-	(footprint "Lichen:Audio_Jack_Thonkiconn_Mono_Left_Overhang"
+	(footprint "Lichen:Audio_Jack_Thonkiconn_Mono"
 		(layer "F.Cu")
 		(uuid "f5bb1654-e69e-4553-ab74-a05246a8acf6")
 		(at 105 211.75)
 		(descr "TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)")
 		(tags "WQP-PJ398SM WQP-PJ301M-12 TRS 3.5mm mono vertical jack thonkiconn qingpu")
 		(property "Reference" "J9"
-			(at -3.5 -5.25 180)
+			(at 0 7.44 0)
 			(layer "F.SilkS")
 			(uuid "36fffc93-9371-4eb6-a5a4-a57b0a843b63")
 			(effects
@@ -2866,7 +2923,7 @@
 			)
 		)
 		(property "Value" "Thonkiconn_Mono_Audio_Jack"
-			(at 0 -1.48 180)
+			(at 0 -1.48 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a2b3743a-a076-444c-9bac-3ba60e605ebe")
@@ -2946,7 +3003,18 @@
 		(path "/5684abe3-ff7a-4135-95a4-4508174a8c20")
 		(sheetname "/")
 		(sheetfile "lichen-stereo-latencies-controls.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -4.5 -4.5)
+			(end -4.5 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "03540183-3de7-4893-b2f2-f49e54c540f9")
+		)
 		(fp_line
 			(start -1.27 -7.69)
 			(end -1.27 -6.85)
@@ -2969,7 +3037,7 @@
 		)
 		(fp_line
 			(start -0.8 6)
-			(end -4.3 6)
+			(end -4.5 6)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -2979,7 +3047,7 @@
 		)
 		(fp_line
 			(start -0.72 -4.5)
-			(end -4.3 -4.5)
+			(end -4.5 -4.5)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -3170,7 +3238,7 @@
 			(uuid "1417f526-dfe4-4d0a-a0ad-a925b968d4fd")
 		)
 		(fp_text user "KEEPOUT"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "Cmts.User")
 			(uuid "bdf2ec63-e67e-4376-a1dc-c79cfd082ebc")
 			(effects
@@ -3181,7 +3249,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.52 180)
+			(at 0 1.52 0)
 			(layer "F.Fab")
 			(uuid "553658a0-ccb7-4264-9ad9-20f0982e6280")
 			(effects
@@ -3197,7 +3265,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 11 "GND")
+			(net "GND")
 			(pintype "passive")
 			(uuid "bbbbef16-b63b-4c13-8c17-a97bf7eba3d0")
 		)
@@ -3207,7 +3275,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 1 "L_OUTPUT")
+			(net "L_OUTPUT")
 			(pintype "passive")
 			(uuid "c3938eec-6050-4cde-b8b5-11c29d446811")
 		)
@@ -3217,13 +3285,11 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 20 "unconnected-(J9-PadTN)")
+			(net "unconnected-(J9-PadTN)")
 			(pintype "passive+no_connect")
 			(uuid "35138afd-e4ae-476a-8000-5e5bc1dcbcb5")
 		)
 		(zone
-			(net 0)
-			(net_name "")
 			(layer "F.Cu")
 			(uuid "21391437-7d45-4176-84a9-0e14585ce129")
 			(hatch full 0.508)
@@ -3231,7 +3297,6 @@
 				(clearance 0)
 			)
 			(min_thickness 0.254)
-			(filled_areas_thickness no)
 			(keepout
 				(tracks not_allowed)
 				(vias not_allowed)
@@ -3246,6 +3311,7 @@
 			(fill
 				(thermal_gap 0.508)
 				(thermal_bridge_width 0.508)
+				(island_removal_mode 0)
 			)
 			(polygon
 				(pts
@@ -3263,7 +3329,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "/Users/colin/Documents/KiCad/Components and Footprints/AudioJacks/AudioJacks.3dshapes/PJ398SM.step"
+		(model "${LICHEN_KICAD_DIR}/Lichen.3dshapes/PJ398SM.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3275,14 +3341,14 @@
 			)
 		)
 	)
-	(footprint "Lichen:Audio_Jack_Thonkiconn_Mono_Right_Overhang"
+	(footprint "Lichen:Audio_Jack_Thonkiconn_Mono"
 		(layer "F.Cu")
 		(uuid "fafc535b-3c12-4068-ad1b-f7ab913977e1")
 		(at 115 211.75)
 		(descr "TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)")
 		(tags "WQP-PJ398SM WQP-PJ301M-12 TRS 3.5mm mono vertical jack thonkiconn qingpu")
 		(property "Reference" "J10"
-			(at 3.05 -5.25 180)
+			(at 0 7.44 0)
 			(layer "F.SilkS")
 			(uuid "d1d156c5-9443-4711-a9e9-0095d80a24c6")
 			(effects
@@ -3293,7 +3359,7 @@
 			)
 		)
 		(property "Value" "Thonkiconn_Mono_Audio_Jack"
-			(at 0 -1.48 180)
+			(at 0 -1.48 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "93e88d8f-0f74-4f07-8afd-73b6a1356bbb")
@@ -3373,7 +3439,8 @@
 		(path "/fb832745-40d9-4a27-abf7-2e31bfa35c5c")
 		(sheetname "/")
 		(sheetfile "lichen-stereo-latencies-controls.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -4.5 -4.5)
 			(end -4.5 6)
@@ -3425,7 +3492,7 @@
 			(uuid "fefcc8df-06bf-4aab-848f-3a9bde2b152d")
 		)
 		(fp_line
-			(start 4.35 -4.5)
+			(start 4.5 -4.5)
 			(end 0.72 -4.5)
 			(stroke
 				(width 0.12)
@@ -3435,7 +3502,17 @@
 			(uuid "b21d0c39-b864-48df-bc91-f19ee0d8df39")
 		)
 		(fp_line
-			(start 4.35 6)
+			(start 4.5 -4.5)
+			(end 4.5 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4edc7855-4c75-4f63-bdf0-9178a10f80cc")
+		)
+		(fp_line
+			(start 4.5 6)
 			(end 0.8 6)
 			(stroke
 				(width 0.12)
@@ -3597,7 +3674,7 @@
 			(uuid "4df0353b-8eab-42c9-923f-0e73564ef087")
 		)
 		(fp_text user "KEEPOUT"
-			(at 0 0.05 180)
+			(at 0 0 0)
 			(layer "Cmts.User")
 			(uuid "3ab65761-c7e8-4b26-99f7-0af69224af57")
 			(effects
@@ -3608,7 +3685,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.52 180)
+			(at 0 1.52 0)
 			(layer "F.Fab")
 			(uuid "c6c8c13d-853f-4dad-85a1-f1541276ef2b")
 			(effects
@@ -3624,7 +3701,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 11 "GND")
+			(net "GND")
 			(pintype "passive")
 			(uuid "50b1126b-ead0-4bf5-8c05-29b13fcfbed7")
 		)
@@ -3634,7 +3711,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 6 "R_OUTPUT")
+			(net "R_OUTPUT")
 			(pintype "passive")
 			(uuid "2f2d09f0-448a-401a-ad38-d011a163dc63")
 		)
@@ -3644,13 +3721,11 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 21 "unconnected-(J10-PadTN)")
+			(net "unconnected-(J10-PadTN)")
 			(pintype "passive+no_connect")
 			(uuid "d240c4fe-6d23-46e7-aa97-1f5db6ef1f41")
 		)
 		(zone
-			(net 0)
-			(net_name "")
 			(layer "F.Cu")
 			(uuid "f09c7da2-cf24-4318-a7ff-7ee8f62c9fe8")
 			(hatch full 0.508)
@@ -3658,7 +3733,6 @@
 				(clearance 0)
 			)
 			(min_thickness 0.254)
-			(filled_areas_thickness no)
 			(keepout
 				(tracks not_allowed)
 				(vias not_allowed)
@@ -3673,6 +3747,7 @@
 			(fill
 				(thermal_gap 0.508)
 				(thermal_bridge_width 0.508)
+				(island_removal_mode 0)
 			)
 			(polygon
 				(pts
@@ -3690,7 +3765,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "/Users/colin/Documents/KiCad/Components and Footprints/AudioJacks/AudioJacks.3dshapes/PJ398SM.step"
+		(model "${LICHEN_KICAD_DIR}/Lichen.3dshapes/PJ398SM.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3786,7 +3861,8 @@
 		(path "/85cd1d9b-4916-459b-bca7-b34730b8915c")
 		(sheetname "/")
 		(sheetfile "lichen-stereo-latencies-controls.kicad_sch")
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -4.87 -1.91)
 			(end -4.87 -4.97)
@@ -4003,8 +4079,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 11 "GND")
-			(pinfunction "1")
+			(net "GND")
+			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "c092a683-e8d9-42e7-b232-ba8d745dc8fe")
 		)
@@ -4014,8 +4090,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 15 "CV_R2_ATTEN")
-			(pinfunction "2")
+			(net "CV_R2_ATTEN")
+			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "51aa3f9f-7d7b-423d-8e72-85040c7dbf6d")
 		)
@@ -4025,8 +4101,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 12 "CV_R2_BUFFERED")
-			(pinfunction "3")
+			(net "CV_R2_BUFFERED")
+			(pinfunction "3_3")
 			(pintype "passive")
 			(uuid "750fa018-129e-4777-b7c4-cc15bba7fa27")
 		)
@@ -4036,8 +4112,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 11 "GND")
-			(pinfunction "4")
+			(net "GND")
+			(pinfunction "4_4")
 			(pintype "passive")
 			(uuid "9df4f125-5ea8-4c8a-a6bd-afbbb670c4f0")
 		)
@@ -4047,8 +4123,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 14 "CV_L2_ATTEN")
-			(pinfunction "5")
+			(net "CV_L2_ATTEN")
+			(pinfunction "5_5")
 			(pintype "passive")
 			(uuid "7bc41199-b9eb-4276-84b9-a09925255959")
 		)
@@ -4058,13 +4134,13 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 17 "CV_L2_BUFFERED")
-			(pinfunction "6")
+			(net "CV_L2_BUFFERED")
+			(pinfunction "6_6")
 			(pintype "passive")
 			(uuid "061f182a-8249-4664-a93e-70d7202cfd05")
 		)
 		(embedded_fonts no)
-		(model "/Users/colin/Documents/KiCad/Components and Footprints/RD902F-40-00D/RD902F-40-00D.stp"
+		(model "${LICHEN_KICAD_DIR}/../lichen-kicad-private-libraries/Lichen_Private.3dshapes/RD902F-40-00D.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4076,14 +4152,14 @@
 			)
 		)
 	)
-	(footprint "Lichen:Audio_Jack_Thonkiconn_Mono_Right_Overhang"
+	(footprint "Lichen:Audio_Jack_Thonkiconn_Mono"
 		(layer "F.Cu")
 		(uuid "fe462c78-9781-47d0-a6ec-3f6a5f6cd541")
 		(at 115 181.75)
 		(descr "TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)")
 		(tags "WQP-PJ398SM WQP-PJ301M-12 TRS 3.5mm mono vertical jack thonkiconn qingpu")
 		(property "Reference" "J5"
-			(at 3.56 -5.33 180)
+			(at 0 7.44 0)
 			(layer "F.SilkS")
 			(uuid "a991998f-963e-447c-8a97-de69ee55deef")
 			(effects
@@ -4094,7 +4170,7 @@
 			)
 		)
 		(property "Value" "Thonkiconn_Mono_Audio_Jack"
-			(at 0 -1.48 180)
+			(at 0 -1.48 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bf739b16-0971-4d66-97fa-3e9ad99f2528")
@@ -4174,7 +4250,8 @@
 		(path "/1a290270-21c3-4ee0-b0aa-38e46c020366")
 		(sheetname "/")
 		(sheetfile "lichen-stereo-latencies-controls.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -4.5 -4.5)
 			(end -4.5 6)
@@ -4226,7 +4303,7 @@
 			(uuid "c143374b-aadf-4718-b15e-5463cc01af3b")
 		)
 		(fp_line
-			(start 4.35 -4.5)
+			(start 4.5 -4.5)
 			(end 0.72 -4.5)
 			(stroke
 				(width 0.12)
@@ -4236,7 +4313,17 @@
 			(uuid "0a407edc-a47a-4226-8068-1940c55da597")
 		)
 		(fp_line
-			(start 4.35 6)
+			(start 4.5 -4.5)
+			(end 4.5 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1d318894-6d47-40e8-becf-5565277c0d42")
+		)
+		(fp_line
+			(start 4.5 6)
 			(end 0.8 6)
 			(stroke
 				(width 0.12)
@@ -4398,7 +4485,7 @@
 			(uuid "1d1009cf-1980-4d3d-9867-794623ff000b")
 		)
 		(fp_text user "KEEPOUT"
-			(at 0 0.05 180)
+			(at 0 0 0)
 			(layer "Cmts.User")
 			(uuid "22d41e49-6b51-4bf1-9b8b-6dce574c33bd")
 			(effects
@@ -4409,7 +4496,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.52 180)
+			(at 0 1.52 0)
 			(layer "F.Fab")
 			(uuid "6a58b098-3b25-4cf9-a90f-6e2113f9efea")
 			(effects
@@ -4425,7 +4512,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 11 "GND")
+			(net "GND")
 			(pintype "passive")
 			(uuid "e12b1291-f05d-453f-8b7b-2ce38108dbab")
 		)
@@ -4435,7 +4522,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 4 "R1_INPUT")
+			(net "R1_INPUT")
 			(pintype "passive")
 			(uuid "ea49189a-c57d-48dd-87cc-61c131708cc7")
 		)
@@ -4445,13 +4532,11 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 9 "L1_INPUT")
+			(net "L1_INPUT")
 			(pintype "passive")
 			(uuid "e8c8a432-e200-4e50-a10a-997dcfa45e15")
 		)
 		(zone
-			(net 0)
-			(net_name "")
 			(layer "F.Cu")
 			(uuid "8732e2dd-291f-4085-8e5f-f6c0c642494f")
 			(hatch full 0.508)
@@ -4459,7 +4544,6 @@
 				(clearance 0)
 			)
 			(min_thickness 0.254)
-			(filled_areas_thickness no)
 			(keepout
 				(tracks not_allowed)
 				(vias not_allowed)
@@ -4474,6 +4558,7 @@
 			(fill
 				(thermal_gap 0.508)
 				(thermal_bridge_width 0.508)
+				(island_removal_mode 0)
 			)
 			(polygon
 				(pts
@@ -4491,7 +4576,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "/Users/colin/Documents/KiCad/Components and Footprints/AudioJacks/AudioJacks.3dshapes/PJ398SM.step"
+		(model "${LICHEN_KICAD_DIR}/Lichen.3dshapes/PJ398SM.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4534,7 +4619,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -4560,11 +4645,25 @@
 				(justify mirror)
 			)
 		)
+		(property "KiLib_Generator" "connector/pin_header_socket"
+			(at 0 0 90)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "e81c3764-2235-41fb-a61a-f2335a1ea41e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/2bc60a50-179d-4598-b2e0-1743b7fce06e")
 		(sheetname "/")
 		(sheetfile "lichen-stereo-latencies-controls.kicad_sch")
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 1.38)
 			(end 0 1.38)
@@ -4724,8 +4823,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 8 "CV1_INPUT")
-			(pinfunction "Pin_1")
+			(net "CV1_INPUT")
+			(pinfunction "Pin_1_1")
 			(pintype "passive")
 			(uuid "d84d9240-1909-4d31-abcf-ea278fb936a9")
 		)
@@ -4735,8 +4834,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 3 "CV_L1_ATTEN")
-			(pinfunction "Pin_2")
+			(net "CV_L1_ATTEN")
+			(pinfunction "Pin_2_2")
 			(pintype "passive")
 			(uuid "63eee965-2e67-45d0-9112-74b4cd78b690")
 		)
@@ -4746,8 +4845,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 7 "CV_R1_ATTEN")
-			(pinfunction "Pin_3")
+			(net "CV_R1_ATTEN")
+			(pinfunction "Pin_3_3")
 			(pintype "passive")
 			(uuid "cf83ff87-331d-4e04-8497-a1474c478d3c")
 		)
@@ -4757,8 +4856,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 9 "L1_INPUT")
-			(pinfunction "Pin_4")
+			(net "L1_INPUT")
+			(pinfunction "Pin_4_4")
 			(pintype "passive")
 			(uuid "f2cb8630-c9f1-4198-a66d-3920630015f8")
 		)
@@ -4768,8 +4867,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 4 "R1_INPUT")
-			(pinfunction "Pin_5")
+			(net "R1_INPUT")
+			(pinfunction "Pin_5_5")
 			(pintype "passive")
 			(uuid "76e213c5-9a1e-4fa8-ace8-60c1ff4b2bde")
 		)
@@ -4779,8 +4878,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 5 "CV_L1_BUFFERED")
-			(pinfunction "Pin_6")
+			(net "CV_L1_BUFFERED")
+			(pinfunction "Pin_6_6")
 			(pintype "passive")
 			(uuid "86ef354b-3146-4d16-a342-93dba9159d7a")
 		)
@@ -4790,8 +4889,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 2 "CV_R1_BUFFERED")
-			(pinfunction "Pin_7")
+			(net "CV_R1_BUFFERED")
+			(pinfunction "Pin_7_7")
 			(pintype "passive")
 			(uuid "60209522-17da-4a72-8e68-3b96ea854b15")
 		)
@@ -4801,8 +4900,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 1 "L_OUTPUT")
-			(pinfunction "Pin_8")
+			(net "L_OUTPUT")
+			(pinfunction "Pin_8_8")
 			(pintype "passive")
 			(uuid "52f1b9e4-7b56-4160-887a-0f5a13178e46")
 		)
@@ -4812,8 +4911,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 6 "R_OUTPUT")
-			(pinfunction "Pin_9")
+			(net "R_OUTPUT")
+			(pinfunction "Pin_9_9")
 			(pintype "passive")
 			(uuid "c6fffe66-a9ec-405c-a748-6bb8f398a8bd")
 		)
@@ -4823,13 +4922,13 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 16 "CV_NORM_5.5V")
-			(pinfunction "Pin_10")
+			(net "CV_NORM_5.5V")
+			(pinfunction "Pin_10_10")
 			(pintype "passive")
 			(uuid "4c7bd9e7-0768-4e5a-93f6-77b828425c5f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x05_P2.54mm_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x05_P2.54mm_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4873,7 +4972,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -4899,11 +4998,25 @@
 				(justify mirror)
 			)
 		)
+		(property "KiLib_Generator" "connector/pin_header_socket"
+			(at 0 0 90)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "d83aa37c-c7e3-4640-b6b6-f6bf70d9e748")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/3fe3a3ea-4614-4bec-83c3-b1fee7950230")
 		(sheetname "/")
 		(sheetfile "lichen-stereo-latencies-controls.kicad_sch")
-		(attr through_hole exclude_from_pos_files)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 1.38)
 			(end 0 1.38)
@@ -5063,8 +5176,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 18 "CV2_INPUT")
-			(pinfunction "Pin_1")
+			(net "CV2_INPUT")
+			(pinfunction "Pin_1_1")
 			(pintype "passive")
 			(uuid "fc2fbcd0-4d46-4a0d-8015-d0badfe235ef")
 		)
@@ -5074,8 +5187,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 14 "CV_L2_ATTEN")
-			(pinfunction "Pin_2")
+			(net "CV_L2_ATTEN")
+			(pinfunction "Pin_2_2")
 			(pintype "passive")
 			(uuid "ab4fa665-2113-4f8b-a3fd-51cd0c0ba917")
 		)
@@ -5085,8 +5198,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 15 "CV_R2_ATTEN")
-			(pinfunction "Pin_3")
+			(net "CV_R2_ATTEN")
+			(pinfunction "Pin_3_3")
 			(pintype "passive")
 			(uuid "b0f61d1e-7bab-4630-8f66-671b9a775441")
 		)
@@ -5096,8 +5209,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 13 "L2_INPUT")
-			(pinfunction "Pin_4")
+			(net "L2_INPUT")
+			(pinfunction "Pin_4_4")
 			(pintype "passive")
 			(uuid "811307a8-025d-4f48-909d-d31ecd6ae898")
 		)
@@ -5107,8 +5220,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 10 "R2_INPUT")
-			(pinfunction "Pin_5")
+			(net "R2_INPUT")
+			(pinfunction "Pin_5_5")
 			(pintype "passive")
 			(uuid "22943edd-c556-4020-a3ec-30f74594f513")
 		)
@@ -5118,8 +5231,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 17 "CV_L2_BUFFERED")
-			(pinfunction "Pin_6")
+			(net "CV_L2_BUFFERED")
+			(pinfunction "Pin_6_6")
 			(pintype "passive")
 			(uuid "ddd15fad-d9f9-47eb-af47-044633de770d")
 		)
@@ -5129,8 +5242,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 12 "CV_R2_BUFFERED")
-			(pinfunction "Pin_7")
+			(net "CV_R2_BUFFERED")
+			(pinfunction "Pin_7_7")
 			(pintype "passive")
 			(uuid "805233e1-4cc8-4cbf-8cb1-3ea676342baf")
 		)
@@ -5140,8 +5253,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 23 "unconnected-(J2-Pin_8-Pad8)")
-			(pinfunction "Pin_8")
+			(net "unconnected-(J2-Pin_8-Pad8)")
+			(pinfunction "Pin_8_8")
 			(pintype "passive+no_connect")
 			(uuid "b9454b51-f2f5-43b0-b698-0fd7babbb11c")
 		)
@@ -5151,8 +5264,8 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 11 "GND")
-			(pinfunction "Pin_9")
+			(net "GND")
+			(pinfunction "Pin_9_9")
 			(pintype "passive")
 			(uuid "d670c943-4d22-4979-987f-fd4f4181ff7b")
 		)
@@ -5162,13 +5275,13 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 22 "unconnected-(J2-Pin_10-Pad10)")
-			(pinfunction "Pin_10")
+			(net "unconnected-(J2-Pin_10-Pad10)")
+			(pinfunction "Pin_10_10")
 			(pintype "passive+no_connect")
 			(uuid "2fcd0aaf-4080-4d8d-ad9b-fde1c1d55c0c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x05_P2.54mm_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x05_P2.54mm_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5229,7 +5342,7 @@
 		(end 105 216.67)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 1)
+		(net "L_OUTPUT")
 		(uuid "00f75e02-1934-4032-88c6-2836c20ff310")
 	)
 	(segment
@@ -5237,7 +5350,7 @@
 		(end 117.31 184.963869)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 1)
+		(net "L_OUTPUT")
 		(uuid "03b084a2-b5d7-46d6-934c-4d0e288a9457")
 	)
 	(segment
@@ -5245,7 +5358,7 @@
 		(end 117.13 200.14387)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 1)
+		(net "L_OUTPUT")
 		(uuid "0b8bd2eb-07e9-494f-a1a5-b9cdf5685e37")
 	)
 	(segment
@@ -5253,7 +5366,7 @@
 		(end 117.69 151.04)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 1)
+		(net "L_OUTPUT")
 		(uuid "2172939d-f617-458f-babc-560e2752ebb4")
 	)
 	(segment
@@ -5261,7 +5374,7 @@
 		(end 112.89 216.66)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 1)
+		(net "L_OUTPUT")
 		(uuid "288ba651-970b-45ee-9b3d-061abd2c6101")
 	)
 	(segment
@@ -5269,7 +5382,7 @@
 		(end 117.3 157.41)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 1)
+		(net "L_OUTPUT")
 		(uuid "3742165a-c191-474e-96e4-855cd56f04b2")
 	)
 	(segment
@@ -5277,7 +5390,7 @@
 		(end 117.3 151.43)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 1)
+		(net "L_OUTPUT")
 		(uuid "5b328d30-b22f-441e-937a-1362ed545bed")
 	)
 	(segment
@@ -5285,7 +5398,7 @@
 		(end 117.92 158.07613)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 1)
+		(net "L_OUTPUT")
 		(uuid "6dda10ac-5def-4a59-837d-023f5c8df430")
 	)
 	(segment
@@ -5293,7 +5406,7 @@
 		(end 117.92 184.353869)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 1)
+		(net "L_OUTPUT")
 		(uuid "806b1042-0c6e-4ae7-9559-fa45c2cd1793")
 	)
 	(segment
@@ -5301,7 +5414,7 @@
 		(end 112.62 115.35)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 1)
+		(net "L_OUTPUT")
 		(uuid "980ebd8a-1376-46e0-96f5-0754a7234651")
 	)
 	(segment
@@ -5309,7 +5422,7 @@
 		(end 117.69 119.83)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 1)
+		(net "L_OUTPUT")
 		(uuid "a2dd1a00-c56c-4bab-915b-5c29d110cf97")
 	)
 	(segment
@@ -5317,7 +5430,7 @@
 		(end 113.21 115.35)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 1)
+		(net "L_OUTPUT")
 		(uuid "aa5b0e56-cc83-481b-b00d-f7a662384554")
 	)
 	(segment
@@ -5325,7 +5438,7 @@
 		(end 117.13 212.42)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 1)
+		(net "L_OUTPUT")
 		(uuid "b99d3760-64c2-4138-9397-9b161d5279d4")
 	)
 	(segment
@@ -5333,7 +5446,7 @@
 		(end 117.31 157.42)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 1)
+		(net "L_OUTPUT")
 		(uuid "e728150f-dc5b-4e48-8b58-2ea60b62f140")
 	)
 	(segment
@@ -5341,7 +5454,7 @@
 		(end 117.31 157.46613)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 1)
+		(net "L_OUTPUT")
 		(uuid "e76ae0d9-4e6d-46a1-ba59-b630a99a351d")
 	)
 	(segment
@@ -5349,7 +5462,7 @@
 		(end 117.31 199.96387)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 1)
+		(net "L_OUTPUT")
 		(uuid "ed18482d-5cde-409c-8c39-144fe10371c9")
 	)
 	(segment
@@ -5357,7 +5470,7 @@
 		(end 112.31 112.81)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 2)
+		(net "CV_R1_BUFFERED")
 		(uuid "0f8de853-ec3c-42cb-bd43-333b157f2833")
 	)
 	(segment
@@ -5365,7 +5478,7 @@
 		(end 111.35 125.99)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 2)
+		(net "CV_R1_BUFFERED")
 		(uuid "269a06ae-d4fc-4ec6-858e-dc3f55fdefb3")
 	)
 	(segment
@@ -5373,7 +5486,7 @@
 		(end 111.35 113.77)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 2)
+		(net "CV_R1_BUFFERED")
 		(uuid "2d786fd2-24fe-4bae-99be-fa92fc3ea40d")
 	)
 	(segment
@@ -5381,7 +5494,7 @@
 		(end 112.62 112.81)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 2)
+		(net "CV_R1_BUFFERED")
 		(uuid "abd8d8dd-c7e8-44bb-99cc-2cf1eec55b9c")
 	)
 	(segment
@@ -5389,7 +5502,7 @@
 		(end 112.49 127.13)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 2)
+		(net "CV_R1_BUFFERED")
 		(uuid "b2440e83-2da2-4014-8739-1f2868a196c8")
 	)
 	(segment
@@ -5397,7 +5510,7 @@
 		(end 112.49 128.99)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 2)
+		(net "CV_R1_BUFFERED")
 		(uuid "c911979f-fbe0-49be-b4be-784e22ebed58")
 	)
 	(segment
@@ -5405,7 +5518,7 @@
 		(end 108.75 130.25)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 3)
+		(net "CV_L1_ATTEN")
 		(uuid "0ab5ae3e-3c23-4695-ab4a-51422bf85277")
 	)
 	(segment
@@ -5413,7 +5526,7 @@
 		(end 105 117)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 3)
+		(net "CV_L1_ATTEN")
 		(uuid "67c78561-a0b2-424a-8377-b7de87857c7c")
 	)
 	(segment
@@ -5421,7 +5534,7 @@
 		(end 110 131.5)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 3)
+		(net "CV_L1_ATTEN")
 		(uuid "6f2f677d-690f-4058-af5c-9d114c51635b")
 	)
 	(segment
@@ -5429,7 +5542,7 @@
 		(end 108.75 120.75)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 3)
+		(net "CV_L1_ATTEN")
 		(uuid "df89ffa1-5a34-4060-9bd6-42daa3823477")
 	)
 	(segment
@@ -5437,7 +5550,7 @@
 		(end 117.11 150.69)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 4)
+		(net "R1_INPUT")
 		(uuid "35d61c90-8f3d-4914-ae3e-7d32b6f1a354")
 	)
 	(segment
@@ -5445,7 +5558,7 @@
 		(end 116.5 157.26)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 4)
+		(net "R1_INPUT")
 		(uuid "3e9b849d-c07d-4f23-a485-b2ad7f943fd8")
 	)
 	(segment
@@ -5453,7 +5566,7 @@
 		(end 116.49 119.55)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 4)
+		(net "R1_INPUT")
 		(uuid "430c0a0e-f50d-42ef-ba45-f12b0ddc7eb6")
 	)
 	(segment
@@ -5461,7 +5574,7 @@
 		(end 114.71 119.27)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 4)
+		(net "R1_INPUT")
 		(uuid "4e51d1b5-f50b-4ce1-92f9-8dfc4c976678")
 	)
 	(segment
@@ -5469,7 +5582,7 @@
 		(end 116.49 119.75)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 4)
+		(net "R1_INPUT")
 		(uuid "7a7369de-1c27-4bc9-8a3a-1b7809e7337e")
 	)
 	(segment
@@ -5477,7 +5590,7 @@
 		(end 117.1 184.57)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 4)
+		(net "R1_INPUT")
 		(uuid "7bc8ca3a-56bf-4474-a754-3712097c36d0")
 	)
 	(segment
@@ -5485,7 +5598,7 @@
 		(end 117.11 119.85387)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 4)
+		(net "R1_INPUT")
 		(uuid "801a1913-760f-47e4-8364-eac2dfdd51bb")
 	)
 	(segment
@@ -5493,7 +5606,7 @@
 		(end 116.21 119.27)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 4)
+		(net "R1_INPUT")
 		(uuid "8ef15095-09b2-42cb-877e-955f1fbfd32e")
 	)
 	(segment
@@ -5501,7 +5614,7 @@
 		(end 117.1 157.86)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 4)
+		(net "R1_INPUT")
 		(uuid "b2c5c2f5-5547-43dd-ace2-490fe41155cb")
 	)
 	(segment
@@ -5509,7 +5622,7 @@
 		(end 117.00613 119.75)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 4)
+		(net "R1_INPUT")
 		(uuid "d31ae729-47bd-4dea-9de3-badab51f5c56")
 	)
 	(segment
@@ -5517,7 +5630,7 @@
 		(end 116.5 151.3)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 4)
+		(net "R1_INPUT")
 		(uuid "d6825d7a-c34e-49f5-a6c2-a68d85ec946b")
 	)
 	(via
@@ -5525,7 +5638,17 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net 4)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "R1_INPUT")
 		(uuid "e5477af4-07e9-4621-a770-fe637e4d284f")
 	)
 	(segment
@@ -5533,7 +5656,7 @@
 		(end 111.34 116)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 4)
+		(net "R1_INPUT")
 		(uuid "06341e9b-5611-4f0a-b30d-0eac74d50a2b")
 	)
 	(segment
@@ -5541,7 +5664,7 @@
 		(end 114.61 119.27)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 4)
+		(net "R1_INPUT")
 		(uuid "6ff9b19c-7c38-47a5-a7ab-ad7f566f1a15")
 	)
 	(segment
@@ -5549,7 +5672,7 @@
 		(end 111.34 113.76)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 4)
+		(net "R1_INPUT")
 		(uuid "ab71d499-65a2-4a21-ae49-505fe47746b8")
 	)
 	(segment
@@ -5557,7 +5680,7 @@
 		(end 110.08 112.5)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 4)
+		(net "R1_INPUT")
 		(uuid "b042da72-a635-4ee6-923f-14408c755ec3")
 	)
 	(segment
@@ -5565,7 +5688,7 @@
 		(end 110.39 115.35)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 5)
+		(net "CV_L1_BUFFERED")
 		(uuid "1e54b66b-0b3d-47a8-8b2e-9b498d102293")
 	)
 	(segment
@@ -5573,7 +5696,7 @@
 		(end 111.25 130.25)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 5)
+		(net "CV_L1_BUFFERED")
 		(uuid "71d05288-90d1-4490-addb-58d327da8b00")
 	)
 	(segment
@@ -5581,7 +5704,7 @@
 		(end 110.08 115.35)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 5)
+		(net "CV_L1_BUFFERED")
 		(uuid "81043dba-f89b-4f65-a51d-edd9b36c70b6")
 	)
 	(segment
@@ -5589,7 +5712,7 @@
 		(end 111.25 127.04)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 5)
+		(net "CV_L1_BUFFERED")
 		(uuid "8a9e9e90-e2e7-4998-a86e-c83ff5e2c27b")
 	)
 	(segment
@@ -5597,7 +5720,7 @@
 		(end 110.72 115.68)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 5)
+		(net "CV_L1_BUFFERED")
 		(uuid "d0d34cdb-fecb-4c17-8add-054f8e764bca")
 	)
 	(segment
@@ -5605,7 +5728,7 @@
 		(end 110.72 126.51)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 5)
+		(net "CV_L1_BUFFERED")
 		(uuid "dd0e7c86-d0c3-49e3-97f4-7b797bf08a9f")
 	)
 	(segment
@@ -5613,7 +5736,7 @@
 		(end 118.81 116.15)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 6)
+		(net "R_OUTPUT")
 		(uuid "91d69e37-fb27-49e3-a048-191252570f2d")
 	)
 	(segment
@@ -5621,7 +5744,7 @@
 		(end 115.47 112.81)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 6)
+		(net "R_OUTPUT")
 		(uuid "a1a53f7e-7500-4d6d-ac93-272dd23aaeca")
 	)
 	(segment
@@ -5629,7 +5752,7 @@
 		(end 115 216.67)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 6)
+		(net "R_OUTPUT")
 		(uuid "d8f4e2a3-4a1d-4f83-8466-958b1673d3e5")
 	)
 	(segment
@@ -5637,7 +5760,7 @@
 		(end 118.81 212.86)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 6)
+		(net "R_OUTPUT")
 		(uuid "ffafae13-0de5-40f1-85f7-7ea8167973f1")
 	)
 	(segment
@@ -5645,7 +5768,7 @@
 		(end 107.54 112.81)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 7)
+		(net "CV_R1_ATTEN")
 		(uuid "1577599e-2d27-4bad-a0ae-0feb3cabe1d4")
 	)
 	(segment
@@ -5653,7 +5776,7 @@
 		(end 110 118.189999)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 7)
+		(net "CV_R1_ATTEN")
 		(uuid "29dfebda-1891-4e48-b3d1-7aaf5ef69f54")
 	)
 	(segment
@@ -5661,7 +5784,7 @@
 		(end 107.85 112.81)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 7)
+		(net "CV_R1_ATTEN")
 		(uuid "51ce72cc-0c46-4965-9f2d-8e1bb61a7330")
 	)
 	(segment
@@ -5669,7 +5792,7 @@
 		(end 108.74 116.929999)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 7)
+		(net "CV_R1_ATTEN")
 		(uuid "7ca7422a-1051-4da8-ae57-11b047e15832")
 	)
 	(segment
@@ -5677,7 +5800,7 @@
 		(end 108.74 113.7)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 7)
+		(net "CV_R1_ATTEN")
 		(uuid "9a83cc26-461b-4321-9df3-dfec673b2cf4")
 	)
 	(segment
@@ -5685,7 +5808,7 @@
 		(end 105 171.67)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 8)
+		(net "CV1_INPUT")
 		(uuid "1373890d-7e81-4353-a027-f56263b784d6")
 	)
 	(segment
@@ -5693,7 +5816,7 @@
 		(end 103.13 169.8)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 8)
+		(net "CV1_INPUT")
 		(uuid "17506195-0714-46b4-ba8f-0cfae1cd6640")
 	)
 	(segment
@@ -5701,7 +5824,7 @@
 		(end 105 171.67)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 8)
+		(net "CV1_INPUT")
 		(uuid "2b1d4452-5e16-455d-b3ad-cd50edfbd8ab")
 	)
 	(segment
@@ -5709,7 +5832,7 @@
 		(end 113.3 163.37)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 8)
+		(net "CV1_INPUT")
 		(uuid "de122fed-0c5c-48ad-89d8-fa6e9fc7655a")
 	)
 	(via
@@ -5717,7 +5840,17 @@
 		(size 0.7)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net 8)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "CV1_INPUT")
 		(uuid "770b1598-9006-4a06-aa42-8c56fa8f1ff8")
 	)
 	(segment
@@ -5725,7 +5858,7 @@
 		(end 104.69 112.81)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 8)
+		(net "CV1_INPUT")
 		(uuid "02525fac-d1bf-4bc1-9e76-bf63092bc8d4")
 	)
 	(segment
@@ -5733,7 +5866,7 @@
 		(end 105 112.81)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 8)
+		(net "CV1_INPUT")
 		(uuid "6a27b71d-2ee1-4efe-a560-6e3a255b3ab5")
 	)
 	(segment
@@ -5741,7 +5874,7 @@
 		(end 105.02 171.69)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 8)
+		(net "CV1_INPUT")
 		(uuid "757a0dc0-4a44-4163-9335-48390a106a98")
 	)
 	(segment
@@ -5749,7 +5882,7 @@
 		(end 101.45 116.05)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 8)
+		(net "CV1_INPUT")
 		(uuid "8afe96f0-5131-468c-8d35-f4a77137d274")
 	)
 	(segment
@@ -5757,7 +5890,7 @@
 		(end 101.45 153.27)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 8)
+		(net "CV1_INPUT")
 		(uuid "b52235c6-8510-4e43-9f50-58c80dda2b17")
 	)
 	(segment
@@ -5765,7 +5898,7 @@
 		(end 103.13 154.95)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 8)
+		(net "CV1_INPUT")
 		(uuid "daf8bad2-ac1b-4097-b231-6a015cb9439f")
 	)
 	(segment
@@ -5773,7 +5906,7 @@
 		(end 101.43 182.95)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 9)
+		(net "L1_INPUT")
 		(uuid "081aa5d1-3086-492c-b4df-10d2d3cd8141")
 	)
 	(segment
@@ -5781,7 +5914,7 @@
 		(end 101.17 121.36)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 9)
+		(net "L1_INPUT")
 		(uuid "7532a398-f3d9-47fc-a800-83c976e7d656")
 	)
 	(segment
@@ -5789,7 +5922,7 @@
 		(end 101.17 182.69)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 9)
+		(net "L1_INPUT")
 		(uuid "ca5187e3-24a5-410c-a589-0e919a591c92")
 	)
 	(segment
@@ -5797,7 +5930,7 @@
 		(end 104.145 118.385)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 9)
+		(net "L1_INPUT")
 		(uuid "cb23ee59-90dd-4daf-b79b-82d98149c31e")
 	)
 	(via
@@ -5805,7 +5938,17 @@
 		(size 0.7)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net 9)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "L1_INPUT")
 		(uuid "1857f944-766c-40e1-bac3-2a94bda9485a")
 	)
 	(via
@@ -5813,7 +5956,17 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net 9)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "L1_INPUT")
 		(uuid "904463fd-7cd0-4263-bfd6-a29503405ee6")
 	)
 	(segment
@@ -5821,7 +5974,7 @@
 		(end 107.54 116.9)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 9)
+		(net "L1_INPUT")
 		(uuid "19d23e5a-1acc-4553-a0b7-fa2b0e72bba9")
 	)
 	(segment
@@ -5829,7 +5982,7 @@
 		(end 105 186.67)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 9)
+		(net "L1_INPUT")
 		(uuid "6ff8d444-0b02-4781-8b24-4a56075e8996")
 	)
 	(segment
@@ -5837,7 +5990,7 @@
 		(end 115 182.757006)
 		(width 0.2)
 		(layer "B.Cu")
-		(net 9)
+		(net "L1_INPUT")
 		(uuid "8ab1536d-79cd-49b5-9139-171169883eb5")
 	)
 	(segment
@@ -5845,7 +5998,7 @@
 		(end 105 186.52)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 9)
+		(net "L1_INPUT")
 		(uuid "a87bcb87-f895-44e1-a100-e5f42d13ea78")
 	)
 	(segment
@@ -5853,7 +6006,7 @@
 		(end 107.54 115.35)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 9)
+		(net "L1_INPUT")
 		(uuid "c12ab742-e57e-4124-9d98-77e3196c5a47")
 	)
 	(segment
@@ -5861,7 +6014,7 @@
 		(end 111.087006 186.67)
 		(width 0.2)
 		(layer "B.Cu")
-		(net 9)
+		(net "L1_INPUT")
 		(uuid "c2193fef-e49d-4b3a-80b9-4091c48f0ec6")
 	)
 	(segment
@@ -5869,7 +6022,7 @@
 		(end 105 186.67)
 		(width 0.2)
 		(layer "B.Cu")
-		(net 9)
+		(net "L1_INPUT")
 		(uuid "e0c19273-e6b8-4a82-affc-bc417056d2ba")
 	)
 	(segment
@@ -5877,7 +6030,7 @@
 		(end 106.055 118.385)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 9)
+		(net "L1_INPUT")
 		(uuid "e85c3f57-ca3c-4034-842c-4919926ccffe")
 	)
 	(segment
@@ -5885,7 +6038,7 @@
 		(end 111.97 166.85)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 10)
+		(net "R2_INPUT")
 		(uuid "2306177a-02c5-41f0-8fb2-84a6286e13de")
 	)
 	(segment
@@ -5893,7 +6046,7 @@
 		(end 114.01 149.1)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 10)
+		(net "R2_INPUT")
 		(uuid "2ccb1d92-d012-408f-8e52-d129353c293f")
 	)
 	(segment
@@ -5901,7 +6054,7 @@
 		(end 114.01 155.22)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 10)
+		(net "R2_INPUT")
 		(uuid "36cd6134-5107-4ac7-804d-0d3a06394e70")
 	)
 	(segment
@@ -5909,7 +6062,7 @@
 		(end 115 201.67)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 10)
+		(net "R2_INPUT")
 		(uuid "59c1820d-ff90-4da2-8eae-fa50b1fb408b")
 	)
 	(segment
@@ -5917,7 +6070,7 @@
 		(end 111.96 157.27)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 10)
+		(net "R2_INPUT")
 		(uuid "5c380693-2fb3-4d99-ab11-351ad1d2be7b")
 	)
 	(segment
@@ -5925,7 +6078,7 @@
 		(end 111.75 146.84)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 10)
+		(net "R2_INPUT")
 		(uuid "7476030a-ae25-41d8-8944-288357ac03f9")
 	)
 	(segment
@@ -5933,7 +6086,7 @@
 		(end 109.92 196.59)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 10)
+		(net "R2_INPUT")
 		(uuid "c3fff5d8-3dd6-47e9-a9e3-1300f67329b0")
 	)
 	(segment
@@ -5941,7 +6094,7 @@
 		(end 109.92 168.9)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 10)
+		(net "R2_INPUT")
 		(uuid "c9059503-58ac-40f7-8218-12b7c10da205")
 	)
 	(via
@@ -5949,7 +6102,17 @@
 		(size 0.7)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net 10)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "R2_INPUT")
 		(uuid "2bbd7092-85eb-45b1-9931-4f3643406a26")
 	)
 	(via
@@ -5957,7 +6120,17 @@
 		(size 0.7)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net 10)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "R2_INPUT")
 		(uuid "3addaf2a-5f08-442d-9885-53a462e15e74")
 	)
 	(via
@@ -5965,7 +6138,17 @@
 		(size 0.7)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net 10)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "R2_INPUT")
 		(uuid "7261d54c-3990-41ec-8f50-09f9a33e0497")
 	)
 	(segment
@@ -5973,7 +6156,7 @@
 		(end 110.08 135.5)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 10)
+		(net "R2_INPUT")
 		(uuid "4641182a-5ac0-476a-80d0-8fd66b9f169e")
 	)
 	(segment
@@ -5981,7 +6164,7 @@
 		(end 111.34 138.85)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 10)
+		(net "R2_INPUT")
 		(uuid "5c8c9ac9-3725-4c5f-aba2-e372770a69aa")
 	)
 	(segment
@@ -5989,7 +6172,7 @@
 		(end 111.75 139.26)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 10)
+		(net "R2_INPUT")
 		(uuid "77e65ef6-7bee-428f-9e40-6925a5857336")
 	)
 	(segment
@@ -5997,7 +6180,7 @@
 		(end 111.97 157.28)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 10)
+		(net "R2_INPUT")
 		(uuid "7a5ece46-04e8-4ec3-b7c4-2e410f0d1d8c")
 	)
 	(segment
@@ -6005,7 +6188,7 @@
 		(end 111.34 136.76)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 10)
+		(net "R2_INPUT")
 		(uuid "b9ec09bc-08dd-4568-b78e-4121c67e9fc2")
 	)
 	(segment
@@ -6013,7 +6196,7 @@
 		(end 111.97 165.91)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 10)
+		(net "R2_INPUT")
 		(uuid "c8bea9ad-9c03-4b36-9845-708f57681ad0")
 	)
 	(via
@@ -6022,7 +6205,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "0013990d-387b-44be-9e39-0c033dd31211")
 	)
 	(via
@@ -6031,7 +6224,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "026c6e20-1f8e-4647-8628-4cef0701b7ee")
 	)
 	(via
@@ -6040,7 +6243,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "04e10c17-3b72-4d02-a3bb-d01a578fc1a5")
 	)
 	(via
@@ -6049,7 +6262,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "04f42dd5-f74a-4d15-abdd-93eed569fbb2")
 	)
 	(via
@@ -6058,7 +6281,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "0b19d1a2-ed6c-40da-962d-d1fb30a0c2f2")
 	)
 	(via
@@ -6067,7 +6300,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "1831f565-939a-422a-a7fb-2aa8b7db9c1a")
 	)
 	(via
@@ -6076,7 +6319,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "1be689f8-f5f9-45ce-8e98-6f2052c62049")
 	)
 	(via
@@ -6085,7 +6338,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "239d09a5-bfc2-4897-bb1f-80dab5b8fbf1")
 	)
 	(via
@@ -6094,7 +6357,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "27aa2607-a8de-4193-b6b0-485d4bb7cf23")
 	)
 	(via
@@ -6103,7 +6376,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "34d9fea9-2867-4691-a3d7-32a31354a715")
 	)
 	(via
@@ -6112,7 +6395,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "35849b57-30c0-4199-9c21-191dd1d7bd04")
 	)
 	(via
@@ -6121,7 +6414,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "36a362c5-e6aa-414a-8a81-296bc5de8c47")
 	)
 	(via
@@ -6130,7 +6433,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "3d12692d-ed1f-4abd-90b9-4c13396bfc27")
 	)
 	(via
@@ -6139,7 +6452,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "3e9ccea3-40ba-41fa-bd98-cc03a7d8fa0e")
 	)
 	(via
@@ -6148,7 +6471,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "4f7a8f16-1985-488d-bd76-3d081f90f95c")
 	)
 	(via
@@ -6157,7 +6490,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "5028541c-6018-48de-b9ab-ed539b72d79c")
 	)
 	(via
@@ -6166,7 +6509,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "56765caf-8c8e-4935-8284-121ea5b30a11")
 	)
 	(via
@@ -6175,7 +6528,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "59ce2de0-2f3c-455e-aaec-adb1412734f0")
 	)
 	(via
@@ -6184,7 +6547,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "5a671b6f-8ef1-45a8-bca8-0425ed1d04ef")
 	)
 	(via
@@ -6193,7 +6566,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "5b8ee93c-add0-49a2-a492-451356517784")
 	)
 	(via
@@ -6202,7 +6585,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "6b579144-006c-4809-a8c1-dc8e72261471")
 	)
 	(via
@@ -6211,7 +6604,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "7a279f70-4bda-4ebc-b0ff-a2aa84144977")
 	)
 	(via
@@ -6220,7 +6623,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "7c1eb44d-4faf-448a-ba82-2b862a09554f")
 	)
 	(via
@@ -6229,7 +6642,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "7e73aeda-f370-4d69-933e-646504bbdaa6")
 	)
 	(via
@@ -6238,7 +6661,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "87e70fce-4bd9-40ed-b779-ec14cbb1a7ee")
 	)
 	(via
@@ -6247,7 +6680,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "88f2ae67-2ba8-46d9-8751-e0540dcade7c")
 	)
 	(via
@@ -6256,7 +6699,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "8ad3ed26-b8fd-43b6-a73e-0269c75db598")
 	)
 	(via
@@ -6265,7 +6718,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "8af9b998-8d2a-4402-baec-608e3ff37621")
 	)
 	(via
@@ -6274,7 +6737,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "8c6e9b07-f406-4ccc-9498-04001567b07c")
 	)
 	(via
@@ -6283,7 +6756,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "930bedea-7080-48fc-8dbf-66022572e29e")
 	)
 	(via
@@ -6292,7 +6775,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "93152811-dcda-4b52-b557-06624ed6bd6e")
 	)
 	(via
@@ -6301,7 +6794,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "93e3992a-20f1-4c24-a0d5-81b752e9849f")
 	)
 	(via
@@ -6310,7 +6813,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "97e4d233-e961-4050-9a9c-b9727ef40906")
 	)
 	(via
@@ -6319,7 +6832,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "97fd5cd0-2e64-4d6c-a338-4e15b80fb268")
 	)
 	(via
@@ -6328,7 +6851,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "993fafe5-82ee-44c1-bf65-a31d2e2f41f7")
 	)
 	(via
@@ -6337,7 +6870,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "a285605e-4037-4ae8-877c-843a167008f9")
 	)
 	(via
@@ -6346,7 +6889,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "a52a5ef2-bbb5-46b5-bf03-0354151b19f4")
 	)
 	(via
@@ -6355,7 +6908,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "a5d0c7d1-075f-4246-9871-096cd7e7c490")
 	)
 	(via
@@ -6364,7 +6927,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "a8516094-f3c1-48df-be33-9a94d149426b")
 	)
 	(via
@@ -6373,7 +6946,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "a9784b33-1aa7-4955-8121-9c49fb517f70")
 	)
 	(via
@@ -6382,7 +6965,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "ac6e666b-b027-46e3-b4c7-52bd41e4b88f")
 	)
 	(via
@@ -6391,7 +6984,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "ae97e0c2-d9ba-48ea-9f62-832266039f9d")
 	)
 	(via
@@ -6400,7 +7003,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "b07d45a1-abb9-4df8-97c1-c59f97217e61")
 	)
 	(via
@@ -6409,7 +7022,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "b1268006-a594-45ff-835a-edf6676c8d08")
 	)
 	(via
@@ -6418,7 +7041,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "bfd324a2-e497-4b06-8c47-6130c68d1801")
 	)
 	(via
@@ -6427,7 +7060,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "c04f59f6-7e61-4b00-9f38-0ed394dbdeb4")
 	)
 	(via
@@ -6436,7 +7079,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "c2212d3a-8ebd-47d6-9fdd-e23f68a86c24")
 	)
 	(via
@@ -6445,7 +7098,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "c22b8a86-d952-4a83-85cd-5b1061e650cd")
 	)
 	(via
@@ -6454,7 +7117,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "c6b025c3-24a5-4c38-a21e-ece93279c84c")
 	)
 	(via
@@ -6463,7 +7136,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "cab3e1a8-096f-4ad8-9d18-436c96e280ee")
 	)
 	(via
@@ -6472,7 +7155,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "d4bcaf73-0070-4b29-95b4-1098fac0c823")
 	)
 	(via
@@ -6481,7 +7174,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "d8b722c2-528c-4241-b5f9-23d94e8bb543")
 	)
 	(via
@@ -6490,7 +7193,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "d8c3622f-005d-4197-b35c-ecce489cecd6")
 	)
 	(via
@@ -6499,7 +7212,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "da114ea9-ff83-4a7a-9b35-97e649d11a28")
 	)
 	(via
@@ -6508,7 +7231,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "dadca166-935e-4a96-b8b3-b9f0a645e33a")
 	)
 	(via
@@ -6517,7 +7250,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "e033e412-49e3-40e5-ace3-4d5411e2ab99")
 	)
 	(via
@@ -6526,7 +7269,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "e7dab3b0-9505-4910-a589-87645b3e4033")
 	)
 	(via
@@ -6535,7 +7288,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "edac4c8c-312a-4e94-8689-1b04914ee6ed")
 	)
 	(via
@@ -6544,7 +7307,17 @@
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
-		(net 11)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
 		(uuid "f31d37fd-5c31-4b8e-817a-40ae15ebe504")
 	)
 	(segment
@@ -6552,7 +7325,7 @@
 		(end 112.52 149.01)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 12)
+		(net "CV_R2_BUFFERED")
 		(uuid "04159400-399b-44bf-a127-94d215924363")
 	)
 	(segment
@@ -6560,7 +7333,7 @@
 		(end 112.62 135.5)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 12)
+		(net "CV_R2_BUFFERED")
 		(uuid "0e194ff8-f43b-4478-b155-09e270ae1776")
 	)
 	(segment
@@ -6568,7 +7341,7 @@
 		(end 111.34 139.38)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 12)
+		(net "CV_R2_BUFFERED")
 		(uuid "671b2791-927b-4302-aaf0-3f0f931ec966")
 	)
 	(segment
@@ -6576,7 +7349,7 @@
 		(end 110.85 147.34)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 12)
+		(net "CV_R2_BUFFERED")
 		(uuid "7f63dacc-df11-4b83-8889-afccfbe0b29c")
 	)
 	(segment
@@ -6584,7 +7357,7 @@
 		(end 112.52 151.98)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 12)
+		(net "CV_R2_BUFFERED")
 		(uuid "83fb43f7-819f-4a89-956d-207e811cdd88")
 	)
 	(segment
@@ -6592,7 +7365,7 @@
 		(end 111.34 136.78)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 12)
+		(net "CV_R2_BUFFERED")
 		(uuid "8de92158-6f15-41ef-86e2-2b60728e5cf8")
 	)
 	(segment
@@ -6600,7 +7373,7 @@
 		(end 112.62 135.53)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 12)
+		(net "CV_R2_BUFFERED")
 		(uuid "92346fd2-dba9-4e70-86e1-e94d757f7736")
 	)
 	(segment
@@ -6608,7 +7381,7 @@
 		(end 110.85 139.87)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 12)
+		(net "CV_R2_BUFFERED")
 		(uuid "92ff5993-95aa-4547-886f-25ac064dd032")
 	)
 	(segment
@@ -6616,7 +7389,7 @@
 		(end 102.43 143.15)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 13)
+		(net "L2_INPUT")
 		(uuid "5036bbaf-b2f3-4252-b522-2b25cf5e5afd")
 	)
 	(segment
@@ -6624,7 +7397,7 @@
 		(end 102.57 199.24)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 13)
+		(net "L2_INPUT")
 		(uuid "63dce63b-546f-4e99-86ab-8ea59474c583")
 	)
 	(segment
@@ -6632,7 +7405,7 @@
 		(end 105 201.67)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 13)
+		(net "L2_INPUT")
 		(uuid "845dfb97-bc34-4539-b40c-5a69cd95b255")
 	)
 	(segment
@@ -6640,7 +7413,7 @@
 		(end 102.57 167.76505)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 13)
+		(net "L2_INPUT")
 		(uuid "91bfe8cc-3a71-4190-9f7b-40e2e2619359")
 	)
 	(segment
@@ -6648,7 +7421,7 @@
 		(end 102.43 167.62505)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 13)
+		(net "L2_INPUT")
 		(uuid "b19785eb-666d-48a5-916a-4015a9113c76")
 	)
 	(segment
@@ -6656,7 +7429,7 @@
 		(end 114.94 193.37)
 		(width 0.2)
 		(layer "B.Cu")
-		(net 13)
+		(net "L2_INPUT")
 		(uuid "58064aab-0ec4-491b-b0f2-524a8b618860")
 	)
 	(segment
@@ -6664,7 +7437,7 @@
 		(end 105 201.67)
 		(width 0.2)
 		(layer "B.Cu")
-		(net 13)
+		(net "L2_INPUT")
 		(uuid "ec935049-9080-4057-8e28-eff8566fba5f")
 	)
 	(segment
@@ -6672,7 +7445,7 @@
 		(end 106.64 201.67)
 		(width 0.2)
 		(layer "B.Cu")
-		(net 13)
+		(net "L2_INPUT")
 		(uuid "f5f725d3-0b87-4e8a-a769-06d4c9d98ca3")
 	)
 	(segment
@@ -6680,7 +7453,7 @@
 		(end 111.25 153.25)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 14)
+		(net "CV_L2_ATTEN")
 		(uuid "09bfe82a-d84f-4a4c-b632-4b9cd0da6f5d")
 	)
 	(segment
@@ -6688,7 +7461,7 @@
 		(end 107.5 141.26)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 14)
+		(net "CV_L2_ATTEN")
 		(uuid "27a91479-6b21-4940-9ee0-8b8e65d743db")
 	)
 	(segment
@@ -6696,7 +7469,7 @@
 		(end 107.5 147.14)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 14)
+		(net "CV_L2_ATTEN")
 		(uuid "48d35b9a-894b-4c35-904e-edd7c16e5542")
 	)
 	(segment
@@ -6704,7 +7477,7 @@
 		(end 111.25 150.89)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 14)
+		(net "CV_L2_ATTEN")
 		(uuid "7dd60fc1-99d0-4275-8b5c-5f82bb7f9c6b")
 	)
 	(segment
@@ -6712,7 +7485,7 @@
 		(end 105 138.76)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 14)
+		(net "CV_L2_ATTEN")
 		(uuid "da426fb4-5c66-4cc0-9a84-2411fd4e00c3")
 	)
 	(segment
@@ -6720,7 +7493,7 @@
 		(end 110 154.5)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 14)
+		(net "CV_L2_ATTEN")
 		(uuid "f11a312b-9f72-4630-9ada-0e82994336f1")
 	)
 	(segment
@@ -6728,7 +7501,7 @@
 		(end 110 152)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 15)
+		(net "CV_R2_ATTEN")
 		(uuid "92e02207-1bea-42aa-9fab-54baec03c7f5")
 	)
 	(segment
@@ -6736,7 +7509,7 @@
 		(end 108.74 136.7)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 15)
+		(net "CV_R2_ATTEN")
 		(uuid "b18a49cc-3a7f-4177-9682-56bdd29722d9")
 	)
 	(segment
@@ -6744,7 +7517,7 @@
 		(end 108.74 150.74)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 15)
+		(net "CV_R2_ATTEN")
 		(uuid "d633f20e-25a8-45bc-a62d-2d97c1d887a9")
 	)
 	(segment
@@ -6752,7 +7525,7 @@
 		(end 115.47 115.35)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 16)
+		(net "CV_NORM_5.5V")
 		(uuid "48fcc1c4-f6be-4b8a-9f4b-3afa66491a2c")
 	)
 	(segment
@@ -6760,7 +7533,7 @@
 		(end 118.24 118.12)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 16)
+		(net "CV_NORM_5.5V")
 		(uuid "9c282785-195a-4228-b4f1-6066658920fe")
 	)
 	(segment
@@ -6768,7 +7541,7 @@
 		(end 118.24 151.47995)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 16)
+		(net "CV_NORM_5.5V")
 		(uuid "ce982256-da5b-4e70-827f-9f810d83ff45")
 	)
 	(segment
@@ -6776,7 +7549,7 @@
 		(end 115.16 115.35)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 16)
+		(net "CV_NORM_5.5V")
 		(uuid "e87727ec-ab59-4abe-af59-da0713cce12e")
 	)
 	(via
@@ -6784,7 +7557,17 @@
 		(size 0.7)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net 16)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "CV_NORM_5.5V")
 		(uuid "835689c7-f1e1-49ed-9dbb-0312b45f5e60")
 	)
 	(segment
@@ -6792,7 +7575,7 @@
 		(end 115.13 156.24)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 16)
+		(net "CV_NORM_5.5V")
 		(uuid "10a1d0f7-c8d8-4146-b5f5-221d2566ed57")
 	)
 	(segment
@@ -6800,7 +7583,7 @@
 		(end 105 163.37)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 16)
+		(net "CV_NORM_5.5V")
 		(uuid "11b65001-d54a-4445-be55-d2585344fa3f")
 	)
 	(segment
@@ -6808,7 +7591,7 @@
 		(end 118.1 153.27)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 16)
+		(net "CV_NORM_5.5V")
 		(uuid "408832aa-468d-445f-9fb5-7b02969fab4a")
 	)
 	(segment
@@ -6816,7 +7599,7 @@
 		(end 110.383023 156.24)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 16)
+		(net "CV_NORM_5.5V")
 		(uuid "70580c34-7307-487a-97a1-842068c2d59c")
 	)
 	(segment
@@ -6824,7 +7607,7 @@
 		(end 106.35 160.273023)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 16)
+		(net "CV_NORM_5.5V")
 		(uuid "9f00fa84-a2dd-4178-9aac-48ba7c5b3c01")
 	)
 	(segment
@@ -6832,7 +7615,7 @@
 		(end 118.1 151.61995)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 16)
+		(net "CV_NORM_5.5V")
 		(uuid "ecb4acb6-de56-4c92-baa1-58edee74c608")
 	)
 	(segment
@@ -6840,7 +7623,7 @@
 		(end 106.35 162.02)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 16)
+		(net "CV_NORM_5.5V")
 		(uuid "ee713715-e1f3-4e00-a1ed-c1cc5ede9a3a")
 	)
 	(segment
@@ -6848,7 +7631,7 @@
 		(end 111.25 153.25)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 17)
+		(net "CV_L2_BUFFERED")
 		(uuid "270c0120-46b7-4e86-a0c2-503fc9382a91")
 	)
 	(segment
@@ -6856,7 +7639,7 @@
 		(end 112.5 154.5)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 17)
+		(net "CV_L2_BUFFERED")
 		(uuid "2b9105bc-d20a-4dc9-bd87-6bee970a070c")
 	)
 	(segment
@@ -6864,7 +7647,7 @@
 		(end 110.08 138.04)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 17)
+		(net "CV_L2_BUFFERED")
 		(uuid "7ca6c129-fc96-4b29-a1e4-8169e2d47f64")
 	)
 	(segment
@@ -6872,7 +7655,7 @@
 		(end 111.25 149.29)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 17)
+		(net "CV_L2_BUFFERED")
 		(uuid "85275872-1980-4221-8e33-d4f5a45850fe")
 	)
 	(segment
@@ -6880,7 +7663,7 @@
 		(end 112.67 171.73)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 18)
+		(net "CV2_INPUT")
 		(uuid "28f04871-d1fc-4c91-8d75-d2ce44df202e")
 	)
 	(segment
@@ -6888,7 +7671,7 @@
 		(end 115 171.67)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 18)
+		(net "CV2_INPUT")
 		(uuid "7381d6b2-7c91-4a09-a38b-a9a72882b92f")
 	)
 	(segment
@@ -6896,7 +7679,7 @@
 		(end 105 135.5)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 18)
+		(net "CV2_INPUT")
 		(uuid "80908afd-a58f-449b-a78e-f377dfee0967")
 	)
 	(segment
@@ -6904,7 +7687,7 @@
 		(end 114.94 171.73)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 18)
+		(net "CV2_INPUT")
 		(uuid "839ddc14-ea62-4a6f-97fd-c46eb70df37f")
 	)
 	(segment
@@ -6912,7 +7695,7 @@
 		(end 101.78 137.92)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 18)
+		(net "CV2_INPUT")
 		(uuid "a7b063d1-81ba-4341-a69e-6f2ed8e8c2df")
 	)
 	(segment
@@ -6920,7 +7703,7 @@
 		(end 101.78 167.97)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 18)
+		(net "CV2_INPUT")
 		(uuid "e87037f0-f092-416f-86a2-b44a4cd7b406")
 	)
 	(segment
@@ -6928,7 +7711,7 @@
 		(end 101.865 168.055)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 18)
+		(net "CV2_INPUT")
 		(uuid "f9c054dc-4729-4534-a880-bf90983b3828")
 	)
 	(segment
@@ -6936,7 +7719,7 @@
 		(end 104.2 135.5)
 		(width 0.3)
 		(layer "F.Cu")
-		(net 18)
+		(net "CV2_INPUT")
 		(uuid "fc81a9d1-b787-4434-a9d8-80af9ce9da61")
 	)
 	(via
@@ -6944,7 +7727,17 @@
 		(size 0.7)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net 18)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "CV2_INPUT")
 		(uuid "2eff8aa2-e70e-4232-942b-34a061bd516c")
 	)
 	(via
@@ -6952,7 +7745,17 @@
 		(size 0.7)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net 18)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "CV2_INPUT")
 		(uuid "793864fa-0875-4dcb-b25f-e4bbfa82ffbf")
 	)
 	(segment
@@ -6960,7 +7763,7 @@
 		(end 103.655 169.84)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 18)
+		(net "CV2_INPUT")
 		(uuid "073564ee-3ac7-4478-bd40-d14954fa6465")
 	)
 	(segment
@@ -6968,7 +7771,7 @@
 		(end 110.75 169.81)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 18)
+		(net "CV2_INPUT")
 		(uuid "aec29cd1-ce82-438c-b682-a272609b4adc")
 	)
 	(segment
@@ -6976,12 +7779,11 @@
 		(end 110.72 169.84)
 		(width 0.3)
 		(layer "B.Cu")
-		(net 18)
+		(net "CV2_INPUT")
 		(uuid "d8dea795-66de-4d39-82ae-8b253a562513")
 	)
 	(zone
-		(net 11)
-		(net_name "GND")
+		(net "GND")
 		(layers "F.Cu" "B.Cu")
 		(uuid "8e083888-ac49-453e-a016-b995574ce5e7")
 		(hatch edge 0.5)
@@ -6989,10 +7791,10 @@
 			(clearance 0.5)
 		)
 		(min_thickness 0.25)
-		(filled_areas_thickness no)
 		(fill yes
 			(thermal_gap 0.5)
 			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
 		)
 		(polygon
 			(pts
