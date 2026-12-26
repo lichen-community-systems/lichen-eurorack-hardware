@@ -153,7 +153,7 @@
 	(net 68 "Net-(U1-X6)")
 	(net 69 "Net-(U1-X7)")
 	(net 70 "unconnected-(J13-Tip_normalize-PadTN)")
-	(footprint "Lichen:Potentiometer_Bourns_PTA2043_Single_Slide"
+	(footprint "Lichen:Potentiometer_Bourns_PTA2043_Single_Slide_Centered"
 		(layer "F.Cu")
 		(uuid "01b9fe05-11e6-4c2d-a7d4-0cea243e6e88")
 		(at 108.527 199.89 90)
@@ -848,7 +848,7 @@
 			)
 		)
 	)
-	(footprint "Lichen:Potentiometer_Bourns_PTA2043_Single_Slide"
+	(footprint "Lichen:Potentiometer_Bourns_PTA2043_Single_Slide_Centered"
 		(layer "F.Cu")
 		(uuid "1cbbf32d-cf70-4349-b613-180689d632a4")
 		(at 152.073 199.89 90)
@@ -6032,7 +6032,7 @@
 			)
 		)
 	)
-	(footprint "Lichen:Potentiometer_Bourns_PTA2043_Single_Slide"
+	(footprint "Lichen:Potentiometer_Bourns_PTA2043_Single_Slide_Centered"
 		(layer "F.Cu")
 		(uuid "8e45a844-0efb-48bd-b8eb-8ae6c0a4d96a")
 		(at 123.043 199.89 90)
@@ -6500,7 +6500,7 @@
 			)
 		)
 	)
-	(footprint "Lichen:Potentiometer_Bourns_PTA2043_Single_Slide"
+	(footprint "Lichen:Potentiometer_Bourns_PTA2043_Single_Slide_Centered"
 		(layer "F.Cu")
 		(uuid "9e3a4f7d-b858-47af-99fe-c12df9b1b5d8")
 		(at 137.558 199.89 90)

@@ -1017,7 +1017,7 @@
 			)
 		)
 	)
-	(footprint "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+	(footprint "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Centered"
 		(layer "F.Cu")
 		(uuid "3f612765-5413-4df0-a6b7-5cf126cd931f")
 		(at 122 142)

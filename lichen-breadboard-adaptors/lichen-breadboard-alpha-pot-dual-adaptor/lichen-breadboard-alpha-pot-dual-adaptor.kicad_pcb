@@ -90,7 +90,7 @@
 	(net 10 "unconnected-(J1-Pin_3-Pad3)")
 	(net 11 "unconnected-(J1-Pin_1-Pad1)")
 	(net 12 "unconnected-(J1-Pin_5-Pad5)")
-	(footprint "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+	(footprint "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Centered"
 		(layer "F.Cu")
 		(uuid "81c1d130-1ca0-4589-8570-f3c73078c20f")
 		(at 105.46 111.11 90)

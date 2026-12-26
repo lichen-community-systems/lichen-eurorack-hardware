@@ -850,7 +850,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+			(property "Footprint" "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Centered"
 				(at 6.858 -11.938 0)
 				(effects
 					(font
@@ -2661,7 +2661,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Centered"
 			(at 135.128 66.548 0)
 			(effects
 				(font

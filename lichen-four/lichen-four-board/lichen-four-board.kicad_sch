@@ -7896,7 +7896,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTA2043_Single_Slide"
+		(property "Footprint" "Lichen:Potentiometer_Bourns_PTA2043_Single_Slide_Centered"
 			(at 62.23 176.53 0)
 			(effects
 				(font
@@ -11073,7 +11073,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTA2043_Single_Slide"
+		(property "Footprint" "Lichen:Potentiometer_Bourns_PTA2043_Single_Slide_Centered"
 			(at 52.07 162.56 0)
 			(effects
 				(font
@@ -11771,7 +11771,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTA2043_Single_Slide"
+		(property "Footprint" "Lichen:Potentiometer_Bourns_PTA2043_Single_Slide_Centered"
 			(at 31.75 134.62 0)
 			(effects
 				(font
@@ -12674,7 +12674,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTA2043_Single_Slide"
+		(property "Footprint" "Lichen:Potentiometer_Bourns_PTA2043_Single_Slide_Centered"
 			(at 44.45 148.59 0)
 			(effects
 				(font

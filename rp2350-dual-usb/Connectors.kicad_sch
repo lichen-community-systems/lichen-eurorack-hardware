@@ -25,7 +25,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Lichen:Jack_3.5mm_KoreanHropartsElec_PJ-320D-4A_Horizontal"
+			(property "Footprint" "Lichen:Jack_3.5mm_KoreanHropartsElec_PJ-320D-4A_Horizontal_TRSG"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1949,7 +1949,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Lichen:Jack_3.5mm_KoreanHropartsElec_PJ-320D-4A_Horizontal"
+			(property "Footprint" "Lichen:Jack_3.5mm_KoreanHropartsElec_PJ-320D-4A_Horizontal_TRSG"
 				(at 0 0 0)
 				(effects
 					(font

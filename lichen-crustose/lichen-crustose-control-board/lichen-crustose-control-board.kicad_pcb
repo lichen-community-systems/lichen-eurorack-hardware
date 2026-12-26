@@ -621,7 +621,7 @@
 			)
 		)
 	)
-	(footprint "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+	(footprint "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Centered"
 		(layer "F.Cu")
 		(uuid "414d54b9-1216-4f8d-be14-f8abb9dfd3f0")
 		(at 125.25 132.75)
@@ -1849,7 +1849,7 @@
 			)
 		)
 	)
-	(footprint "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+	(footprint "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Centered"
 		(layer "F.Cu")
 		(uuid "66d9357b-b168-486f-a668-8b0559d51f07")
 		(at 142.5 120)
@@ -2654,7 +2654,7 @@
 			)
 		)
 	)
-	(footprint "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+	(footprint "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Centered"
 		(layer "F.Cu")
 		(uuid "8d14e6f8-c911-40a7-97d5-4db078560b7c")
 		(at 108 145.5)
@@ -3465,7 +3465,7 @@
 			)
 		)
 	)
-	(footprint "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+	(footprint "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Centered"
 		(layer "F.Cu")
 		(uuid "9f97c5c2-03cc-4dfc-aa65-323a0b0553c0")
 		(at 125.25 158.25)
@@ -4703,7 +4703,7 @@
 			)
 		)
 	)
-	(footprint "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+	(footprint "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Centered"
 		(layer "F.Cu")
 		(uuid "c068e2f9-15f7-469e-8fbc-7c4f7a2cefb6")
 		(at 108 120)
@@ -5077,7 +5077,7 @@
 			)
 		)
 	)
-	(footprint "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+	(footprint "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Centered"
 		(layer "F.Cu")
 		(uuid "c2b03922-f7b3-46b2-92a1-0c3c1d924aff")
 		(at 142.5 145.5)
