@@ -90,7 +90,7 @@
 					(justify right)
 				)
 			)
-			(property "JLCPCB ID" "C25803"
+			(property "LCSC" "C25803"
 				(at 1.27 -15.24 0)
 				(effects
 					(font
@@ -1168,15 +1168,6 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C25804"
-			(at 238.76 123.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "LCSC" "C21190"
 			(at 241.554 123.19 0)
 			(effects
@@ -1359,7 +1350,7 @@
 				(justify right)
 			)
 		)
-		(property "JLCPCB ID" "C25803"
+		(property "LCSC" "C25803"
 			(at 210.82 118.11 0)
 			(effects
 				(font
@@ -1584,7 +1575,7 @@
 				(justify right)
 			)
 		)
-		(property "JLCPCB ID" "C25803"
+		(property "LCSC" "C25803"
 			(at 232.41 110.49 0)
 			(effects
 				(font

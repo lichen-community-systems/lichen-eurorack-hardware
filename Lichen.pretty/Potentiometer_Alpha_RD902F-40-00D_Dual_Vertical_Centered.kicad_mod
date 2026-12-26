@@ -1,4 +1,4 @@
-(footprint "Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+(footprint "Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Centered"
 	(version 20241229)
 	(generator "pcbnew")
 	(generator_version "9.0")

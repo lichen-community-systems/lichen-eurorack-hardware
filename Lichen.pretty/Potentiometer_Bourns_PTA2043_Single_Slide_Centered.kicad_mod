@@ -1,4 +1,4 @@
-(footprint "Potentiometer_Bourns_PTA2043_Single_Slide"
+(footprint "Potentiometer_Bourns_PTA2043_Single_Slide_Centered"
 	(version 20241229)
 	(generator "pcbnew")
 	(generator_version "9.0")

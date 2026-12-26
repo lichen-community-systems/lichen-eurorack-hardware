@@ -6100,7 +6100,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB ID" "C191023"
+		(property "LCSC" "C191023"
 			(at 0 0 0)
 			(effects
 				(font
@@ -13457,7 +13457,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB ID" "C25819"
+		(property "LCSC" "C25819"
 			(at 1.27 -15.24 0)
 			(effects
 				(font
@@ -13630,7 +13630,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C23046"
+		(property "LCSC" "C23046"
 			(at 3.81 0 90)
 			(effects
 				(font
@@ -15063,7 +15063,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C23253"
+		(property "LCSC" "C23253"
 			(at 0 -15.24 0)
 			(effects
 				(font
@@ -17184,7 +17184,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Lichen:Jack_3.5mm_KoreanHropartsElec_PJ-320D-4A_Horizontal"
+		(property "Footprint" "Lichen:Jack_3.5mm_KoreanHropartsElec_PJ-320D-4A_Horizontal_TRSG"
 			(at 0 0 0)
 			(effects
 				(font
@@ -17798,7 +17798,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Lichen:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias"
+		(property "Footprint" "Lichen:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias_CenterVia"
 			(at 7.62 -13.97 0)
 			(effects
 				(font
@@ -18601,7 +18601,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB ID" "C21379"
+		(property "LCSC" "C21379"
 			(at 0 0 0)
 			(effects
 				(font
@@ -34986,7 +34986,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical"
+		(property "Footprint" "Lichen:Potentiometer_Alpha_RD902F-40-00D_Dual_Vertical_Centered"
 			(at 6.858 -11.938 0)
 			(effects
 				(font
@@ -37125,7 +37125,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB ID" "C222239"
+		(property "LCSC" "C222239"
 			(at 0 0 0)
 			(effects
 				(font

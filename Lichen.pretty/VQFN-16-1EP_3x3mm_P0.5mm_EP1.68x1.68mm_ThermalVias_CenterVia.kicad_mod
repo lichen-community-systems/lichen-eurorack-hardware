@@ -1,4 +1,4 @@
-(footprint "VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias"
+(footprint "VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias_CenterVia"
 	(version 20241229)
 	(generator "pcbnew")
 	(generator_version "9.0")
@@ -16,7 +16,7 @@
 			)
 		)
 	)
-	(property "Value" "VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias"
+	(property "Value" "VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias_CenterVia"
 		(at 0 2.83 0)
 		(layer "F.Fab")
 		(uuid "b27c5a9c-0be0-42cc-b848-7064509695a7")

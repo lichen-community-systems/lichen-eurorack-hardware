@@ -90,7 +90,7 @@
 					(justify right)
 				)
 			)
-			(property "JLCPCB ID" "C25803"
+			(property "LCSC" "C25803"
 				(at 1.27 -15.24 0)
 				(effects
 					(font
@@ -746,7 +746,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C25803"
+		(property "LCSC" "C25803"
 			(at 106.68 67.31 0)
 			(effects
 				(font
@@ -856,7 +856,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C25803"
+		(property "LCSC" "C25803"
 			(at 90.17 71.12 0)
 			(effects
 				(font
