@@ -198,7 +198,7 @@
     (pad "" np_thru_hole circle (at 0 0) (size 6.4 6.4) (drill 6.4) (layers "F&B.Cu" "*.Mask") (tstamp 80a0e569-f703-4e43-9e5e-2b26294480aa))
   )
 
-  (footprint "MountingHole:MountingHole_6mm" (layer "F.Cu")
+  (footprint "Lichen:MountingHole_7.2mm" (layer "F.Cu")
     (tstamp 21b80812-0f80-483e-b2dd-74cb0829b1f9)
     (at 111.063 142.163)
     (descr "Mounting Hole 6mm, no annular")
@@ -273,7 +273,7 @@
     (pad "" np_thru_hole circle (at 0 0) (size 6.4 6.4) (drill 6.4) (layers "F&B.Cu" "*.Mask") (tstamp 2d7afe20-169b-4944-9827-0f97dabcb68b))
   )
 
-  (footprint "winterbloom:MountingHole_M3_Slotted_Eurorack" (layer "F.Cu")
+  (footprint "Lichen:MountingHole_M3_Slotted_Eurorack" (layer "F.Cu")
     (tstamp 6dbc8225-13ed-471f-be98-39aa6b5512f3)
     (at 107.5 225.5)
     (descr "Mounting Hole 3.2mm, no annular, M3")
@@ -337,7 +337,7 @@
     (pad "" np_thru_hole circle (at 0 0) (size 6.4 6.4) (drill 6.4) (layers "F&B.Cu" "*.Mask") (tstamp 63ffe61f-04cf-46e3-99c6-7ab35caf995e))
   )
 
-  (footprint "winterbloom:MountingHole_M3_Slotted_Eurorack" (layer "F.Cu")
+  (footprint "Lichen:MountingHole_M3_Slotted_Eurorack" (layer "F.Cu")
     (tstamp 7b926054-ec4e-4b41-be22-52a419db6971)
     (at 163.38 103 180)
     (descr "Mounting Hole 3.2mm, no annular, M3")
@@ -401,7 +401,7 @@
     (pad "" np_thru_hole circle (at 0 0) (size 6.4 6.4) (drill 6.4) (layers "F&B.Cu" "*.Mask") (tstamp ea088183-4ff2-48ac-a5c5-cc591404fd75))
   )
 
-  (footprint "MountingHole:MountingHole_6mm" (layer "F.Cu")
+  (footprint "Lichen:MountingHole_7.2mm" (layer "F.Cu")
     (tstamp a3f32185-7e1e-48d9-87c9-a7bb1b7fbafc)
     (at 135.4 126.102)
     (descr "Mounting Hole 6mm, no annular")
@@ -426,7 +426,7 @@
     (pad "" np_thru_hole circle (at 0 0) (size 7.4 7.4) (drill 7.2) (layers "F&B.Cu" "*.Mask") (tstamp 49f9d013-15d1-4245-a8f5-9689acf9398c))
   )
 
-  (footprint "MountingHole:MountingHole_6mm" (layer "F.Cu")
+  (footprint "Lichen:MountingHole_7.2mm" (layer "F.Cu")
     (tstamp a671bc8e-e018-4c18-ab8d-cc452799d4d6)
     (at 159.737 168.265)
     (descr "Mounting Hole 6mm, no annular")
@@ -501,7 +501,7 @@
     (pad "" np_thru_hole circle (at 0 0) (size 6.4 6.4) (drill 6.4) (layers "F&B.Cu" "*.Mask") (tstamp 0a04996e-2bac-49a0-9779-3a2252bfe3df))
   )
 
-  (footprint "winterbloom:MountingHole_M3_Slotted_Eurorack" (layer "F.Cu")
+  (footprint "Lichen:MountingHole_M3_Slotted_Eurorack" (layer "F.Cu")
     (tstamp bb46f19b-140d-413b-865c-c5df452460b5)
     (at 107.5 103)
     (descr "Mounting Hole 3.2mm, no annular, M3")
@@ -565,7 +565,7 @@
     (pad "" np_thru_hole circle (at 0 0) (size 6.4 6.4) (drill 6.4) (layers "F&B.Cu" "*.Mask") (tstamp 900eec38-53b7-4a40-85e7-d721de860566))
   )
 
-  (footprint "MountingHole:MountingHole_6mm" (layer "F.Cu")
+  (footprint "Lichen:MountingHole_7.2mm" (layer "F.Cu")
     (tstamp be7aa92c-e972-4562-a219-628d2c9107af)
     (at 111.063 168.265)
     (descr "Mounting Hole 6mm, no annular")
@@ -615,7 +615,7 @@
     (pad "" np_thru_hole circle (at 0 0) (size 3.2 3.2) (drill 3.2) (layers "*.Cu" "*.Mask") (tstamp 8b595b3c-f74a-4cbc-a624-e2dc11dc53fe))
   )
 
-  (footprint "MountingHole:MountingHole_6mm" (layer "F.Cu")
+  (footprint "Lichen:MountingHole_7.2mm" (layer "F.Cu")
     (tstamp dbc38d22-6453-411b-9d62-7086e170a82a)
     (at 159.737 142.163)
     (descr "Mounting Hole 6mm, no annular")
@@ -640,7 +640,7 @@
     (pad "" np_thru_hole circle (at 0 0) (size 7.4 7.4) (drill 7.2) (layers "*.Cu" "*.Mask") (tstamp e3ed9a42-e1fe-4337-929b-b37dea1362a6))
   )
 
-  (footprint "MountingHole:MountingHole_6mm" (layer "F.Cu")
+  (footprint "Lichen:MountingHole_7.2mm" (layer "F.Cu")
     (tstamp de571a3d-e48c-4f80-840b-8b579ee99a02)
     (at 135.4 156.219)
     (descr "Mounting Hole 6mm, no annular")
@@ -715,7 +715,7 @@
     (pad "" np_thru_hole circle (at 0 0) (size 5 5) (drill 5) (layers "*.Cu" "*.Mask") (tstamp 427d6103-9ec8-4980-8842-74927df29702))
   )
 
-  (footprint "winterbloom:MountingHole_M3_Slotted_Eurorack" (layer "F.Cu")
+  (footprint "Lichen:MountingHole_M3_Slotted_Eurorack" (layer "F.Cu")
     (tstamp f95bafb2-cd47-49c3-bc36-819d4ab4b96a)
     (at 163.38 225.5 180)
     (descr "Mounting Hole 3.2mm, no annular, M3")

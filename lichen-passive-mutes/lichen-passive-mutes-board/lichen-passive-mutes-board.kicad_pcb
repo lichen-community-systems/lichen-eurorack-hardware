@@ -158,7 +158,7 @@
     )
   )
 
-  (footprint "winterbloom:AudioJack_WQP518MA_No_S" (layer "F.Cu")
+  (footprint "Lichen:AudioJack_WQP518MA_No_S" (layer "F.Cu")
     (tstamp 35f10c86-9692-41a4-991b-291b20336f66)
     (at 104.9 130 180)
     (property "MPN" "WQP-WQP518MA")
@@ -610,7 +610,7 @@
     )
   )
 
-  (footprint "winterbloom:AudioJack_WQP518MA_No_S" (layer "F.Cu")
+  (footprint "Lichen:AudioJack_WQP518MA_No_S" (layer "F.Cu")
     (tstamp e83080f2-b1dc-4f83-a165-6e389d245a3a)
     (at 104.9 182 180)
     (property "MPN" "WQP-WQP518MA")
@@ -707,7 +707,7 @@
     )
   )
 
-  (footprint "winterbloom:AudioJack_WQP518MA_No_S" (layer "F.Cu")
+  (footprint "Lichen:AudioJack_WQP518MA_No_S" (layer "F.Cu")
     (tstamp f067ac3e-f91f-4d91-8a66-b3c14936b106)
     (at 104.9 156 180)
     (property "MPN" "WQP-WQP518MA")

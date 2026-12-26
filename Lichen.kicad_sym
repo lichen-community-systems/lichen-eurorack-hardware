@@ -1702,7 +1702,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Lichen:C_1210"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at -2.54 -14.478 0)
 			(effects
 				(font
@@ -6233,7 +6233,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Lichen:R_0603"
 			(at -2.54 -12.7 0)
 			(effects
 				(font
@@ -6252,7 +6252,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1Ω 200V 250mW Thick Film Resistor ±1% ±200ppm/℃ 1206"
+		(property "Description" "100mW 1Ω 75V ±1% 0603"
 			(at 0 0 0)
 			(effects
 				(font
@@ -6271,7 +6271,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "1206W4F100KT5E"
+		(property "Part Number" "0603WAF100KT5E"
 			(at -2.54 -10.922 0)
 			(effects
 				(font
@@ -6290,7 +6290,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C17928"
+		(property "LCSC" "C22936"
 			(at 0 0 0)
 			(effects
 				(font
@@ -17184,7 +17184,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Lichen:Jack_3.5mm_KoreanHropartsElec_PJ-320D-4A_Horizontal_TRSG"
+		(property "Footprint" "Lichen:Jack_3.5mm_KoreanHropartsElec_PJ-320D-4A_Horizontal_Overhanging"
 			(at 0 0 0)
 			(effects
 				(font
@@ -17415,7 +17415,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 5.08 0 0)
 			(effects
 				(font
@@ -28585,7 +28585,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 0 -4.445 0)
 			(effects
 				(font
@@ -28846,7 +28846,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Card:microSD_HC_Molex_47219-2001"
+		(property "Footprint" "Lichen:microSD_HC_Molex_47219-2001_Shield9"
 			(at 0 -42.418 0)
 			(effects
 				(font
@@ -41300,7 +41300,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono"
+		(property "Footprint" ""
 			(at 1.016 -15.748 0)
 			(effects
 				(font
@@ -41354,7 +41354,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "Jack*"
+		(property "ki_fp_filters" "Audio_Jack_Thonkiconn*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -43265,7 +43265,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Lichen:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+		(property "Footprint" "Lichen:USB_C_Receptacle_HRO_TYPE-C-31-M-12_Overhanging"
 			(at 3.81 0 0)
 			(effects
 				(font

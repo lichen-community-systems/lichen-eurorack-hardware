@@ -1271,7 +1271,7 @@
     )
   )
 
-  (footprint "ES_Daisy_Patch_SM_FB_Rev1:TL1105SPF250Q_SILK" (layer "F.Cu")
+  (footprint "Lichen:TL1105SPF250Q_SILK" (layer "F.Cu")
     (tstamp a1ab3ef2-e55b-4d5f-bbaa-fdedd799bac0)
     (at 122.125 182.321)
     (property "Sheetfile" "lichen-dev-module.kicad_sch")

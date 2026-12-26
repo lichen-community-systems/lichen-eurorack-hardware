@@ -853,7 +853,7 @@
 					(hide yes)
 				)
 			)
-			(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+			(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 				(at -2.54 -5.08 0)
 				(effects
 					(font
@@ -3574,7 +3574,7 @@
 					(justify right)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(property "Footprint" "Lichen:SOT-363_SC-70-6"
 				(at 0 -4.445 0)
 				(effects
 					(font
@@ -11843,7 +11843,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 502.285 166.37 0)
 			(effects
 				(font
@@ -13153,7 +13153,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 541.02 472.44 0)
 			(effects
 				(font
@@ -13267,7 +13267,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 530.86 117.475 0)
 			(effects
 				(font
@@ -13780,7 +13780,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 336.55 226.695 0)
 			(effects
 				(font
@@ -13889,7 +13889,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 502.285 187.96 0)
 			(effects
 				(font
@@ -14626,7 +14626,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 502.285 347.98 0)
 			(effects
 				(font
@@ -15090,7 +15090,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 563.88 447.04 0)
 			(effects
 				(font
@@ -15318,7 +15318,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 502.285 198.12 0)
 			(effects
 				(font
@@ -15545,7 +15545,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 552.45 472.44 0)
 			(effects
 				(font
@@ -16221,7 +16221,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 502.285 358.14 0)
 			(effects
 				(font
@@ -16409,7 +16409,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 502.285 379.73 0)
 			(effects
 				(font
@@ -16703,7 +16703,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 502.285 368.3 0)
 			(effects
 				(font
@@ -17349,7 +17349,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 552.45 447.04 0)
 			(effects
 				(font
@@ -17780,7 +17780,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 529.59 472.44 0)
 			(effects
 				(font
@@ -18540,7 +18540,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 502.285 177.8 0)
 			(effects
 				(font
@@ -19380,7 +19380,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 529.59 277.495 0)
 			(effects
 				(font
@@ -20155,7 +20155,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 529.59 296.545 0)
 			(effects
 				(font
@@ -20508,7 +20508,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 502.285 326.39 0)
 			(effects
 				(font
@@ -20682,7 +20682,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 336.55 386.715 0)
 			(effects
 				(font
@@ -20790,7 +20790,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 541.02 447.04 0)
 			(effects
 				(font
@@ -22090,7 +22090,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 529.59 447.04 0)
 			(effects
 				(font
@@ -22862,7 +22862,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 502.285 209.55 0)
 			(effects
 				(font
@@ -22976,7 +22976,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 575.31 447.04 0)
 			(effects
 				(font
@@ -23415,7 +23415,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 502.285 337.82 0)
 			(effects
 				(font
@@ -23937,7 +23937,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 502.285 218.44 0)
 			(effects
 				(font
@@ -24231,7 +24231,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 575.31 472.44 0)
 			(effects
 				(font
@@ -24933,7 +24933,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Lichen:SOT-363_SC-70-6"
 			(at 530.86 136.525 0)
 			(effects
 				(font
@@ -25698,7 +25698,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 563.88 472.44 0)
 			(effects
 				(font

@@ -1278,7 +1278,7 @@
       (net 4 "JACK_CV_1") (pinfunction "TIP") (pintype "passive") (solder_mask_margin 0.0762) (zone_connect 2) (tstamp 349a8c90-1820-457c-87ca-cd824da52747))
   )
 
-  (footprint "ES_Daisy_Patch_SM_FB_Rev1:TL1105SPF250Q_SILK" (layer "F.Cu")
+  (footprint "Lichen:TL1105SPF250Q_SILK" (layer "F.Cu")
     (tstamp f17b3fcc-6b78-42f5-929d-c36c1bee65bd)
     (at 108.816 145.17)
     (property "Sheetfile" "lichen-bifocals-board.kicad_sch")

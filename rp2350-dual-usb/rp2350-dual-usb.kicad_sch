@@ -203,7 +203,7 @@
 					(hide yes)
 				)
 			)
-			(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+			(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 				(at -2.54 -5.08 0)
 				(effects
 					(font
@@ -382,7 +382,7 @@
 					(hide yes)
 				)
 			)
-			(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+			(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 				(at -2.54 -5.08 0)
 				(effects
 					(font
@@ -1239,7 +1239,7 @@
 					(hide yes)
 				)
 			)
-			(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+			(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 				(at -2.286 -9.906 0)
 				(effects
 					(font
@@ -2639,7 +2639,7 @@
 					(hide yes)
 				)
 			)
-			(property "Footprint" "RP2350_60QFN_minimal:L_pol_2016"
+			(property "Footprint" "Lichen:L_pol_2016"
 				(at 0 0 0)
 				(effects
 					(font
@@ -7366,7 +7366,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 182.88 30.48 0)
 			(effects
 				(font
@@ -7541,7 +7541,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 59.436 69.596 0)
 			(effects
 				(font
@@ -7650,7 +7650,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 41.91 30.48 0)
 			(effects
 				(font
@@ -7865,7 +7865,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 170.18 30.48 0)
 			(effects
 				(font
@@ -8209,7 +8209,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 220.98 30.48 0)
 			(effects
 				(font
@@ -8659,7 +8659,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 208.28 30.48 0)
 			(effects
 				(font
@@ -8835,7 +8835,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 233.68 30.48 0)
 			(effects
 				(font
@@ -9046,7 +9046,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 246.38 30.48 0)
 			(effects
 				(font
@@ -9813,7 +9813,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 29.464 35.306 0)
 			(effects
 				(font
@@ -9922,7 +9922,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 259.08 30.48 0)
 			(effects
 				(font
@@ -10163,7 +10163,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 39.37 90.17 0)
 			(effects
 				(font
@@ -10338,7 +10338,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 195.58 30.48 0)
 			(effects
 				(font
@@ -10511,7 +10511,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 101.346 55.626 0)
 			(effects
 				(font
@@ -10619,7 +10619,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 40.64 107.95 0)
 			(effects
 				(font
@@ -10940,7 +10940,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 15.24 30.48 0)
 			(effects
 				(font
@@ -11772,7 +11772,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 270.51 30.48 0)
 			(effects
 				(font
@@ -12121,7 +12121,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 68.834 69.596 0)
 			(effects
 				(font

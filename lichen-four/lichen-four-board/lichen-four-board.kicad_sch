@@ -7568,7 +7568,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "winterbloom:AudioJack_WQP518MA"
+		(property "Footprint" "Lichen:AudioJack_WQP518MA_No_S"
 			(at 111.76 17.78 0)
 			(effects
 				(font
@@ -8581,7 +8581,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "winterbloom:AudioJack_WQP518MA"
+		(property "Footprint" "Lichen:AudioJack_WQP518MA_No_S"
 			(at 146.05 195.58 0)
 			(effects
 				(font
@@ -9390,7 +9390,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "winterbloom:AudioJack_WQP518MA"
+		(property "Footprint" "Lichen:AudioJack_WQP518MA_No_S"
 			(at 80.01 17.78 0)
 			(effects
 				(font
@@ -9976,7 +9976,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Lichen:Eurorack_Power_SMD"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical_SMD"
 			(at 82.55 179.07 0)
 			(effects
 				(font
@@ -10861,7 +10861,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "winterbloom:AudioJack_WQP518MA"
+		(property "Footprint" "Lichen:AudioJack_WQP518MA_No_S"
 			(at 146.05 184.15 0)
 			(effects
 				(font
@@ -11405,7 +11405,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "winterbloom:AudioJack_WQP518MA"
+		(property "Footprint" "Lichen:AudioJack_WQP518MA_No_S"
 			(at 143.51 17.78 0)
 			(effects
 				(font
@@ -11484,7 +11484,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ES_Daisy_Patch_SM_FB_Rev1:TL1105SPF250Q_SILK"
+		(property "Footprint" "Lichen:TL1105SPF250Q_SILK"
 			(at 156.21 63.5 0)
 			(effects
 				(font
@@ -11843,7 +11843,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Lichen:Daisy_Patch_Submodule"
+		(property "Footprint" "Lichen:Daisy_Patch_Submodule_SMD"
 			(at 172.72 86.36 0)
 			(effects
 				(font
@@ -14067,7 +14067,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "winterbloom:AudioJack_WQP518MA"
+		(property "Footprint" "Lichen:AudioJack_WQP518MA_No_S"
 			(at 48.26 17.78 0)
 			(effects
 				(font

@@ -78,7 +78,7 @@
 		)
 	)
 	(net 0 "")
-	(footprint "Lichen:Thonkiconn_Jack_Panel_Hole_6.4mm"
+	(footprint "Lichen:Panel_Hole_Thonkiconn_Jack_6.4mm"
 		(layer "F.Cu")
 		(uuid "26fb15f5-03c6-4dbe-a38d-937411e05af5")
 		(at 115 181.75)
@@ -448,7 +448,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Lichen:Thonkiconn_Jack_Panel_Hole_6.4mm"
+	(footprint "Lichen:Panel_Hole_Thonkiconn_Jack_6.4mm"
 		(layer "F.Cu")
 		(uuid "58b633ee-c71a-4c63-b23c-f1438b85c2d3")
 		(at 115 196.75)
@@ -545,7 +545,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Lichen:Thonkiconn_Jack_Panel_Hole_6.4mm"
+	(footprint "Lichen:Panel_Hole_Thonkiconn_Jack_6.4mm"
 		(layer "F.Cu")
 		(uuid "719ad567-d85b-4c16-80a5-3179ca01c5b6")
 		(at 105 196.75)
@@ -739,7 +739,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Lichen:Thonkiconn_Jack_Panel_Hole_6.4mm"
+	(footprint "Lichen:Panel_Hole_Thonkiconn_Jack_6.4mm"
 		(layer "F.Cu")
 		(uuid "b3d41b00-058e-4a15-adb6-173b1469a359")
 		(at 105 211.75)
@@ -836,7 +836,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Lichen:Thonkiconn_Jack_Panel_Hole_6.4mm"
+	(footprint "Lichen:Panel_Hole_Thonkiconn_Jack_6.4mm"
 		(layer "F.Cu")
 		(uuid "c78ae32d-2485-4b06-aa5c-ad97a80f4169")
 		(at 115 211.75)
@@ -933,7 +933,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Lichen:Thonkiconn_Jack_Panel_Hole_6.4mm"
+	(footprint "Lichen:Panel_Hole_Thonkiconn_Jack_6.4mm"
 		(layer "F.Cu")
 		(uuid "f9a64110-16ab-4b13-bfda-0e2304774036")
 		(at 105 181.75)

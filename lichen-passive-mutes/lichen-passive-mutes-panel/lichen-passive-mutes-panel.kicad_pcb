@@ -177,7 +177,7 @@
     (pad "" np_thru_hole circle (at 0 0) (size 6.4 6.4) (drill 6.4) (layers "F&B.Cu" "*.Mask") (tstamp 62a16efd-d117-48d2-92e2-ed87ac8b2670))
   )
 
-  (footprint "winterbloom:MountingHole_M3_Slotted_Eurorack" (layer "F.Cu")
+  (footprint "Lichen:MountingHole_M3_Slotted_Eurorack" (layer "F.Cu")
     (tstamp 63d1ac69-e522-45e1-ad97-cebedd01a4a9)
     (at 107.5 103)
     (descr "Mounting Hole 3.2mm, no annular, M3")
@@ -266,7 +266,7 @@
     (pad "" np_thru_hole circle (at 0 0) (size 6.4 6.4) (drill 6.4) (layers "F&B.Cu" "*.Mask") (tstamp 187e973c-63b9-4c69-bd65-1c1ae85ea856))
   )
 
-  (footprint "winterbloom:MountingHole_M3_Slotted_Eurorack" (layer "F.Cu")
+  (footprint "Lichen:MountingHole_M3_Slotted_Eurorack" (layer "F.Cu")
     (tstamp c1b3aa1f-30da-47a0-8cd8-ce7bcbed5e99)
     (at 107.5 225.5)
     (descr "Mounting Hole 3.2mm, no annular, M3")

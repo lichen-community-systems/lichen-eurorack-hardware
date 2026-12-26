@@ -1556,7 +1556,7 @@
 			)
 		)
 	)
-	(footprint "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+	(footprint "Lichen:C_0402_1005Metric_small_pads"
 		(layer "F.Cu")
 		(uuid "1593520f-87e1-4164-b328-f3bb0da74ca4")
 		(at 103.95 120.7 180)
@@ -2238,7 +2238,7 @@
 			)
 		)
 	)
-	(footprint "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+	(footprint "Lichen:C_0402_1005Metric_small_pads"
 		(layer "F.Cu")
 		(uuid "1d03b385-238e-4cbb-88b3-75a54d64fea2")
 		(at 114.685 151.45)
@@ -2664,7 +2664,7 @@
 			)
 		)
 	)
-	(footprint "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+	(footprint "Lichen:C_0402_1005Metric_small_pads"
 		(layer "F.Cu")
 		(uuid "26cbe388-8868-4560-a88b-ae688982a3b9")
 		(at 113.85 120.7)
@@ -3132,7 +3132,7 @@
 			)
 		)
 	)
-	(footprint "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+	(footprint "Lichen:C_0402_1005Metric_small_pads"
 		(layer "F.Cu")
 		(uuid "2d38ac19-fbbd-4115-b486-01ca27b7b88a")
 		(at 115.85 169.46 180)
@@ -4965,7 +4965,7 @@
 			)
 		)
 	)
-	(footprint "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+	(footprint "Lichen:C_0402_1005Metric_small_pads"
 		(layer "F.Cu")
 		(uuid "46d4b035-20ea-484d-9042-c01f65fffbd7")
 		(at 112.35 169.5 90)
@@ -7551,7 +7551,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+	(footprint "Lichen:SOT-363_SC-70-6"
 		(layer "F.Cu")
 		(uuid "6cac6213-2b4e-4011-8dd6-626bc0c0f390")
 		(at 111.05 162.67)
@@ -7896,7 +7896,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+	(footprint "Lichen:SOT-363_SC-70-6"
 		(layer "F.Cu")
 		(uuid "6d9a9030-f870-4a75-92d8-2ff3b9388bff")
 		(at 122.7 152.85 180)
@@ -9361,7 +9361,7 @@
 			)
 		)
 	)
-	(footprint "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+	(footprint "Lichen:C_0402_1005Metric_small_pads"
 		(layer "F.Cu")
 		(uuid "85ac6ca3-a2c5-465c-83fb-2e8212acfc66")
 		(at 102.65 170.02 180)
@@ -11406,7 +11406,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+	(footprint "Lichen:SOT-363_SC-70-6"
 		(layer "F.Cu")
 		(uuid "9b6648eb-a374-4bd6-9466-66ecd312ad40")
 		(at 122.725 145.35)
@@ -12913,7 +12913,7 @@
 			)
 		)
 	)
-	(footprint "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+	(footprint "Lichen:C_0402_1005Metric_small_pads"
 		(layer "F.Cu")
 		(uuid "abfeaca6-f46e-465b-98ce-ee8c37869f3c")
 		(at 111.5 138.5)
@@ -13144,7 +13144,7 @@
 			)
 		)
 	)
-	(footprint "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+	(footprint "Lichen:C_0402_1005Metric_small_pads"
 		(layer "F.Cu")
 		(uuid "acc85c20-32a9-4a3b-b2f9-42851f591070")
 		(at 126.275 170.02)
@@ -14310,7 +14310,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+	(footprint "Lichen:SOT-363_SC-70-6"
 		(layer "F.Cu")
 		(uuid "c00574f5-2c0b-4c91-aedb-c8a4f0047c99")
 		(at 122.2125 181.19 180)
@@ -14655,7 +14655,7 @@
 			)
 		)
 	)
-	(footprint "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+	(footprint "Lichen:C_0402_1005Metric_small_pads"
 		(layer "F.Cu")
 		(uuid "c318b15c-1387-4f2d-a915-9a34a84cda77")
 		(at 102.325 139 -90)
@@ -14886,7 +14886,7 @@
 			)
 		)
 	)
-	(footprint "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+	(footprint "Lichen:C_0402_1005Metric_small_pads"
 		(layer "F.Cu")
 		(uuid "c478bf12-d5cd-427f-87cf-4b89e8b1035c")
 		(at 105.3 156.95 -90)
@@ -15526,7 +15526,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+	(footprint "Lichen:SOT-363_SC-70-6"
 		(layer "F.Cu")
 		(uuid "cc4319cd-4c1a-4be8-a7b5-c1ca87d3af52")
 		(at 103.1 128.5125 -90)
@@ -18639,7 +18639,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+	(footprint "Lichen:SOT-363_SC-70-6"
 		(layer "F.Cu")
 		(uuid "f1ed6af3-10f4-4ea1-b2dc-240be59f8b53")
 		(at 122.9875 161.51)

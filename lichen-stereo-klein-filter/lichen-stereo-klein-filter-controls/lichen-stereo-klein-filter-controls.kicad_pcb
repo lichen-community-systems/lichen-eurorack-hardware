@@ -8124,7 +8124,7 @@
 			)
 		)
 	)
-	(footprint "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+	(footprint "Lichen:C_0402_1005Metric_small_pads"
 		(layer "B.Cu")
 		(uuid "5fc624da-5ee5-4915-9dce-ed29d7f9962e")
 		(at 125.2 169.3 -90)
@@ -11542,7 +11542,7 @@
 			)
 		)
 	)
-	(footprint "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+	(footprint "Lichen:C_0402_1005Metric_small_pads"
 		(layer "B.Cu")
 		(uuid "f99eb6bc-e4b6-4ea0-bcd3-0e526275cd5a")
 		(at 114.5 168 90)

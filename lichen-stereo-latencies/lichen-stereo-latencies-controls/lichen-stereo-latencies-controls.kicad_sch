@@ -2927,7 +2927,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono"
+		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono_Left_Overhang"
 			(at 81.026 103.632 0)
 			(hide yes)
 			(show_name no)
@@ -3112,7 +3112,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono"
+		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono_Right_Overhang"
 			(at 81.026 61.722 0)
 			(hide yes)
 			(show_name no)
@@ -3218,7 +3218,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono"
+		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono_Right_Overhang"
 			(at 81.026 83.312 0)
 			(hide yes)
 			(show_name no)
@@ -3848,7 +3848,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono"
+		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono_Right_Overhang"
 			(at 81.026 122.682 0)
 			(hide yes)
 			(show_name no)
@@ -4032,7 +4032,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono"
+		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono_Left_Overhang"
 			(at 200.914 64.262 0)
 			(hide yes)
 			(show_name no)
@@ -4138,7 +4138,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono"
+		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono_Left_Overhang"
 			(at 81.026 26.162 0)
 			(hide yes)
 			(show_name no)
@@ -5180,7 +5180,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono"
+		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono_Right_Overhang"
 			(at 202.184 82.042 0)
 			(hide yes)
 			(show_name no)
@@ -5286,7 +5286,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono"
+		(property "Footprint" "Lichen:Audio_Jack_Thonkiconn_Mono_Left_Overhang"
 			(at 81.026 43.942 0)
 			(hide yes)
 			(show_name no)

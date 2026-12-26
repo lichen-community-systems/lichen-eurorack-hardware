@@ -535,7 +535,7 @@
 					(hide yes)
 				)
 			)
-			(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+			(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 				(at -2.54 -5.08 0)
 				(effects
 					(font
@@ -3002,7 +3002,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 135.89 166.37 0)
 			(effects
 				(font
@@ -3111,7 +3111,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 162.56 148.59 0)
 			(effects
 				(font
@@ -3421,7 +3421,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 162.56 166.37 0)
 			(effects
 				(font
@@ -3863,7 +3863,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 121.92 166.37 0)
 			(effects
 				(font
@@ -4039,7 +4039,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 121.92 148.59 0)
 			(effects
 				(font
@@ -4215,7 +4215,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 149.86 148.59 0)
 			(effects
 				(font
@@ -4991,7 +4991,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 135.89 148.59 0)
 			(effects
 				(font
@@ -5100,7 +5100,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 149.86 166.37 0)
 			(effects
 				(font

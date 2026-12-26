@@ -462,7 +462,7 @@
       (net 20 "GND") (pinfunction "C") (pintype "passive") (solder_mask_margin 0.0762) (tstamp 2db169ff-cc76-4cd5-8466-212e6ff57546))
   )
 
-  (footprint "ES_Daisy_Patch_SM_FB_Rev1:TL1105SPF250Q_SILK" (layer "F.Cu")
+  (footprint "Lichen:TL1105SPF250Q_SILK" (layer "F.Cu")
     (tstamp 3265d38b-9bef-49c8-bda4-959983d7bd98)
     (at 162.45 212.577)
     (property "Sheetfile" "lichen-freddie-board.kicad_sch")
@@ -535,7 +535,7 @@
       (net 20 "GND") (pinfunction "4") (pintype "passive") (solder_mask_margin 0.0762) (tstamp 1d749cfa-5134-4694-ba77-2d34fd445e19))
   )
 
-  (footprint "ES_Daisy_Patch_SM_FB_Rev1:TL1105SPF250Q_SILK" (layer "F.Cu")
+  (footprint "Lichen:TL1105SPF250Q_SILK" (layer "F.Cu")
     (tstamp 32a601d7-73a4-44c3-9f69-3dfcbe34b637)
     (at 213.45 212.577)
     (property "Sheetfile" "lichen-freddie-board.kicad_sch")
@@ -816,7 +816,7 @@
     )
   )
 
-  (footprint "ES_Daisy_Patch_SM_FB_Rev1:TL1105SPF250Q_SILK" (layer "F.Cu")
+  (footprint "Lichen:TL1105SPF250Q_SILK" (layer "F.Cu")
     (tstamp 594ae203-aaaf-41bc-a78e-ffe36f896743)
     (at 111.45 212.577)
     (property "Sheetfile" "lichen-freddie-board.kicad_sch")
@@ -889,7 +889,7 @@
       (net 20 "GND") (pinfunction "4") (pintype "passive") (solder_mask_margin 0.0762) (tstamp c1b72eab-33b0-47f2-ac50-8e1e1ac66089))
   )
 
-  (footprint "ES_Daisy_Patch_SM_FB_Rev1:TL1105SPF250Q_SILK" (layer "F.Cu")
+  (footprint "Lichen:TL1105SPF250Q_SILK" (layer "F.Cu")
     (tstamp 59a0350e-c89d-464c-bb8c-6f86965af9e1)
     (at 179.45 212.577)
     (property "Sheetfile" "lichen-freddie-board.kicad_sch")
@@ -1281,7 +1281,7 @@
     (pad "" np_thru_hole circle (at 0 0) (size 2.2 2.2) (drill 2.2) (layers "F&B.Cu" "*.Mask") (tstamp d9c37594-d70a-4dfb-be04-d67813fdf780))
   )
 
-  (footprint "ES_Daisy_Patch_SM_FB_Rev1:TL1105SPF250Q_SILK" (layer "F.Cu")
+  (footprint "Lichen:TL1105SPF250Q_SILK" (layer "F.Cu")
     (tstamp 7dfdc13f-2862-4aa7-8c24-5886f11e73ab)
     (at 196.45 212.577)
     (property "Sheetfile" "lichen-freddie-board.kicad_sch")
@@ -1354,7 +1354,7 @@
       (net 20 "GND") (pinfunction "4") (pintype "passive") (solder_mask_margin 0.0762) (tstamp 3f0b582f-9e7a-4417-8fcb-695e729b5ff6))
   )
 
-  (footprint "ES_Daisy_Patch_SM_FB_Rev1:TL1105SPF250Q_SILK" (layer "F.Cu")
+  (footprint "Lichen:TL1105SPF250Q_SILK" (layer "F.Cu")
     (tstamp 7f8c3925-3dc1-4185-932c-277486d5f727)
     (at 145.45 212.577)
     (property "Sheetfile" "lichen-freddie-board.kicad_sch")
@@ -2403,7 +2403,7 @@
     )
   )
 
-  (footprint "ES_Daisy_Patch_SM_FB_Rev1:TL1105SPF250Q_SILK" (layer "F.Cu")
+  (footprint "Lichen:TL1105SPF250Q_SILK" (layer "F.Cu")
     (tstamp d897bb04-6d72-4fbb-aacd-736a2d33bdc4)
     (at 230.45 212.577)
     (property "Sheetfile" "lichen-freddie-board.kicad_sch")
@@ -2694,7 +2694,7 @@
     )
   )
 
-  (footprint "ES_Daisy_Patch_SM_FB_Rev1:TL1105SPF250Q_SILK" (layer "F.Cu")
+  (footprint "Lichen:TL1105SPF250Q_SILK" (layer "F.Cu")
     (tstamp f90d9900-d7ef-400e-8cfd-498ec817a49d)
     (at 128.45 212.577)
     (property "Sheetfile" "lichen-freddie-board.kicad_sch")

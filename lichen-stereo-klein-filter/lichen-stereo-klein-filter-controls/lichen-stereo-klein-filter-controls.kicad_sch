@@ -827,7 +827,7 @@
 					(hide yes)
 				)
 			)
-			(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+			(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 				(at -2.54 -5.08 0)
 				(effects
 					(font
@@ -9746,7 +9746,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 196.85 351.79 0)
 			(effects
 				(font
@@ -11582,7 +11582,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RP2350_60QFN_minimal:C_0402_1005Metric_small_pads"
+		(property "Footprint" "Lichen:C_0402_1005Metric_small_pads"
 			(at 196.85 323.85 0)
 			(effects
 				(font

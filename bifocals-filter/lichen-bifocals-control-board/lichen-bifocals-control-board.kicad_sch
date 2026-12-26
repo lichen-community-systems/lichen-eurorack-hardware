@@ -1311,7 +1311,7 @@
     (property "Value" "TAC_SWITCH_PTH" (at 171.45 60.96 0)
       (effects (font (size 1.4986 1.4986)))
     )
-    (property "Footprint" "ES_Daisy_Patch_SM_FB_Rev1:TL1105SPF250Q_SILK" (at 171.45 66.04 0)
+    (property "Footprint" "Lichen:TL1105SPF250Q_SILK" (at 171.45 66.04 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "" (at 171.45 66.04 0)

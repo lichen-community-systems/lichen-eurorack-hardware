@@ -2529,7 +2529,7 @@
 			)
 		)
 	)
-	(footprint "winterbloom:AudioJack_WQP518MA_No_S"
+	(footprint "Lichen:AudioJack_WQP518MA_No_S"
 		(layer "F.Cu")
 		(uuid "32161cdf-d0f2-483d-aa5e-0708e37b1199")
 		(at 108.527 159.339 180)
@@ -4116,7 +4116,7 @@
 			)
 		)
 	)
-	(footprint "winterbloom:AudioJack_WQP518MA_No_S"
+	(footprint "Lichen:AudioJack_WQP518MA_No_S"
 		(layer "F.Cu")
 		(uuid "63f1107f-4a5c-4d39-a2fb-9770c4bb732e")
 		(at 108.527 131.339 180)
@@ -4490,7 +4490,7 @@
 			)
 		)
 	)
-	(footprint "ES_Daisy_Patch_SM_FB_Rev1:TL1105SPF250Q_SILK"
+	(footprint "Lichen:TL1105SPF250Q_SILK"
 		(layer "F.Cu")
 		(uuid "7864d8c6-680e-4db5-9db6-1090d4038a49")
 		(at 137.558 159.339)
@@ -4841,7 +4841,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "winterbloom:AudioJack_WQP518MA_No_S"
+	(footprint "Lichen:AudioJack_WQP518MA_No_S"
 		(layer "F.Cu")
 		(uuid "7dfe6056-540d-4fab-ad6b-f826da67b2f1")
 		(at 137.558 131.339 180)
@@ -5658,7 +5658,7 @@
 			)
 		)
 	)
-	(footprint "winterbloom:AudioJack_WQP518MA_No_S"
+	(footprint "Lichen:AudioJack_WQP518MA_No_S"
 		(layer "F.Cu")
 		(uuid "89be3411-cdfb-421c-8b69-eb8dd09685c7")
 		(at 152.073 131.339 180)
@@ -11226,7 +11226,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "winterbloom:AudioJack_WQP518MA_No_S"
+	(footprint "Lichen:AudioJack_WQP518MA_No_S"
 		(layer "F.Cu")
 		(uuid "d194e98a-b1a4-4faa-8cb3-15c3bb45fea1")
 		(at 123.043 131.339 180)
@@ -12043,7 +12043,7 @@
 			)
 		)
 	)
-	(footprint "winterbloom:AudioJack_WQP518MA_No_S"
+	(footprint "Lichen:AudioJack_WQP518MA_No_S"
 		(layer "F.Cu")
 		(uuid "dff611e5-bc68-491a-aeb6-6033a4b34cea")
 		(at 152.073 159.339 180)
